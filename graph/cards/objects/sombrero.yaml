@@ -1,0 +1,9 @@
+id: sombrero
+name: "Il sombrero"
+summary: "Il paradenti di Chucharon: spostato sulle spalle lo trasforma in El Chucharito; fatto volteggiare disegna nell'aria."
+traits:
+  - {text: "Calato sugli occhi = Chucharon in siesta", source: "c1:38", quote: "sombrero calato, baffi lunghi e addormentati"}
+  - {text: "Spostato sulle spalle = trasformazione", source: "c2:38", quote: "prese il suo sombrero e lo spostò sulle spalle"}
+  - {text: "Fatto volteggiare crea un arcobaleno", source: "c1:53", quote: "dal suo giro nacque un arcobaleno"}
+  - {text: "Fatto volteggiare disegna le piramidi", source: "c3:55", quote: "lo fece volteggiare e nell'aria cominciò a disegnare"}
+  - {text: "Fatto volteggiare disegna il confine con il Messico", source: "c4:61", quote: "lo fece volteggiare lento lento"}

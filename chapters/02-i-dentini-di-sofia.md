@@ -2,7 +2,7 @@
 title: I dentini di Sofia
 version: 5.0
 style: narrativo-bambini
-status: draft-v3
+status: complete
 ---
 
 # I dentini di Sofia

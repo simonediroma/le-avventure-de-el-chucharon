@@ -1,0 +1,10 @@
+id: e0-1-elena-non-vuole-andare
+name: "Elena non vuole lasciare il parco"
+chapter: 0
+order: "0.1"
+when: "sera, al tramonto"
+where: parco
+on_stage: true
+involved: [elena, genitori-di-elena]
+facts:
+  - {text: "Pianta i piedi: 'tutti insieme, NO VIA!!'", source: "c0:22", quote: "tutti insieme, NO VIA!!"}

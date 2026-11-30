@@ -2,7 +2,7 @@
 title: La pappa di Marco
 version: 5.0
 style: narrativo-bambini
-status: draft-v3
+status: complete
 ---
 
 # La pappa di Marco

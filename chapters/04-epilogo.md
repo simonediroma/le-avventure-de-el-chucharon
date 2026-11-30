@@ -2,7 +2,7 @@
 title: Epilogo — Chucharon trova il suo bambino
 version: 5.0
 style: narrativo-bambini
-status: draft-v3
+status: complete
 ---
 
 # Epilogo — Chucharon trova il suo bambino

@@ -1,0 +1,10 @@
+id: parco
+name: "Il parco"
+summary: "Il parco di Elena: scivolo, altalena, salta salta, erba alta, vialetto."
+traits:
+  - {text: "Ha scivolo, altalena e salta salta", source: "c0:16", quote: "Avevano fatto lo scivolo, l'altalena, il salta salta"}
+  - {text: "Erba alta dove Chucharon cade", source: "c0:34", quote: "Lì nell'erba alta"}
+  - {text: "Un vialetto lungo e dritto verso il sole", source: "c4:20", quote: "il vialetto, lungo e dritto verso il sole"}
+  - {text: "Il posto che Elena conosce meglio al mondo", source: "c4:12", quote: "Il posto che conosceva meglio"}
+notes:
+  - {text: "Balla di fieno che rotola: tocco western", source: "c0:44", quote: "Passò soltanto una balla di fieno"}

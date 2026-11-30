@@ -2,7 +2,7 @@
 title: Prologo — Chucharon si sveglia
 version: 4.0
 style: narrativo-bambini
-status: draft-v2
+status: complete
 ---
 
 # Prologo — Chucharon si sveglia

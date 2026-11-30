@@ -1,0 +1,12 @@
+id: e4-4-tutti-insieme
+name: "Chucharon resta: tornano a casa tutti insieme"
+chapter: 4
+order: "4.4"
+where: parco
+on_stage: true
+involved: [chucharon, elena, genitori-di-elena]
+after: [e4-3-elena-si-ferma]
+facts:
+  - {text: "Chucharon resta", source: "c4:77", quote: "restò"}
+  - {text: "In tasca del vestitino", source: "c4:79", quote: "se lo mise in tasca del vestitino estivo"}
+  - {text: "Tornano davvero tutti insieme", source: "c4:83", quote: "davvero tutti insieme, tornarono a casa"}

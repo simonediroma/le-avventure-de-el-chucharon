@@ -1,0 +1,5 @@
+id: occhiali-di-marco
+name: "Gli occhiali di Marco"
+summary: "Montatura senza lenti trovata per terra."
+traits:
+  - {text: "Solo montatura, senza lenti, trovata per terra", source: "c3:12", quote: "Marco li aveva trovati per terra un giorno"}

@@ -2,7 +2,7 @@
 title: La tummy time di Leo
 version: 4.0
 style: narrativo-bambini
-status: draft-v2
+status: complete
 ---
 
 # La tummy time di Leo

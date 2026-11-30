@@ -1,0 +1,14 @@
+id: marco
+name: "Marco"
+summary: "Bambino con montatura di occhiali senza lenti che parla una lingua sua invece di mangiare."
+traits:
+  - {text: "Porta una montatura di occhiali senza lenti trovata per terra", source: "c3:12", quote: "era solo la montatura, senza le lenti"}
+  - {text: "Ha sempre moltissime cose da dire in una lingua che solo lui capisce", source: "c3:14", quote: "in una lingua che solo lui capiva pienamente"}
+  - {text: "Guarda Chucharon formandosi un'opinione precisa", source: "c3:34", quote: "stava formando un'opinione molto precisa"}
+state:
+  - {chapter: 3, text: "Smette di parlare, mangia tutta la pappa; da quel giorno niente storie", source: "c3:59, c3:71", quote: ["in un attimo il piatto era vuoto", "niente più storie per la pappa"]}
+relations:
+  - {to: occhiali-di-marco, type: porta, source: "c3:12", quote: "Marco era un bambino con gli occhiali"}
+  - {to: lingua-di-marco, type: parla, source: "c3:22", quote: "abadà, meruní, costatèl vu"}
+not_said:
+  - {text: "L'età di Marco non è detta."}

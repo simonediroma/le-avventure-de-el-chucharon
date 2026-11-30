@@ -1,0 +1,38 @@
+id: chucharon
+name: "El Chucharon"
+aliases: ["Chucharon", "El Chucharito", "Chucharito"]
+summary: "Il ciuccio magico di Elena, con sombrero e baffi: perso al parco, viaggia per ritrovarla e intanto aiuta altri bambini."
+traits:
+  - {text: "È il ciuccio preferito di Elena, quello speciale con il sombrero e i baffi lunghi", source: "c0:24", quote: "quello con il sombrero e i baffi lunghi"}
+  - {text: "Il paradenti sembra un sombrero colorato", source: "c0:36", quote: "il suo paradenti sembrava un sombrero colorato"}
+  - {text: "Baffi lunghissimi e ricadenti verso il basso", source: "c0:36", quote: "i suoi baffi erano lunghi lunghi"}
+  - {text: "Sa fare cose magiche, come volare", source: "c0:36", quote: "i ciucci normali non volano, ma Chucharon sì"}
+  - {text: "Parla un po' di spagnolo", source: "c0:42", quote: "donde está Elenita?"}
+  - {text: "Spalle un po' curve, aria di chi si è svegliato in fretta", source: "c1:32", quote: "Le spalle un po' curve"}
+  - {text: "Spostando il sombrero sulle spalle si trasforma in El Chucharito: occhi spalancati, baffi su", source: "c1:34, c1:40", quote: ["prese il suo sombrero e lo spostò sulle spalle", "baffi su, dritti, trionfanti"]}
+  - {text: "Come El Chucharito canta sulle note de La Cucaracha", source: "c1:42", quote: "cantare sulle note de La Cucaracha"}
+  - {text: "Dopo aver aiutato, strizza l'occhio e sparisce", source: "c1:61, c2:59, c3:63", quote: ["strizzò l'occhio, e sparì", "Chucharon strizzò l'occhio, e sparì", "Chucharon strizzò l'occhio, e sparì"]}
+  - {text: "Superpotere (c2): farsi amare persino dai bambini più diffidenti", source: "c2:44", quote: "farsi amare persino dai bambini più diffidenti"}
+  - {text: "Superpotere (c3): far dimenticare ai bambini tutto il resto", source: "c3:44", quote: "far dimenticare ai bambini tutto il resto"}
+  - {text: "Il suo superpotere non ha mai fallito", source: "c4:50", quote: "Il suo superpotere non aveva mai fallito"}
+state:
+  - {chapter: 0, text: "Perso nell'erba alta del parco, si sveglia e vola via a cercare Elena", source: "c0:38, c0:48", quote: ["lì nell'erba alta e dorata dove era caduto", "E volò via in un baleno"]}
+  - {chapter: 1, text: "Aiuta Leo, ma Elenita non è ancora lì", source: "c1:61", quote: "La sua Elenita non era ancora lì"}
+  - {chapter: 2, text: "Aiuta Sofia; Elenita non l'ha ancora trovata", source: "c2:59", quote: "Elenita non l'aveva ancora trovata"}
+  - {chapter: 3, text: "Aiuta Marco; il viaggio continua", source: "c3:63", quote: "Il viaggio continuava"}
+  - {chapter: 4, text: "Ritrova Elena, la ferma e questa volta resta", source: "c4:34, c4:77", quote: ["la mia Elenita! Es aquí!", "e non sparì, questa volta, restò"]}
+not_said:
+  - {text: "Il testo non dice da dove venga la magia di Chucharon."}
+  - {text: "Non è detto come Chucharon arrivi da un bambino all'altro."}
+open:
+  - {text: "Il superpotere cambia a ogni capitolo (c1 'nascosto', c2 farsi amare, c3 far dimenticare, c4 'mai fallito'): voluto o da uniformare?"}
+  - {text: "c4 dice 'l'aria di chi aveva camminato tanto', ma Chucharon vola sempre", source: "c4:30", quote: "l'aria di chi aveva camminato tanto"}
+notes:
+  - {text: "Spagnolo maccheronico ('vamos a veder', 'Es aquí', 'Tu es Elenita mia'): verificare che sia voluto", source: "c0:48, c4:34, c4:57", quote: ["vamos a veder!", "Es aquí!", "Tu es Elenita mia!"]}
+relations:
+  - {to: elena, type: "ciuccio di", source: "c0:34", quote: "Era l'adorato ciuccio di Elena"}
+  - {to: sombrero, type: porta, source: "c0:36", quote: "il suo paradenti sembrava un sombrero colorato"}
+  - {to: canzone-chucharito, type: canta, source: "c1:42", quote: "cantare sulle note de La Cucaracha"}
+  - {to: leo, type: aiuta, source: "c1:34", quote: "Si avvicinò a Leo che stava urlando"}
+  - {to: sofia, type: aiuta, source: "c2:36", quote: "Si avvicinò a Sofia"}
+  - {to: marco, type: aiuta, source: "c3:34", quote: "El Chucharon si avvicinò a Marco"}
