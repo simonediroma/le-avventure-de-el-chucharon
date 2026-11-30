@@ -143,3 +143,5 @@ dialog#reader::backdrop{background:rgba(30,20,10,.78)}
 }
 footer{text-align:center;padding:2rem 16px;color:var(--muted);font-size:.9rem}
 @media (max-width:760px){.hero-inner{grid-template-columns:1fr}.form{grid-template-columns:1fr}.panel{padding:1.2rem}}
+.form [hidden]{display:none!important}
+.nota-form{margin:-.4rem 0 0}
