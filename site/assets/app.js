@@ -211,7 +211,9 @@
   const TITLES = {
     nome_bambino: "Nome del bambino o della bambina", eta: "Età", aspetto: "Com'è fatto/a (aspetto e vestiti)",
     pain_point: "Il problema da risolvere (pain point)", gancio_messico: "Il gancio con il Messico",
-    genitori: "Chi accompagna il bambino", comicita_genitori: "La scena comica dei genitori",
+    genitori: "Chi accompagna il bambino", aspetto_mamma: "Com'è la mamma (facoltativo)",
+    aspetto_papa: "Com'è il papà (facoltativo)", altri_personaggi: "Altri personaggi (facoltativo)",
+    comicita_genitori: "La scena comica dei genitori",
     ambientazione: "Dove si svolge la scena", soluzione: "Come lo aiuta El Chucharito (facoltativo)",
     autore: "Firma dell'autore della proposta",
   };
@@ -222,6 +224,19 @@
     document.head.appendChild(s);
     $("#turnstile").innerHTML = `<div class="cf-turnstile" data-sitekey="${cfg.turnstileSiteKey}"></div>`;
   }
+
+  // Mostra solo i campi del genitore presente (solo mamma / solo papà)
+  const selGenitori = document.querySelector('#proposal select[name="genitori"]');
+  const aggiornaGenitori = () => {
+    const v = selGenitori.value;
+    document.querySelectorAll("#proposal [data-ruolo]").forEach((el) => {
+      const vis = el.dataset.ruolo === "mamma" ? v !== "Solo papà" : v !== "Solo mamma";
+      el.hidden = !vis;
+      if (!vis) el.querySelector("textarea").value = "";
+    });
+  };
+  selGenitori.addEventListener("change", aggiornaGenitori);
+  aggiornaGenitori();
 
   $("#proposal").addEventListener("submit", async (e) => {
     e.preventDefault();

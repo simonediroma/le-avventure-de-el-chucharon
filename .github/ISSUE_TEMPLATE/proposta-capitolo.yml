@@ -33,6 +33,15 @@ body:
       options: ["Mamma e papà", "Solo mamma", "Solo papà"]
     validations: { required: true }
   - type: textarea
+    id: aspetto_mamma
+    attributes: { label: "Com'è la mamma (facoltativo)", description: "Se manca, la immaginiamo noi." }
+  - type: textarea
+    id: aspetto_papa
+    attributes: { label: "Com'è il papà (facoltativo)", description: "Se manca, lo immaginiamo noi." }
+  - type: textarea
+    id: altri_personaggi
+    attributes: { label: "Altri personaggi (facoltativo)", description: "Nonni, fratelli, animali… Se mancano, decidiamo noi." }
+  - type: textarea
     id: comicita_genitori
     attributes: { label: "La scena comica dei genitori" }
     validations: { required: true }
