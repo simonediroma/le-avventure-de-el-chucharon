@@ -6,12 +6,12 @@ traits:
   - {text: "Ha sempre una faccia seria", source: "c2:12", quote: "Sofia aveva sempre una faccia seria"}
   - {text: "Le spuntano i primi dentini e morde qualsiasi cosa", source: "c2:18", quote: "I primi dentini stavano arrivando"}
   - {text: "Diffidente: decide se fidarsi di Chucharon", source: "c2:36", quote: "stava decidendo se fidarsi oppure no"}
+  - {text: "Bimba arguta: trova da sola la soluzione, mordere", source: "c2:18", quote: "Sofia che era una bimba arguta"}
 state:
   - {chapter: 2, text: "Ride al sorriso di 360 denti e lascia l'espadrillas", source: "c2:57", quote: "Sofia iniziò a ridere"}
 relations:
   - {to: sedia-di-noce, type: morde, source: "c2:20", quote: "Mordeva la bella sedia di noce del soggiorno"}
   - {to: espadrillas, type: morde, source: "c2:26", quote: "Sofia trovò le espadrillas di paglia del papà"}
-open:
-  - {text: "Refuso probabile: 'una bomba arguta' (bimba?)", source: "c2:18", quote: "Sofia che era una bomba arguta"}
+open: []
 not_said:
   - {text: "L'età di Sofia non è detta."}

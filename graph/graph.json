@@ -1321,6 +1321,11 @@
       "text": "Diffidente: decide se fidarsi di Chucharon",
       "source": "c2:36",
       "quote": "stava decidendo se fidarsi oppure no"
+     },
+     {
+      "text": "Bimba arguta: trova da sola la soluzione, mordere",
+      "source": "c2:18",
+      "quote": "Sofia che era una bimba arguta"
      }
     ],
     "state": [
@@ -1345,13 +1350,7 @@
       "quote": "Sofia trovò le espadrillas di paglia del papà"
      }
     ],
-    "open": [
-     {
-      "text": "Refuso probabile: 'una bomba arguta' (bimba?)",
-      "source": "c2:18",
-      "quote": "Sofia che era una bomba arguta"
-     }
-    ],
+    "open": [],
     "not_said": [
      {
       "text": "L'età di Sofia non è detta."

@@ -10,6 +10,7 @@ Bimba magrissima e seria a cui spuntano i primi dentini: morde tutto.
 - Ha sempre una faccia seria — `c2:12`
 - Le spuntano i primi dentini e morde qualsiasi cosa — `c2:18`
 - Diffidente: decide se fidarsi di Chucharon — `c2:36`
+- Bimba arguta: trova da sola la soluzione, mordere — `c2:18`
 
 ## state
 - (c2) Ride al sorriso di 360 denti e lascia l'espadrillas — `c2:57`
@@ -25,6 +26,3 @@ Bimba magrissima e seria a cui spuntano i primi dentini: morde tutto.
 
 ## not_said
 - L'età di Sofia non è detta.
-
-## open
-- Refuso probabile: 'una bomba arguta' (bimba?) — `c2:18`

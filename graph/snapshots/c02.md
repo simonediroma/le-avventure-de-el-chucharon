@@ -1,6 +1,6 @@
 ---
 title: I dentini di Sofia
-version: 5.0
+version: 5.1
 style: narrativo-bambini
 status: complete
 ---
@@ -15,7 +15,7 @@ In quel periodo Sofia aveva una cosa molto precisa a cui pensare.
 
 I dentini.
 
-I primi dentini stavano arrivando. Spingevano e tiravano con tutta la forza che avevano per uscire fuori dalle gengive. Facevano male molto molto male. Sofia che era una bomba arguta aveva trovato una soluzione: Mordere. Mordere qualsiasi cosa, tutto quello che trovava e qualcosa da mordere la trovava sempre.
+I primi dentini stavano arrivando. Spingevano e tiravano con tutta la forza che avevano per uscire fuori dalle gengive. Facevano male molto molto male. Sofia che era una bimba arguta aveva trovato una soluzione: Mordere. Mordere qualsiasi cosa, tutto quello che trovava e qualcosa da mordere la trovava sempre.
 
 Mordeva il bordo del tavolo. Mordeva il mordillo come se fosse un manicaretto. Mordeva la bella sedia di noce del soggiorno ereditata dalla nonna della mamma (sua bisnonna) e che valeva più di tutti gli altri mobili di casa messi insieme.
 
