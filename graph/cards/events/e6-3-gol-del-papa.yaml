@@ -1,0 +1,12 @@
+id: e6-3-gol-del-papa
+name: "Gabriel si siede; il papà esulta, calcia il pallone e spegne la TV"
+chapter: 6
+order: "6.3"
+where: salotto-di-gabriel
+on_stage: true
+involved: [gabriel-omar, papa-di-gabriel]
+after: [e6-2-capitani-giallorossi]
+facts:
+  - {text: "Gabriel si siede accanto al papà", source: "c6:195", quote: "Si sedette accanto al papà"}
+  - {text: "Il papà calcia il pallone: schermo spento", source: "c6:197", quote: "lo schermo si spense"}
+  - {text: "Gabriel gli restituisce la battuta", source: "c6:199", quote: "fai più disastri di quel difensore coi baffoni"}

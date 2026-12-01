@@ -1,0 +1,10 @@
+id: e3-1-sofia-morde
+name: "Sofia morde la sedia e le espadrillas"
+chapter: 3
+order: "3.1"
+on_stage: true
+involved: [sofia]
+after: [e2-3-leo-a-pancia-in-giu]
+facts:
+  - {text: "Morde la sedia di noce", source: "c3:71", quote: "mordeva la bella sedia di noce"}
+  - {text: "Assaggia le espadrillas", source: "c3:79", quote: "e le assaggiò"}

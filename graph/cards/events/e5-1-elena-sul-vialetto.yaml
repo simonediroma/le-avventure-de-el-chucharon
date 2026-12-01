@@ -1,0 +1,11 @@
+id: e5-1-elena-sul-vialetto
+name: "Elena si allontana in monopattino"
+chapter: 5
+order: "5.1"
+when: "pomeriggio, al tramonto"
+where: parco
+on_stage: true
+involved: [elena, genitori-di-elena]
+facts:
+  - {text: "Prende il vialetto, sempre più lontano", source: "c5:137", quote: "spinta dopo spinta, sempre più lontano"}
+  - {text: "Il papà: ci sono le macchine", source: "c5:137", quote: "ci sono le macchine!"}

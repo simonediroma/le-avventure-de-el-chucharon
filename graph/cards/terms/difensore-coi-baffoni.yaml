@@ -1,0 +1,6 @@
+id: difensore-coi-baffoni
+name: "Il difensore coi baffoni"
+summary: "La battuta del papà di Gabriel, che Gabriel gli restituisce."
+traits:
+  - {text: "Il papà: 'Fai più disastri di quel difensore coi baffoni venuto dal Messico!'", source: "c6:174", quote: "Fai più disastri di quel difensore coi baffoni venuto dal Messico!"}
+  - {text: "Gabriel la rigira al papà", source: "c6:199", quote: "fai più disastri di quel difensore coi baffoni"}

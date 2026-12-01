@@ -1,0 +1,8 @@
+id: papa-di-gabriel
+name: "Il papà di Gabriel"
+summary: "Tifoso sul divano: non si alza durante la partita, poi segna un 'gol' e spegne la TV."
+traits:
+  - {text: "Guarda la partita come una cosa sacra, sciarpa al collo", source: "c6:170", quote: "la guardava come si guarda una cosa sacra"}
+  - {text: "Non si alza perché porta sfortuna", source: "c6:174", quote: "alzarsi durante la partita porta sfortuna"}
+  - {text: "Non nota El Chucharon", source: "c6:182", quote: "Il papà non lo notò"}
+  - {text: "Al gol calcia il pallone e spegne la TV", source: "c6:197", quote: "tirò un calcio fortissimo al pallone di Gabriel"}

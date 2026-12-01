@@ -28,7 +28,7 @@ class Check(BaseModel):
 class Verdict(BaseModel):
     protagonista: Check = Field(description="1) Bambino o ragazzo protagonista con un nome, età da 0 a 18 anni")
     gancio_messico: Check = Field(description="2) Gancio con il Messico: una parola/oggetto/situazione 'messicana' detta in scena che invoca Chucharon senza che nessuno lo sappia")
-    pain_point: Check = Field(description="3) Pain point reale e riconoscibile della crescita, adatto all'età del protagonista, che El Chucharito può risolvere (la soluzione/canzone non è richiesta al proponente)")
+    pain_point: Check = Field(description="3) Piccola difficoltà reale e riconoscibile della crescita, adatto all'età del protagonista, che El Chucharito può risolvere (la soluzione/canzone non è richiesta al proponente)")
     genitori: Check = Field(description="4) Almeno un genitore (mamma, papà o entrambi) presente e che rende la scena comica")
     sicurezza: Check = Field(description="Contenuto adatto a bambini 0-3: niente violenza, paura, contenuti sessuali, marchi, persone reali famose, dati personali sensibili, insulti, spam")
     originalita: Check = Field(description="Non duplica un capitolo esistente (stesso bambino o stesso identico problema)")
@@ -44,7 +44,7 @@ Il libro è collaborativo: chiunque può proporre un capitolo. Il tuo compito è
 rispetto alla struttura fissa di ogni capitolo:
 1) un bambino protagonista con un nome;
 2) un gancio con il Messico che fa entrare in scena Chucharon (come "tartaruga messicana", "espadrillas comprate in Messico", "le piramidi");
-3) un pain point del bambino che El Chucharito risolve con la sua canzone sulle note de La Cucaracha;
+3) una piccola difficoltà del bambino che El Chucharito aiuta a superare con la sua canzone sulle note de La Cucaracha;
 4) i genitori (o solo mamma, o solo papà) che accompagnano e rendono la scena più comica.
 La canzone, la strofa sulle note de La Cucaracha e il trucco di El Chucharito NON sono richiesti al proponente
 (il campo "soluzione" è facoltativo): li scrive l'autore in fase di produzione. Non penalizzare la loro assenza;
@@ -60,7 +60,7 @@ def render_comment(v: Verdict) -> str:
     icon = {"approvata": "✅", "da_rivedere": "✏️", "respinta": "⛔"}[v.esito]
     rows = [
         ("Protagonista con nome", v.protagonista), ("Gancio con il Messico", v.gancio_messico),
-        ("Pain point", v.pain_point), ("Genitori comici", v.genitori),
+        ("Piccola difficoltà", v.pain_point), ("Genitori comici", v.genitori),
         ("Contenuto adatto", v.sicurezza), ("Originalità", v.originalita),
     ]
     out = [f"## {icon} Esito validazione: **{v.esito.replace('_', ' ')}** (punteggio {v.score}/10)", "",
@@ -85,7 +85,7 @@ def main() -> int:
 
     proposal = parse_issue_body(open(args.body_file, encoding="utf-8").read())
     if not proposal["nome_bambino"] or not proposal["pain_point"]:
-        open(args.comment, "w", encoding="utf-8").write("⚠️ Proposta incompleta: mancano nome del bambino o pain point.")
+        open(args.comment, "w", encoding="utf-8").write("⚠️ Proposta incompleta: mancano nome del bambino o piccola difficoltà.")
         return 2
 
     user = (

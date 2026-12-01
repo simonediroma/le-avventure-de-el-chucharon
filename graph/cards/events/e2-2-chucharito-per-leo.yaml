@@ -1,0 +1,11 @@
+id: e2-2-chucharito-per-leo
+name: "El Chucharito canta per Leo"
+chapter: 2
+order: "2.2"
+where: lettone
+on_stage: true
+involved: [chucharon, leo]
+after: [e2-1-tummy-time-disperato]
+facts:
+  - {text: "Arriva e si trasforma", source: "c2:56", quote: "Si era trasformato in El Chucharito"}
+  - {text: "Arcobaleno dal sombrero", source: "c2:63", quote: "dal suo giro nacque un arcobaleno"}

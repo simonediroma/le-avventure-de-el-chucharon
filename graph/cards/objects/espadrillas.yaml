@@ -2,5 +2,5 @@ id: espadrillas
 name: "Le espadrillas del papà"
 summary: "Espadrillas di paglia del papà di Sofia, portate dal Messico."
 traits:
-  - {text: "Di paglia, portate dal Messico", source: "c2:26", quote: "le espadrillas di paglia del papà"}
-  - {text: "Sofia le lascia andare ridendo", source: "c2:57", quote: "lasciò andare l'espadrillas"}
+  - {text: "Di paglia, portate dal Messico", source: "c3:79", quote: "le espadrillas di paglia del papà"}
+  - {text: "Sofia le lascia andare ridendo", source: "c3:96", quote: "lasciò andare l'espadrilla"}

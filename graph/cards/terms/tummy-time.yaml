@@ -2,4 +2,4 @@ id: tummy-time
 name: "Tummy time"
 summary: "Il tempo a pancia in giù di Leo."
 traits:
-  - {text: "Almeno tre volte al giorno, a pancia in giù", source: "c1:18", quote: "almeno tre volte al giorno"}
+  - {text: "Per Leo è una tortura", source: "c2:50", quote: "il tummy time era per lui una tortura"}

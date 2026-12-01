@@ -1,0 +1,11 @@
+id: e6-2-capitani-giallorossi
+name: "El Chucharito disegna i grandi capitani"
+chapter: 6
+order: "6.2"
+where: salotto-di-gabriel
+on_stage: true
+involved: [chucharon, gabriel-omar]
+after: [e6-1-gabriel-in-salotto]
+facts:
+  - {text: "Si trasforma nonostante il 'Io ho dieci anni'", source: "c6:186", quote: "Si era trasformato in El Chucharito"}
+  - {text: "Disegna i capitani di una volta", source: "c6:193", quote: "I grandi capitani di una volta"}

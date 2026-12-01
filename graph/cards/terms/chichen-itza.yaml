@@ -3,5 +3,5 @@ name: "Chichén Itzá"
 aliases: ["piramidi messicane"]
 summary: "Le piramidi che El Chucharito disegna per Marco."
 traits:
-  - {text: "Il papà evoca le piramidi messicane", source: "c3:26", quote: "ma un po' di piramidi messicane no?"}
-  - {text: "Chucharito disegna Chichén Itzá con l'ombra del serpente", source: "c3:55", quote: "tutta Chichén Itzá con l'ombra del serpente"}
+  - {text: "Il papà evoca le piramidi messicane", source: "c4:114", quote: "Ma un po' di piramidi messicane, no?"}
+  - {text: "El Chucharito disegna Chichén Itzá con l'ombra del serpente", source: "c4:129", quote: "tutta Chichén Itzá con l'ombra del serpente"}

@@ -1,0 +1,10 @@
+# Fonte del grafo: il testo della 2ª edizione (lo stesso usato da impagina.py e dal sito).
+# Senza questo file graph.py legge chapters/NN-*.md.
+source: edizione-2/testo.md
+titles:
+  1: "Prologo — El Chucharon si sveglia"
+  2: "La tummy time di Leo"
+  3: "I dentini di Sofia"
+  4: "La pappa di Marco"
+  5: "Epilogo — El Chucharon ritrova Elena"
+  6: "Gabriel Omar e il pallone"

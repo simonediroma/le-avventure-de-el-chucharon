@@ -1,0 +1,10 @@
+id: e1-3-escono-dal-parco
+name: "Escono tutti insieme, ma non proprio tutti"
+chapter: 1
+order: "1.3"
+where: parco
+on_stage: true
+involved: [elena, genitori-di-elena]
+after: [e1-1-elena-non-vuole-andare, e1-2-ciuccio-perso]
+facts:
+  - {text: "Elena si convince", source: "c1:32", quote: "Alla fine Elena si convinse"}

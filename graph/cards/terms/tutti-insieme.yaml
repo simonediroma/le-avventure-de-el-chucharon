@@ -2,9 +2,7 @@ id: tutti-insieme
 name: "Tutti insieme"
 summary: "La frase di Elena: apre e chiude il libro."
 traits:
-  - {text: "Frase preferita di Elena", source: "c0:14", quote: "La sua frase preferita era: tutti insieme"}
-  - {text: "Per Elena tutti vuol dire anche il ciuccio", source: "c0:26", quote: "Per Elena, tutti insieme voleva dire tutti"}
-  - {text: "Escono 'tutti insieme, ma non proprio tutti tutti'", source: "c0:28", quote: "ma non proprio tutti tutti"}
-  - {text: "Chiusura: 'evviva tutti insieme!'", source: "c4:81", quote: "evviva tutti insieme!"}
-notes:
-  - {text: "Il libro chiude l'eco del prologo: 'davvero tutti insieme'", source: "c4:83", quote: "davvero tutti insieme, tornarono a casa"}
+  - {text: "Frase preferita di Elena", source: "c1:16", quote: "Tutti insieme!"}
+  - {text: "Per Elena tutti vuol dire anche il ciuccio", source: "c1:28", quote: "Per Elena, tutti insieme voleva dire tutti"}
+  - {text: "Escono 'ma non proprio tutti tutti'", source: "c1:32", quote: "ma non proprio tutti tutti"}
+  - {text: "Chiusura: 'Evviva, tutti insieme!'", source: "c5:154", quote: "Evviva, tutti insieme!"}

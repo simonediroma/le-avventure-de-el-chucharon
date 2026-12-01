@@ -2,9 +2,9 @@ id: genitori-di-elena
 name: "Mamma e papà di Elena"
 summary: "I genitori di Elena: il papà spiega e scherza, la mamma corre quando serve."
 traits:
-  - {text: "Il papà si inginocchia e spiega che a casa ci sono i nonni", source: "c0:22", quote: "Il papà si inginocchiò davanti a lei"}
-  - {text: "Il papà non sa che Elena ha il ciuccio con sé", source: "c0:24", quote: "Quello che il papà non sapeva"}
-  - {text: "Il papà scherza: 'sembri un motociclista al confine con il Messico'", source: "c4:24", quote: "sembri un motociclista al confine con il Messico!"}
-  - {text: "La mamma corre: 'ci sono le macchine!'", source: "c4:38", quote: "Elena, fermati, ci sono le macchine!"}
+  - {text: "Il papà si inginocchia e spiega che a casa ci sono i nonni", source: "c1:26", quote: "Il papà si inginocchiò davanti a lei"}
+  - {text: "Il papà non sa che Elena ha il ciuccio con sé", source: "c1:28", quote: "Quello che il papà non sapeva"}
+  - {text: "Il papà scherza: 'sembri un motociclista al confine con il Messico'", source: "c5:137", quote: "Sembri un motociclista al confine con il Messico!"}
+  - {text: "La mamma corre", source: "c5:141", quote: "la mamma aveva cominciato a correre"}
 not_said:
   - {text: "I genitori non hanno nome."}

@@ -126,7 +126,7 @@ El Chucharon si avvicinò a Marco, che smise di parlare. Marco lo guardò con qu
 
 ## cap4-p09
 
-El Chucharito prese il sombrero, lo fece volteggiare e nell'aria cominciò a disegnare. Una piramide, due piramidi, tutta Chichén Itzá con l'ombra del serpente e le figure Maya che danzavano nell'aria calda della cucina. Proprio davanti al naso di Marco. Finalmente Marco aprì la bocca. La spalancò e, incredibilmente, non stava parlando. Il primo cucchiaio entrò, poi il secondo, poi il terzo e in un attimo il piatto era vuoto. La mamma sussurrò: *Sta mangiando!* Il papà disse sottovoce: *Incredibile! Altro che piramidi messicane: questo canovaccio è magico!*
+El Chucharito prese il sombrero, lo fece volteggiare e nell'aria cominciò a disegnare. Una piramide, due piramidi, tutta Chichén Itzá con l'ombra del serpente e le figure Maya che danzavano nell'aria calda della cucina. Proprio davanti al naso di Marco. Finalmente Marco aprì la bocca. La spalancò e, incredibilmente, non stava parlando. Il primo cucchiaio entrò, poi il secondo, poi il terzo e in un attimo il piatto era vuoto. La mamma sussurrò: *Sta mangiando!* Il papà esclamò: *Lo sapevo io! Questo canovaccio è magico, meglio delle piramidi!*
 
 ## cap5-p04
 

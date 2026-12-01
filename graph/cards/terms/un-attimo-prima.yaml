@@ -2,4 +2,5 @@ id: un-attimo-prima
 name: "Un attimo prima / un attimo dopo"
 summary: "La formula ripetuta della trasformazione."
 traits:
-  - {text: "Formula ripetuta in ogni capitolo", source: "c1:38, c2:40, c3:38, c4:44", quote: ["Un attimo prima: sombrero calato", "Un attimo prima: sombrero calato", "Un attimo prima: sombrero calato", "Un attimo prima: sombrero calato"]}
+  - {text: "Formula ripetuta", source: "c2:56, c3:87, c4:122, c6:186", quote: ["Un attimo prima: baffi lunghi e addormentati", "Un attimo prima: baffi lunghi e addormentati", "Un attimo prima: baffi lunghi e addormentati", "Un attimo prima: baffi lunghi e addormentati"]}
+  - {text: "Nel finale c'è solo 'Un attimo dopo'", source: "c5:141", quote: "Un attimo dopo: occhi spalancati e vivaci"}

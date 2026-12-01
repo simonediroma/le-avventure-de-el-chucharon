@@ -2,5 +2,4 @@ id: lingua-di-marco
 name: "La lingua di Marco"
 summary: "Le parole inventate di Marco."
 traits:
-  - {text: "Prima della pappa", source: "c3:22", quote: "abadà, meruní, costatèl vu"}
-  - {text: "Dopo Chichén Itzá", source: "c3:67", quote: "Elambra del ciuciarro! Booom!"}
+  - {text: "Prima della pappa", source: "c4:108", quote: "Abadà, merumì, cotatèlvu!"}
