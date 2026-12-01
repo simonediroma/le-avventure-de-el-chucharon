@@ -10,4 +10,4 @@ Il cappello improvvisato del papà di Marco.
 - Il papà, che non ha visto Chucharito, si prende il merito: il canovaccio è magico — `c3:61`
 
 ## notes
-- Gag: il papà crede che abbiano funzionato il suo cappello-canovaccio e le sue piramidi messicane — `c3:61`
+- Gag: il papà crede che il suo cappello-canovaccio abbia funzionato meglio delle piramidi — `c3:61`
