@@ -1,0 +1,11 @@
+id: e4-1-marco-parla
+name: "Marco parla invece di mangiare"
+chapter: 4
+order: "4.1"
+where: cucina-di-marco
+on_stage: true
+involved: [marco]
+after: [e3-2-sorriso-360-denti]
+facts:
+  - {text: "La pappa si raffredda", source: "c4:110", quote: "la pappa si raffreddava piano piano"}
+  - {text: "Il papà si mette il canovaccio in testa", source: "c4:114", quote: "se lo mise in testa"}

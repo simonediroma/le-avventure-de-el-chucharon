@@ -1,0 +1,17 @@
+id: gabriel-omar
+name: "Gabriel Omar"
+aliases: ["Gabriel"]
+summary: "Bambino di dieci anni con il pallone sempre ai piedi, tifoso giallorosso, che gioca in salotto."
+traits:
+  - {text: "Ha dieci anni e un pallone attaccato ai piedi", source: "c6:160", quote: "Gabriel Omar aveva dieci anni e un pallone attaccato ai piedi"}
+  - {text: "Giallorosso dalla testa ai piedi, capelli lunghi e mossi", source: "c6:162", quote: "Era giallorosso dalla testa ai piedi"}
+  - {text: "Trova il ciuccio roba da piccoli", source: "c6:184", quote: "Un ciuccio? Io ho dieci anni."}
+  - {text: "Ribatte al papà con la sua stessa battuta", source: "c6:199", quote: "Papà, fai più disastri di quel difensore coi baffoni."}
+state:
+  - {chapter: 6, text: "Rapito dai capitani disegnati, si siede accanto al papà a guardare la partita", source: "c6:195", quote: "Si sedette accanto al papà"}
+relations:
+  - {to: salotto-di-gabriel, type: "gioca in", source: "c6:164", quote: "Il problema era il salotto"}
+  - {to: pallone, type: "gioca con", source: "c6:160", quote: "dove andava Gabriel, andava il pallone"}
+  - {to: papa-di-gabriel, type: "figlio di", source: "c6:174", quote: "Gabriel! Fai più disastri"}
+notes:
+  - {text: "Unico protagonista non piccolissimo (10 anni) in un libro per 0–3 anni: capitolo della community."}

@@ -1,12 +1,12 @@
 # Tummy time
 
 *terms* · `tummy-time`
-Capitoli: [c1](../chapters/01.md)
+Capitoli: [c2](../chapters/02.md)
 
 Il tempo a pancia in giù di Leo.
 
 ## traits
-- Almeno tre volte al giorno, a pancia in giù — `c1:18`
+- Per Leo è una tortura — `c2:50`
 
 ## backlinks
 - [Leo](../characters/leo.md) (deve fare)

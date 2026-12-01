@@ -1,0 +1,10 @@
+id: e2-3-leo-a-pancia-in-giu
+name: "Leo rotola da solo a pancia in giù"
+chapter: 2
+order: "2.3"
+where: lettone
+on_stage: true
+involved: [leo]
+after: [e2-2-chucharito-per-leo]
+facts:
+  - {text: "Rotola da solo e sorride", source: "c2:63", quote: "senza che nessuno lo aiutasse"}

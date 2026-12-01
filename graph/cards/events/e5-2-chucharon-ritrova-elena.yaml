@@ -1,0 +1,10 @@
+id: e5-2-chucharon-ritrova-elena
+name: "El Chucharon ritrova Elena"
+chapter: 5
+order: "5.2"
+where: parco
+on_stage: true
+involved: [chucharon, elena]
+after: [e4-3-marco-mangia, e5-1-elena-sul-vialetto]
+facts:
+  - {text: "La riconosce", source: "c5:137", quote: "La mia Elenita!"}

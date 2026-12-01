@@ -1,19 +1,21 @@
 id: elena
 name: "Elena"
 aliases: ["Elenita"]
-summary: "La bambina di Chucharon: quasi tre anni, seria e decisa, la sua frase è 'tutti insieme'."
+summary: "La bambina di El Chucharon: quasi tre anni, seria e decisa, la sua frase è 'Tutti insieme!'."
 traits:
-  - {text: "Ha quasi tre anni, guance tonde e capelli scuri sugli occhi", source: "c0:12", quote: "Elena aveva quasi tre anni"}
-  - {text: "Cammina con grande serietà", source: "c0:12", quote: "lo faceva con grande serietà"}
-  - {text: "La sua frase preferita è 'tutti insieme'", source: "c0:14", quote: "La sua frase preferita era: tutti insieme"}
-  - {text: "Va in monopattino con la schiena dritta e il mento alzato", source: "c4:14", quote: "La schiena dritta, il mento alzato"}
-  - {text: "Inclina la testa di lato quando cerca di capire qualcosa", source: "c4:67", quote: "Inclinò la testa di lato"}
+  - {text: "Ha quasi tre anni, guance tonde e capelli scuri sugli occhi", source: "c1:14", quote: "Elena aveva quasi tre anni"}
+  - {text: "Cammina con grande serietà; quando dice qualcosa lo dice con tutto il cuore", source: "c1:14", quote: "lo diceva con tutto il cuore"}
+  - {text: "La sua frase preferita è 'Tutti insieme!'", source: "c1:16", quote: "La sua frase preferita era: *Tutti insieme!*"}
+  - {text: "Va in monopattino con la schiena dritta e il mento alzato", source: "c5:133", quote: "La schiena dritta, il mento alzato"}
+  - {text: "Inclina la testa di lato", source: "c5:148", quote: "Inclinò la testa di lato"}
 state:
-  - {chapter: 0, text: "Perde il ciuccio al parco senza accorgersene e torna a casa", source: "c0:24, c0:28", quote: ["lo aveva perso nell'erba alta senza accorgersene", "ma non proprio tutti tutti"]}
-  - {chapter: 4, text: "Ritrova Chucharon e lo rimette in tasca", source: "c4:69, c4:79", quote: ["ciuccio mio!", "Elena lo prese e se lo mise in tasca"]}
+  - {chapter: 1, text: "Perde il ciuccio al parco senza accorgersene e torna a casa", source: "c1:28, c1:32", quote: ["lo aveva perso nell'erba alta senza accorgersene", "ma non proprio tutti tutti come voleva lei"]}
+  - {chapter: 5, text: "Ritrova El Chucharon e capisce l'importanza di avere cura delle cose", source: "c5:150, c5:156", quote: ["Ciuccio mio!", "capì l'importanza di avere cura delle cose a cui teneva"]}
 relations:
-  - {to: genitori-di-elena, type: "figlia di", source: "c0:16", quote: "Elena era al parco con la mamma e il papà"}
-  - {to: monopattino, type: usa, source: "c4:14", quote: "Elena correva come sempre sul suo monopattino"}
-  - {to: tutti-insieme, type: dice, source: "c0:14", quote: "La sua frase preferita era: tutti insieme"}
+  - {to: genitori-di-elena, type: "figlia di", source: "c1:18", quote: "Elena era al parco con la mamma e il papà"}
+  - {to: monopattino, type: usa, source: "c5:133", quote: "aveva deciso di correre sul suo monopattino"}
+  - {to: tutti-insieme, type: dice, source: "c1:16", quote: "La sua frase preferita era"}
+notes:
+  - {text: "La morale finale ('avere cura delle cose') è esplicita: verificare che non suoni didascalica (voce: niente moralismo)", source: "c5:156", quote: "capì l'importanza di avere cura delle cose"}
 not_said:
-  - {text: "In c4 non è detto quanto tempo sia passato dal prologo."}
+  - {text: "Non è detto quanto tempo passi tra prologo ed epilogo."}

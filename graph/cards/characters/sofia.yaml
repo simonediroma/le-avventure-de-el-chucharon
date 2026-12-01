@@ -2,16 +2,14 @@ id: sofia
 name: "Sofia"
 summary: "Bimba magrissima e seria a cui spuntano i primi dentini: morde tutto."
 traits:
-  - {text: "Magra, magrissima, braccia come rametti", source: "c2:12", quote: "Sofia era una bimba magra, magrissima"}
-  - {text: "Ha sempre una faccia seria", source: "c2:12", quote: "Sofia aveva sempre una faccia seria"}
-  - {text: "Le spuntano i primi dentini e morde qualsiasi cosa", source: "c2:18", quote: "I primi dentini stavano arrivando"}
-  - {text: "Diffidente: decide se fidarsi di Chucharon", source: "c2:36", quote: "stava decidendo se fidarsi oppure no"}
-  - {text: "Bimba arguta: trova da sola la soluzione, mordere", source: "c2:18", quote: "Sofia che era una bimba arguta"}
+  - {text: "Magra, magrissima, braccia come rametti", source: "c3:71", quote: "Sofia era una bimba magra, magrissima"}
+  - {text: "Ha sempre una faccia seria", source: "c3:71", quote: "Sofia aveva sempre una faccia seria"}
+  - {text: "Bimba arguta: la sua soluzione ai dentini è mordere", source: "c3:71", quote: "Sofia, che era una bimba arguta, aveva trovato una soluzione: mordere"}
+  - {text: "Diffidente: decide se fidarsi di El Chucharon", source: "c3:87", quote: "stava decidendo se fidarsi oppure no"}
 state:
-  - {chapter: 2, text: "Ride al sorriso di 360 denti e lascia l'espadrillas", source: "c2:57", quote: "Sofia iniziò a ridere"}
+  - {chapter: 3, text: "Ride al sorriso di 360 denti, lascia l'espadrilla e i dentini iniziano a piacerle", source: "c3:96, c3:100", quote: ["Sofia iniziò a ridere", "anche i suoi dentini iniziarono a piacerle"]}
 relations:
-  - {to: sedia-di-noce, type: morde, source: "c2:20", quote: "Mordeva la bella sedia di noce del soggiorno"}
-  - {to: espadrillas, type: morde, source: "c2:26", quote: "Sofia trovò le espadrillas di paglia del papà"}
-open: []
+  - {to: sedia-di-noce, type: morde, source: "c3:71", quote: "mordeva la bella sedia di noce del soggiorno"}
+  - {to: espadrillas, type: morde, source: "c3:79", quote: "Sofia trovò le espadrillas di paglia del papà"}
 not_said:
   - {text: "L'età di Sofia non è detta."}

@@ -40,7 +40,7 @@ VIEW = G / "view"
 SNAP = G / "snapshots"
 CHAPTERS_YAML = G / "chapters.yaml"
 STATE = G / ".start.json"
-CHAPTER_DIR = ROOT / "chapters"
+CHAPTER_DIR = ROOT / "chapters"  # default source; see graph-config.yaml
 
 DEFAULT_TYPES = ["characters", "organizations", "objects", "places", "concepts", "terms", "events"]
 ENTRY_LISTS = ["traits", "state", "facts", "relations", "not_said", "open", "notes"]
@@ -129,8 +129,40 @@ def parse_front(text):
     return (yaml.safe_load(m.group(1)) or {}) if m else {}
 
 
+GRAPH_CONFIG = ROOT / "graph-config.yaml"
+
+
+def chapters_from_pages(cfg):
+    """Single source file with '## capN-pXX' page sections (e.g. edizione-2/testo.md).
+    Chapter N = the whole file with every line outside capN sections blanked, so line
+    numbers are the real line numbers of the source file. Version = hash of the chapter text."""
+    import hashlib
+    src = ROOT / cfg["source"]
+    lines = src.read_text(encoding="utf-8").splitlines()
+    owner, cur = [], None
+    for l in lines:
+        m = re.match(r"^##\s+cap(\d+)-p", l)
+        if m:
+            cur = int(m.group(1))
+        elif l.startswith("## ") or l.startswith("<!--"):
+            cur = None
+        owner.append(cur)
+    res = {}
+    titles = {int(k): v for k, v in (cfg.get("titles") or {}).items()}
+    for n in sorted({o for o in owner if o is not None}):
+        text = "\n".join(l if o == n else "" for l, o in zip(lines, owner)) + "\n"
+        res[n] = {"file": cfg["source"], "title": titles.get(n, f"cap{n}"),
+                  "version": hashlib.sha1(text.encode("utf-8")).hexdigest()[:8],
+                  "status": "complete", "text": text}
+    return res
+
+
 def chapters():
-    """{n: {file, title, version, status, text}} from chapters/NN-*.md."""
+    """{n: {file, title, version, status, text}} from chapters/NN-*.md,
+    or from the source named in graph-config.yaml."""
+    cfg = load_yaml(GRAPH_CONFIG, {}) or {}
+    if cfg.get("source"):
+        return chapters_from_pages(cfg)
     res = {}
     for p in sorted(CHAPTER_DIR.glob("*.md")):
         m = re.match(r"^(\d+)", p.name)

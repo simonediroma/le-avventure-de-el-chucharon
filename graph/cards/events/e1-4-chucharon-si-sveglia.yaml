@@ -1,0 +1,11 @@
+id: e1-4-chucharon-si-sveglia
+name: "El Chucharon si sveglia e vola via"
+chapter: 1
+order: "1.4"
+where: parco
+on_stage: true
+involved: [chucharon]
+after: [e1-3-escono-dal-parco]
+facts:
+  - {text: "Apre gli occhi con uno sbadiglio", source: "c1:42", quote: "aprì gli occhi con un grande sbadiglio"}
+  - {text: "Sente 'tartaruga messicana' e vola via", source: "c1:42", quote: "E volò via in un baleno"}

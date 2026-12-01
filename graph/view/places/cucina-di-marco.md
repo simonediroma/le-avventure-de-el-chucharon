@@ -1,15 +1,14 @@
 # La cucina di Marco
 
 *places* · `cucina-di-marco`
-Capitoli: [c3](../chapters/03.md)
+Capitoli: [c4](../chapters/04.md)
 
-Dove Marco mangia la pappa nel seggiolone.
+Dove Marco mangia la pappa.
 
 ## traits
-- Marco nel seggiolone davanti al piatto — `c3:18`
-- Chucharito disegna Chichén Itzá nell'aria calda della cucina — `c3:55`
+- El Chucharito disegna Chichén Itzá nell'aria calda della cucina — `c4:129`
 
 ## backlinks
-- [Marco parla invece di mangiare](../events/e3-1-marco-parla.md) (where)
-- [El Chucharito disegna Chichén Itzá](../events/e3-2-chichen-itza.md) (where)
-- [Marco mangia tutta la pappa](../events/e3-3-marco-mangia.md) (where)
+- [Marco parla invece di mangiare](../events/e4-1-marco-parla.md) (where)
+- [El Chucharito disegna Chichén Itzá](../events/e4-2-chichen-itza.md) (where)
+- [Marco mangia tutta la pappa](../events/e4-3-marco-mangia.md) (where)

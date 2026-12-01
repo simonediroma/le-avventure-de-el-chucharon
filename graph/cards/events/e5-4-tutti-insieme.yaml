@@ -1,0 +1,12 @@
+id: e5-4-tutti-insieme
+name: "El Chucharon resta: tornano a casa tutti insieme"
+chapter: 5
+order: "5.4"
+where: parco
+on_stage: true
+involved: [chucharon, elena, genitori-di-elena]
+after: [e5-3-elena-si-ferma]
+facts:
+  - {text: "I baffi fremono come quella prima sera", source: "c5:154", quote: "fremettero come quella prima sera al parco"}
+  - {text: "Elena lo mette nella tasca del vestitino", source: "c5:154", quote: "se lo mise nella tasca del vestitino"}
+  - {text: "Tornano davvero tutti insieme", source: "c5:156", quote: "davvero tutti insieme, tornarono a casa"}

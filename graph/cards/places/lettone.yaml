@@ -1,5 +1,5 @@
 id: lettone
 name: "Il lettone"
-summary: "Il grande letto morbido in camera da letto dove Leo fa il tummy time."
+summary: "Il grande letto morbido dove Leo fa il tummy time."
 traits:
-  - {text: "Grande e morbido, in camera da letto", source: "c1:22", quote: "sul grande lettone morbido in camera da letto"}
+  - {text: "Grande e morbido", source: "c2:50", quote: "sul grande lettone morbido"}

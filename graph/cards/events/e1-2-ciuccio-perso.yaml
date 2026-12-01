@@ -1,0 +1,9 @@
+id: e1-2-ciuccio-perso
+name: "Elena perde il ciuccio nell'erba"
+chapter: 1
+order: "1.2"
+where: parco
+on_stage: false
+involved: [elena, chucharon]
+facts:
+  - {text: "Perso nell'erba alta senza accorgersene", source: "c1:28", quote: "lo aveva perso nell'erba alta senza accorgersene"}

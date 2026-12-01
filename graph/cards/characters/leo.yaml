@@ -1,13 +1,13 @@
 id: leo
 name: "Leo"
-summary: "Neonato cicciotto e pigro che odia il tummy time."
+summary: "Neonato tondo e pigro che odia il tummy time."
 traits:
-  - {text: "Ha pochi mesi ed è cicciottissimo", source: "c1:12", quote: "Leo aveva pochi mesi"}
-  - {text: "Percentile altissimo per il pediatra", source: "c1:12", quote: "percentile altissimo!"}
-  - {text: "Pigro su tutto tranne che per la poppata", source: "c1:20", quote: "pigro su tutto tranne che per la poppata"}
-  - {text: "A pancia in giù dondola come una tartaruga e poi urla", source: "c1:22", quote: "dondolare come una tartaruga a molla"}
+  - {text: "Ha pochi mesi, tondo e morbido", source: "c2:46", quote: "Leo aveva pochi mesi ed era un bambino tondo e morbido"}
+  - {text: "Percentile altissimo per il pediatra", source: "c2:46", quote: "Percentile altissimo!"}
+  - {text: "Pigro in tutto tranne che nella poppata", source: "c2:50", quote: "pigro in tutto tranne che nella poppata"}
+  - {text: "A pancia in giù dondola come una tartaruga a molla e poi urla", source: "c2:50", quote: "iniziava a dondolare come una tartaruga a molla"}
 state:
-  - {chapter: 1, text: "Segue El Chucharito e rotola da solo a pancia in giù", source: "c1:55", quote: "rotolò a pancia in giù sul morbido letto"}
+  - {chapter: 2, text: "Segue El Chucharito e rotola da solo a pancia in giù", source: "c2:63", quote: "rotolò a pancia in giù sul morbido letto"}
 relations:
-  - {to: tummy-time, type: "deve fare", source: "c1:16", quote: "Un problema che si chiamava tummy time"}
-  - {to: lettone, type: "fa il tummy time su", source: "c1:22", quote: "sul grande lettone morbido in camera da letto"}
+  - {to: tummy-time, type: "deve fare", source: "c2:50", quote: "il tummy time era per lui una tortura"}
+  - {to: lettone, type: "fa il tummy time su", source: "c2:50", quote: "sul grande lettone morbido"}

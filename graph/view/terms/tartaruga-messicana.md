@@ -1,13 +1,13 @@
 # Tartaruga messicana
 
 *terms* · `tartaruga-messicana`
-Capitoli: [c0](../chapters/00.md), [c1](../chapters/01.md)
+Capitoli: [c1](../chapters/01.md), [c2](../chapters/02.md)
 
-Il gioco del papà di Leo; la voce che Chucharon sente nel prologo.
+Il gioco del papà di Leo; la voce che El Chucharon sente nel prologo.
 
 ## traits
-- Chucharon sente da lontano '...tartaruga messicana...' — `c0:46`
-- Il papà propone a Leo la tartaruga messicana — `c1:26`
+- El Chucharon sente da lontano '…tartaruga messicana…' — `c1:42`
+- Il papà propone a Leo la tartaruga messicana — `c2:52`
 
 ## notes
-- Ponte tra prologo e c1: la voce sentita da Chucharon è quella del papà di Leo.
+- Ponte tra prologo e c2: la voce sentita da El Chucharon è quella del papà di Leo.

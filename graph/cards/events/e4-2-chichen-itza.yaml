@@ -1,0 +1,10 @@
+id: e4-2-chichen-itza
+name: "El Chucharito disegna Chichén Itzá"
+chapter: 4
+order: "4.2"
+where: cucina-di-marco
+on_stage: true
+involved: [chucharon, marco]
+after: [e4-1-marco-parla]
+facts:
+  - {text: "Piramidi nell'aria", source: "c4:129", quote: "Una piramide, due piramidi"}

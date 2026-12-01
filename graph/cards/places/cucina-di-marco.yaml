@@ -1,6 +1,5 @@
 id: cucina-di-marco
 name: "La cucina di Marco"
-summary: "Dove Marco mangia la pappa nel seggiolone."
+summary: "Dove Marco mangia la pappa."
 traits:
-  - {text: "Marco nel seggiolone davanti al piatto", source: "c3:18", quote: "misero Marco nel seggiolone"}
-  - {text: "Chucharito disegna Chichén Itzá nell'aria calda della cucina", source: "c3:55", quote: "nell'aria calda della cucina"}
+  - {text: "El Chucharito disegna Chichén Itzá nell'aria calda della cucina", source: "c4:129", quote: "nell'aria calda della cucina"}

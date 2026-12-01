@@ -1,0 +1,7 @@
+id: pallone
+name: "Il pallone di Gabriel"
+summary: "Sempre ai piedi di Gabriel, anche in casa."
+traits:
+  - {text: "Va dove va Gabriel", source: "c6:160", quote: "dove andava Gabriel, andava il pallone"}
+  - {text: "Colpisce divano, libreria e lampadario", source: "c6:164", quote: "contro il lampadario, che dondolò offeso"}
+  - {text: "Colpito dal papà, spegne la TV", source: "c6:197", quote: "Il pallone colpì il telecomando e lo schermo si spense"}

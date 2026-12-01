@@ -1,0 +1,6 @@
+id: salotto-di-gabriel
+name: "Il salotto di Gabriel"
+summary: "Il salotto che Gabriel scambia per uno stadio."
+traits:
+  - {text: "Non è uno stadio", source: "c6:164", quote: "Il salotto non era uno stadio"}
+  - {text: "Il vaso dei fiori già sostituito tre volte", source: "c6:166", quote: "Il vaso dei fiori era già stato sostituito tre volte"}

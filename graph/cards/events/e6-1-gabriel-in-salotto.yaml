@@ -1,0 +1,11 @@
+id: e6-1-gabriel-in-salotto
+name: "Gabriel gioca a pallone in salotto durante la partita"
+chapter: 6
+order: "6.1"
+when: domenica
+where: salotto-di-gabriel
+on_stage: true
+involved: [gabriel-omar, papa-di-gabriel]
+facts:
+  - {text: "TUM contro il divano, la libreria, il lampadario", source: "c6:164", quote: "contro il divano"}
+  - {text: "Il papà gli dice di sedersi a guardare la partita", source: "c6:174", quote: "siediti qui con me e guardati la partita!"}

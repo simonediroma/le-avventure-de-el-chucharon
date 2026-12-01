@@ -1,0 +1,10 @@
+id: e4-3-marco-mangia
+name: "Marco mangia tutta la pappa"
+chapter: 4
+order: "4.3"
+where: cucina-di-marco
+on_stage: true
+involved: [marco]
+after: [e4-2-chichen-itza]
+facts:
+  - {text: "Piatto vuoto", source: "c4:129", quote: "in un attimo il piatto era vuoto"}
