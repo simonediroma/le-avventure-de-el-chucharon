@@ -1,0 +1,68 @@
+{
+  "_comment": "Capitoli del libro (2ª edizione, edizione-2/pagine.json). 'id' = prefisso delle pagine. I capitoli 'core' (prologo/epilogo) sono sempre inclusi nel PDF personalizzato.",
+  "chapters": [
+    {
+      "id": "cap1",
+      "slug": "cap1-prologo",
+      "kind": "core",
+      "title": "Prologo",
+      "child": "Elena",
+      "pain_point": "Elena perde il suo ciuccio al parco",
+      "author": "Simone Razzano"
+    },
+    {
+      "id": "cap2",
+      "slug": "cap2-leo",
+      "kind": "story",
+      "title": "La tummy time di Leo",
+      "child": "Leo",
+      "pain_point": "Il tummy time è una tortura",
+      "mexico_hook": "la tartaruga messicana",
+      "parents": "mamma e papà",
+      "author": "Simone Razzano"
+    },
+    {
+      "id": "cap3",
+      "slug": "cap3-sofia",
+      "kind": "story",
+      "title": "I dentini di Sofia",
+      "child": "Sofia",
+      "pain_point": "I dentini fanno male",
+      "mexico_hook": "le espadrillas portate dal Messico",
+      "parents": "mamma e papà",
+      "author": "Simone Razzano"
+    },
+    {
+      "id": "cap4",
+      "slug": "cap4-marco",
+      "kind": "story",
+      "title": "La pappa di Marco",
+      "child": "Marco",
+      "pain_point": "Non vuole mangiare la pappa",
+      "mexico_hook": "le piramidi messicane",
+      "parents": "mamma e papà",
+      "author": "Simone Razzano"
+    },
+    {
+      "id": "cap6",
+      "slug": "cap6-gabriel-omar",
+      "kind": "story",
+      "title": "Il pallone di Gabriel",
+      "child": "Gabriel Omar",
+      "pain_point": "Gabriel gioca a pallone in salotto anche durante la partita in TV e distrugge tutto, mentre il papà lo sgrida dal divano.",
+      "mexico_hook": "Il papà, sdraiato sul divano, gli urla: 'Fai più disastri di quel difensore coi baffoni venuto dal Messico!', mentre in TV la telecamera inquadra un tifoso con un enorme sombrero in tribuna.",
+      "parents": "solo papà",
+      "author": "simone di roma",
+      "issue": 17
+    },
+    {
+      "id": "cap5",
+      "slug": "cap5-epilogo",
+      "kind": "core",
+      "title": "Epilogo",
+      "child": "Elena",
+      "pain_point": "El Chucharon ritrova Elena",
+      "author": "Simone Razzano"
+    }
+  ]
+}

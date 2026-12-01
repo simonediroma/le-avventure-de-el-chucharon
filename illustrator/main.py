@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Chucharon Illustrator — genera illustrazioni per Le Avventure di Chucharon
+Chucharon Illustrator — genera illustrazioni per Le Avventure de El Chucharon
 usando Gemini via generate_content.
 
 SETUP (una volta sola):
@@ -168,6 +168,8 @@ SETTING_REF_NAMES: dict[str, str] = _CFG.get("setting_ref_names", {
 })
 
 IMAGE_MODELS = [
+    "gemini-3-pro-image",
+    "gemini-3.1-flash-image",
     "gemini-3.1-flash-image-preview",
     "gemini-3-pro-image-preview",
     "gemini-2.5-flash-image",
@@ -488,6 +490,17 @@ def list_image_models(client):
 
 def detect_model(client) -> str | None:
     available = {m.name.split("/")[-1] for m in client.models.list()}
+    # Modello imposto da generator.config.json → "image_model": niente ripieghi silenziosi
+    # su modelli più deboli (stile e coerenza dei personaggi peggiorano molto).
+    wanted = _CFG.get("image_model")
+    if wanted:
+        if wanted in available:
+            return wanted
+        imgs = sorted(a for a in available if "image" in a or "banana" in a)
+        print(f"❌ Modello immagini richiesto '{wanted}' non disponibile su questa chiave.")
+        print(f"   Modelli immagine disponibili: {', '.join(imgs) or 'nessuno'}")
+        print("   Verifica la fatturazione del progetto Google o cambia 'image_model' in generator.config.json.")
+        return None
     for candidate in IMAGE_MODELS:
         if candidate in available:
             return candidate
@@ -504,6 +517,7 @@ def generate_with_gemini(
     prompt: str,
     output_path: Path,
     context_images: list[tuple[bytes, str]],
+    aspect: str | None = None,
 ) -> bool:
     """
     Genera un'immagine con immagini di contesto etichettate.
@@ -576,6 +590,8 @@ def generate_with_gemini(
         contents=parts,
         config=types.GenerateContentConfig(
             response_modalities=["IMAGE", "TEXT"],
+            # Formato reale dell'immagine (non solo un suggerimento nel prompt)
+            image_config=types.ImageConfig(aspect_ratio=aspect) if aspect else None,
         ),
     )
 
@@ -594,7 +610,8 @@ def generate_with_gemini(
 # Consistency check
 # ---------------------------------------------------------------------------
 
-EVAL_MODEL = "gemini-3-pro-preview"   # modello testuale per la valutazione (no image output)
+# Modello testuale per la valutazione (no image output). Configurabile in generator.config.json → "eval_model".
+EVAL_MODEL = _CFG.get("eval_model", "gemini-2.5-flash")
 
 
 def _extract_text(response) -> str | None:
@@ -618,7 +635,7 @@ def _strip_json(raw: str) -> str:
     return raw.strip()
 
 CONSISTENCY_PROMPT_TEMPLATE = """\
-You are a visual consistency checker for a children's picture book called "Le Avventure di Chucharon".
+You are a visual consistency checker for a children's picture book called "Le Avventure de El Chucharon".
 
 CHARACTER RULES (these are the ground truth — every illustration must follow them exactly):
 {character_rules}
@@ -1180,7 +1197,7 @@ def main():
 
         print(f"\n🖌️  Rigenero {target_id}  |  {len(explicit_refs)} refs esplicite + {len(auto_ctx)} auto-ctx  ...", end=" ", flush=True)
         try:
-            ok = generate_with_gemini(client, model, full_prompt, out_path, context_imgs)
+            ok = generate_with_gemini(client, model, full_prompt, out_path, context_imgs, aspect=args.aspect)
             print(f"✅  {out_path.relative_to(SCRIPT_DIR)}" if ok else "⚠️  risposta vuota")
         except Exception as exc:
             print(f"❌  {exc}")
@@ -1263,8 +1280,11 @@ def main():
 
     if args.chapter != "all":
         all_prompts = [p for p in all_prompts if p["chapter"] == CHAPTER_FILTER_MAP[args.chapter]]
-    if args.only:
-        ids = {x.strip().upper() for x in args.only.split(",")}
+    if args.only is not None:
+        ids = {x.strip().upper() for x in args.only.split(",") if x.strip()}
+        if not ids:
+            print("❌ --only vuoto: nessuna scena indicata (evito di processare tutto il libro).")
+            raise SystemExit(1)
         all_prompts = [p for p in all_prompts if p["id"] in ids]
 
     if not all_prompts:
@@ -1335,7 +1355,7 @@ def main():
                 all_ctx = consistent_imgs + ctx
 
                 try:
-                    ok = generate_with_gemini(client, model, full_prompt, out_path, all_ctx)
+                    ok = generate_with_gemini(client, model, full_prompt, out_path, all_ctx, aspect=args.aspect)
                     print("✅" if ok else "⚠️  risposta vuota")
                 except Exception as exc:
                     print(f"❌  {exc}")
@@ -1401,7 +1421,7 @@ def main():
             )
 
         try:
-            ok = generate_with_gemini(client, model, full_prompt, out_path, context_imgs)
+            ok = generate_with_gemini(client, model, full_prompt, out_path, context_imgs, aspect=args.aspect)
             if ok:
                 ctx_note = f"  +{len(context_imgs)} ctx" if context_imgs else ""
                 print(f"✅  {out_path.relative_to(SCRIPT_DIR)}{ctx_note}")
@@ -1426,6 +1446,8 @@ def main():
     print(f"⏭️  Saltate   : {skipped}")
     print(f"❌ Fallite   : {failed}")
     print(f"📁 Output    : {OUTPUT_DIR.resolve()}")
+    if failed:
+        raise SystemExit(1)  # in CI il job deve fermarsi se qualche illustrazione non è stata generata
 
 
 if __name__ == "__main__":
