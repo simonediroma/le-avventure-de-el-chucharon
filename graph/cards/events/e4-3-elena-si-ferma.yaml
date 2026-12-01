@@ -9,5 +9,5 @@ after: [e4-2-chucharon-ritrova-elena]
 facts:
   - {text: "Disegna montagne e un tramonto al confine con il Messico", source: "c4:61", quote: "Montagne lontane, un tramonto arancione"}
   - {text: "Elena si ferma", source: "c4:63", quote: "Elena si fermò."}
-open:
-  - {text: "'come quella prima mattina al parco', ma nel prologo Chucharon si sveglia la sera al tramonto", source: "c4:75", quote: "come quella prima mattina al parco"}
+notes:
+  - {text: "'Quella prima mattina al parco': Elena era arrivata al parco di mattina, Chucharon si sveglia la sera (scelta dell'autore)", source: "c4:75", quote: "come quella prima mattina al parco"}

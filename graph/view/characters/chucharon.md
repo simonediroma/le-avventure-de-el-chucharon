@@ -50,9 +50,7 @@ Il ciuccio magico di Elena, con sombrero e baffi: perso al parco, viaggia per ri
 - Il testo non dice da dove venga la magia di Chucharon.
 - Non è detto come Chucharon arrivi da un bambino all'altro.
 
-## open
-- Il superpotere cambia a ogni capitolo (c1 'nascosto', c2 farsi amare, c3 far dimenticare, c4 'mai fallito'): voluto o da uniformare?
-- c4 dice 'l'aria di chi aveva camminato tanto', ma Chucharon vola sempre — `c4:30`
-
 ## notes
-- Spagnolo maccheronico ('vamos a veder', 'Es aquí', 'Tu es Elenita mia'): verificare che sia voluto — `c0:48, c4:34, c4:57`
+- Il superpotere cambia a ogni racconto: scelta dell'autore.
+- 'Aveva camminato tanto' vuol dire 'aveva fatto tanta strada' (anche se vola): scelta dell'autore. — `c4:30`
+- Spagnolo maccheronico ('vamos a veder', 'Es aquí', 'Tu es Elenita mia'): voluto — `c0:48, c4:34, c4:57`

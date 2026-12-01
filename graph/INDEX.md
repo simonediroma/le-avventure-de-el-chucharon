@@ -55,10 +55,7 @@
 - [Tutti insieme](view/terms/tutti-insieme.md) — La frase di Elena: apre e chiude il libro.
 - [Un attimo prima / un attimo dopo](view/terms/un-attimo-prima.md) — La formula ripetuta della trasformazione.
 
-## Open points (5)
+## Open points (2)
 
-- [El Chucharon](view/characters/chucharon.md): Il superpotere cambia a ogni capitolo (c1 'nascosto', c2 farsi amare, c3 far dimenticare, c4 'mai fallito'): voluto o da uniformare?
-- [El Chucharon](view/characters/chucharon.md): c4 dice 'l'aria di chi aveva camminato tanto', ma Chucharon vola sempre
 - [Sofia](view/characters/sofia.md): Refuso probabile: 'una bomba arguta' (bimba?)
 - [Il canovaccio](view/objects/canovaccio.md): Battuta del papà poco chiara: 'meglio che con le piramidi messicane il canovaccio è magico!'
-- [Il disegno del confine ferma Elena](view/events/e4-3-elena-si-ferma.md): 'come quella prima mattina al parco', ma nel prologo Chucharon si sveglia la sera al tramonto

@@ -16,5 +16,5 @@ Capitoli: [c4](../chapters/04.md)
 ## backlinks
 - [Chucharon resta: tornano a casa tutti insieme](e4-4-tutti-insieme.md) (after)
 
-## open
-- 'come quella prima mattina al parco', ma nel prologo Chucharon si sveglia la sera al tramonto — `c4:75`
+## notes
+- 'Quella prima mattina al parco': Elena era arrivata al parco di mattina, Chucharon si sveglia la sera (scelta dell'autore) — `c4:75`

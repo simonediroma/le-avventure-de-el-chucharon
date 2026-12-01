@@ -233,19 +233,17 @@
       "text": "Non è detto come Chucharon arrivi da un bambino all'altro."
      }
     ],
-    "open": [
-     {
-      "text": "Il superpotere cambia a ogni capitolo (c1 'nascosto', c2 farsi amare, c3 far dimenticare, c4 'mai fallito'): voluto o da uniformare?"
-     },
-     {
-      "text": "c4 dice 'l'aria di chi aveva camminato tanto', ma Chucharon vola sempre",
-      "source": "c4:30",
-      "quote": "l'aria di chi aveva camminato tanto"
-     }
-    ],
     "notes": [
      {
-      "text": "Spagnolo maccheronico ('vamos a veder', 'Es aquí', 'Tu es Elenita mia'): verificare che sia voluto",
+      "text": "Il superpotere cambia a ogni racconto: scelta dell'autore."
+     },
+     {
+      "text": "'Aveva camminato tanto' vuol dire 'aveva fatto tanta strada' (anche se vola): scelta dell'autore.",
+      "source": "c4:30",
+      "quote": "l'aria di chi aveva camminato tanto"
+     },
+     {
+      "text": "Spagnolo maccheronico ('vamos a veder', 'Es aquí', 'Tu es Elenita mia'): voluto",
       "source": "c0:48, c4:34, c4:57",
       "quote": [
        "vamos a veder!",
@@ -801,9 +799,9 @@
       "quote": "Elena si fermò."
      }
     ],
-    "open": [
+    "notes": [
      {
-      "text": "'come quella prima mattina al parco', ma nel prologo Chucharon si sveglia la sera al tramonto",
+      "text": "'Quella prima mattina al parco': Elena era arrivata al parco di mattina, Chucharon si sveglia la sera (scelta dell'autore)",
       "source": "c4:75",
       "quote": "come quella prima mattina al parco"
      }
