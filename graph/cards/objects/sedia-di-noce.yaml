@@ -1,0 +1,7 @@
+id: sedia-di-noce
+name: "La sedia di noce"
+summary: "Sedia della bisnonna, il mobile più prezioso di casa di Sofia."
+traits:
+  - {text: "Ereditata dalla nonna della mamma, vale più di tutti gli altri mobili", source: "c2:20", quote: "ereditata dalla nonna della mamma"}
+  - {text: "La mamma conta le tacche", source: "c2:24", quote: "La mamma contò le tacche sulla sedia"}
+  - {text: "I segni restano, ma sembrano quasi un disegno", source: "c2:65", quote: "sembravano quasi un disegno"}

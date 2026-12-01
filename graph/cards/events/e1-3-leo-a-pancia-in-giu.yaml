@@ -1,0 +1,11 @@
+id: e1-3-leo-a-pancia-in-giu
+name: "Leo rotola da solo a pancia in giù"
+chapter: 1
+order: "1.3"
+where: lettone
+on_stage: true
+involved: [leo, chucharon]
+after: [e1-2-chucharito-per-leo]
+facts:
+  - {text: "Rotola da solo e sorride", source: "c1:55", quote: "da solo, senza che nessuno lo aiutasse"}
+  - {text: "Chucharon sparisce", source: "c1:61", quote: "strizzò l'occhio, e sparì"}

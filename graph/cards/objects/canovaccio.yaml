@@ -1,0 +1,9 @@
+id: canovaccio
+name: "Il canovaccio"
+summary: "Il cappello improvvisato del papà di Marco."
+traits:
+  - {text: "Il papà se lo mette in testa come un cappello", source: "c3:26", quote: "prese il canovaccio dalla cucina e se lo mise in testa"}
+  - {text: "Il papà, che non ha visto Chucharito, si prende il merito: il canovaccio è magico", source: "c3:61", quote: "Questo canovaccio è magico"}
+open: []
+notes:
+  - {text: "Gag: il papà crede che il suo cappello-canovaccio abbia funzionato meglio delle piramidi", source: "c3:61", quote: "meglio delle piramidi!"}

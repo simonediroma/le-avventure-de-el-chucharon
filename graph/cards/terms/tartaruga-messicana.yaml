@@ -1,0 +1,8 @@
+id: tartaruga-messicana
+name: "Tartaruga messicana"
+summary: "Il gioco del papà di Leo; la voce che Chucharon sente nel prologo."
+traits:
+  - {text: "Chucharon sente da lontano '...tartaruga messicana...'", source: "c0:46", quote: "...tartaruga messicana..."}
+  - {text: "Il papà propone a Leo la tartaruga messicana", source: "c1:26", quote: "facciamo ancora una volta insieme la tartaruga messicana"}
+notes:
+  - {text: "Ponte tra prologo e c1: la voce sentita da Chucharon è quella del papà di Leo."}

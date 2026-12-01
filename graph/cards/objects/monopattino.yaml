@@ -1,0 +1,7 @@
+id: monopattino
+name: "Il monopattino di Elena"
+summary: "Con il manubrio altissimo: per il papà è un chopper."
+traits:
+  - {text: "Il papà lo prende per tornare a casa", source: "c0:16", quote: "il papà aveva preso il monopattino"}
+  - {text: "Manubrio altissimo, più alto di Elena", source: "c4:14", quote: "le mani poggiate sul manubrio altissimo"}
+  - {text: "Il papà lo chiama chopper", source: "c4:24", quote: "dove vai con il tuo chopper?"}

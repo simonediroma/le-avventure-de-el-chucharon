@@ -1,0 +1,8 @@
+id: canzone-chucharito
+name: "La canzone di El Chucharito"
+summary: "Strofa sulle note de La Cucaracha, con versi diversi per ogni bambino."
+traits:
+  - {text: "c1: 'forza Leo alza la testa!'", source: "c1:47", quote: "forza Leo alza la testa!"}
+  - {text: "c2: 'fai uscire quei dentini!'", source: "c2:49", quote: "fai uscire quei dentini!"}
+  - {text: "c3: 'metti il cucchiaio in bocca!'", source: "c3:49", quote: "metti il cucchiaio in bocca!"}
+  - {text: "c4: 'fermati, non andar via!'", source: "c4:55", quote: "fermati, non andar via!"}

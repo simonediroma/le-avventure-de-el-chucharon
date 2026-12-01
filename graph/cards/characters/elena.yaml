@@ -1,0 +1,19 @@
+id: elena
+name: "Elena"
+aliases: ["Elenita"]
+summary: "La bambina di Chucharon: quasi tre anni, seria e decisa, la sua frase è 'tutti insieme'."
+traits:
+  - {text: "Ha quasi tre anni, guance tonde e capelli scuri sugli occhi", source: "c0:12", quote: "Elena aveva quasi tre anni"}
+  - {text: "Cammina con grande serietà", source: "c0:12", quote: "lo faceva con grande serietà"}
+  - {text: "La sua frase preferita è 'tutti insieme'", source: "c0:14", quote: "La sua frase preferita era: tutti insieme"}
+  - {text: "Va in monopattino con la schiena dritta e il mento alzato", source: "c4:14", quote: "La schiena dritta, il mento alzato"}
+  - {text: "Inclina la testa di lato quando cerca di capire qualcosa", source: "c4:67", quote: "Inclinò la testa di lato"}
+state:
+  - {chapter: 0, text: "Perde il ciuccio al parco senza accorgersene e torna a casa", source: "c0:24, c0:28", quote: ["lo aveva perso nell'erba alta senza accorgersene", "ma non proprio tutti tutti"]}
+  - {chapter: 4, text: "Ritrova Chucharon e lo rimette in tasca", source: "c4:69, c4:79", quote: ["ciuccio mio!", "Elena lo prese e se lo mise in tasca"]}
+relations:
+  - {to: genitori-di-elena, type: "figlia di", source: "c0:16", quote: "Elena era al parco con la mamma e il papà"}
+  - {to: monopattino, type: usa, source: "c4:14", quote: "Elena correva come sempre sul suo monopattino"}
+  - {to: tutti-insieme, type: dice, source: "c0:14", quote: "La sua frase preferita era: tutti insieme"}
+not_said:
+  - {text: "In c4 non è detto quanto tempo sia passato dal prologo."}

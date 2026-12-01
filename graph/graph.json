@@ -1,0 +1,1962 @@
+{
+ "nodes": [
+  {
+   "id": "canovaccio",
+   "type": "objects",
+   "name": "Il canovaccio",
+   "chapters": [
+    3
+   ],
+   "data": {
+    "id": "canovaccio",
+    "name": "Il canovaccio",
+    "summary": "Il cappello improvvisato del papà di Marco.",
+    "traits": [
+     {
+      "text": "Il papà se lo mette in testa come un cappello",
+      "source": "c3:26",
+      "quote": "prese il canovaccio dalla cucina e se lo mise in testa"
+     },
+     {
+      "text": "Il papà, che non ha visto Chucharito, si prende il merito: il canovaccio è magico",
+      "source": "c3:61",
+      "quote": "Questo canovaccio è magico"
+     }
+    ],
+    "open": [],
+    "notes": [
+     {
+      "text": "Gag: il papà crede che il suo cappello-canovaccio abbia funzionato meglio delle piramidi",
+      "source": "c3:61",
+      "quote": "meglio delle piramidi!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "canzone-chucharito",
+   "type": "terms",
+   "name": "La canzone di El Chucharito",
+   "chapters": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "data": {
+    "id": "canzone-chucharito",
+    "name": "La canzone di El Chucharito",
+    "summary": "Strofa sulle note de La Cucaracha, con versi diversi per ogni bambino.",
+    "traits": [
+     {
+      "text": "c1: 'forza Leo alza la testa!'",
+      "source": "c1:47",
+      "quote": "forza Leo alza la testa!"
+     },
+     {
+      "text": "c2: 'fai uscire quei dentini!'",
+      "source": "c2:49",
+      "quote": "fai uscire quei dentini!"
+     },
+     {
+      "text": "c3: 'metti il cucchiaio in bocca!'",
+      "source": "c3:49",
+      "quote": "metti il cucchiaio in bocca!"
+     },
+     {
+      "text": "c4: 'fermati, non andar via!'",
+      "source": "c4:55",
+      "quote": "fermati, non andar via!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "chichen-itza",
+   "type": "terms",
+   "name": "Chichén Itzá",
+   "chapters": [
+    3
+   ],
+   "data": {
+    "id": "chichen-itza",
+    "name": "Chichén Itzá",
+    "aliases": [
+     "piramidi messicane"
+    ],
+    "summary": "Le piramidi che El Chucharito disegna per Marco.",
+    "traits": [
+     {
+      "text": "Il papà evoca le piramidi messicane",
+      "source": "c3:26",
+      "quote": "ma un po' di piramidi messicane no?"
+     },
+     {
+      "text": "Chucharito disegna Chichén Itzá con l'ombra del serpente",
+      "source": "c3:55",
+      "quote": "tutta Chichén Itzá con l'ombra del serpente"
+     }
+    ]
+   }
+  },
+  {
+   "id": "chucharon",
+   "type": "characters",
+   "name": "El Chucharon",
+   "chapters": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "data": {
+    "id": "chucharon",
+    "name": "El Chucharon",
+    "aliases": [
+     "Chucharon",
+     "El Chucharito",
+     "Chucharito"
+    ],
+    "summary": "Il ciuccio magico di Elena, con sombrero e baffi: perso al parco, viaggia per ritrovarla e intanto aiuta altri bambini.",
+    "traits": [
+     {
+      "text": "È il ciuccio preferito di Elena, quello speciale con il sombrero e i baffi lunghi",
+      "source": "c0:24",
+      "quote": "quello con il sombrero e i baffi lunghi"
+     },
+     {
+      "text": "Il paradenti sembra un sombrero colorato",
+      "source": "c0:36",
+      "quote": "il suo paradenti sembrava un sombrero colorato"
+     },
+     {
+      "text": "Baffi lunghissimi e ricadenti verso il basso",
+      "source": "c0:36",
+      "quote": "i suoi baffi erano lunghi lunghi"
+     },
+     {
+      "text": "Sa fare cose magiche, come volare",
+      "source": "c0:36",
+      "quote": "i ciucci normali non volano, ma Chucharon sì"
+     },
+     {
+      "text": "Parla un po' di spagnolo",
+      "source": "c0:42",
+      "quote": "donde está Elenita?"
+     },
+     {
+      "text": "Spalle un po' curve, aria di chi si è svegliato in fretta",
+      "source": "c1:32",
+      "quote": "Le spalle un po' curve"
+     },
+     {
+      "text": "Spostando il sombrero sulle spalle si trasforma in El Chucharito: occhi spalancati, baffi su",
+      "source": "c1:34, c1:40",
+      "quote": [
+       "prese il suo sombrero e lo spostò sulle spalle",
+       "baffi su, dritti, trionfanti"
+      ]
+     },
+     {
+      "text": "Come El Chucharito canta sulle note de La Cucaracha",
+      "source": "c1:42",
+      "quote": "cantare sulle note de La Cucaracha"
+     },
+     {
+      "text": "Dopo aver aiutato, strizza l'occhio e sparisce",
+      "source": "c1:61, c2:59, c3:63",
+      "quote": [
+       "strizzò l'occhio, e sparì",
+       "Chucharon strizzò l'occhio, e sparì",
+       "Chucharon strizzò l'occhio, e sparì"
+      ]
+     },
+     {
+      "text": "Superpotere (c2): farsi amare persino dai bambini più diffidenti",
+      "source": "c2:44",
+      "quote": "farsi amare persino dai bambini più diffidenti"
+     },
+     {
+      "text": "Superpotere (c3): far dimenticare ai bambini tutto il resto",
+      "source": "c3:44",
+      "quote": "far dimenticare ai bambini tutto il resto"
+     },
+     {
+      "text": "Il suo superpotere non ha mai fallito",
+      "source": "c4:50",
+      "quote": "Il suo superpotere non aveva mai fallito"
+     }
+    ],
+    "state": [
+     {
+      "chapter": 0,
+      "text": "Perso nell'erba alta del parco, si sveglia e vola via a cercare Elena",
+      "source": "c0:38, c0:48",
+      "quote": [
+       "lì nell'erba alta e dorata dove era caduto",
+       "E volò via in un baleno"
+      ]
+     },
+     {
+      "chapter": 1,
+      "text": "Aiuta Leo, ma Elenita non è ancora lì",
+      "source": "c1:61",
+      "quote": "La sua Elenita non era ancora lì"
+     },
+     {
+      "chapter": 2,
+      "text": "Aiuta Sofia; Elenita non l'ha ancora trovata",
+      "source": "c2:59",
+      "quote": "Elenita non l'aveva ancora trovata"
+     },
+     {
+      "chapter": 3,
+      "text": "Aiuta Marco; il viaggio continua",
+      "source": "c3:63",
+      "quote": "Il viaggio continuava"
+     },
+     {
+      "chapter": 4,
+      "text": "Ritrova Elena, la ferma e questa volta resta",
+      "source": "c4:34, c4:77",
+      "quote": [
+       "la mia Elenita! Es aquí!",
+       "e non sparì, questa volta, restò"
+      ]
+     }
+    ],
+    "not_said": [
+     {
+      "text": "Il testo non dice da dove venga la magia di Chucharon."
+     },
+     {
+      "text": "Non è detto come Chucharon arrivi da un bambino all'altro."
+     }
+    ],
+    "notes": [
+     {
+      "text": "Il superpotere cambia a ogni racconto: scelta dell'autore."
+     },
+     {
+      "text": "'Aveva camminato tanto' vuol dire 'aveva fatto tanta strada' (anche se vola): scelta dell'autore.",
+      "source": "c4:30",
+      "quote": "l'aria di chi aveva camminato tanto"
+     },
+     {
+      "text": "Spagnolo maccheronico ('vamos a veder', 'Es aquí', 'Tu es Elenita mia'): voluto",
+      "source": "c0:48, c4:34, c4:57",
+      "quote": [
+       "vamos a veder!",
+       "Es aquí!",
+       "Tu es Elenita mia!"
+      ]
+     }
+    ],
+    "relations": [
+     {
+      "to": "elena",
+      "type": "ciuccio di",
+      "source": "c0:34",
+      "quote": "Era l'adorato ciuccio di Elena"
+     },
+     {
+      "to": "sombrero",
+      "type": "porta",
+      "source": "c0:36",
+      "quote": "il suo paradenti sembrava un sombrero colorato"
+     },
+     {
+      "to": "canzone-chucharito",
+      "type": "canta",
+      "source": "c1:42",
+      "quote": "cantare sulle note de La Cucaracha"
+     },
+     {
+      "to": "leo",
+      "type": "aiuta",
+      "source": "c1:34",
+      "quote": "Si avvicinò a Leo che stava urlando"
+     },
+     {
+      "to": "sofia",
+      "type": "aiuta",
+      "source": "c2:36",
+      "quote": "Si avvicinò a Sofia"
+     },
+     {
+      "to": "marco",
+      "type": "aiuta",
+      "source": "c3:34",
+      "quote": "El Chucharon si avvicinò a Marco"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cucina-di-marco",
+   "type": "places",
+   "name": "La cucina di Marco",
+   "chapters": [
+    3
+   ],
+   "data": {
+    "id": "cucina-di-marco",
+    "name": "La cucina di Marco",
+    "summary": "Dove Marco mangia la pappa nel seggiolone.",
+    "traits": [
+     {
+      "text": "Marco nel seggiolone davanti al piatto",
+      "source": "c3:18",
+      "quote": "misero Marco nel seggiolone"
+     },
+     {
+      "text": "Chucharito disegna Chichén Itzá nell'aria calda della cucina",
+      "source": "c3:55",
+      "quote": "nell'aria calda della cucina"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e0-1-elena-non-vuole-andare",
+   "type": "events",
+   "name": "Elena non vuole lasciare il parco",
+   "chapters": [
+    0
+   ],
+   "data": {
+    "id": "e0-1-elena-non-vuole-andare",
+    "name": "Elena non vuole lasciare il parco",
+    "chapter": 0,
+    "order": "0.1",
+    "when": "sera, al tramonto",
+    "where": "parco",
+    "on_stage": true,
+    "involved": [
+     "elena",
+     "genitori-di-elena"
+    ],
+    "facts": [
+     {
+      "text": "Pianta i piedi: 'tutti insieme, NO VIA!!'",
+      "source": "c0:22",
+      "quote": "tutti insieme, NO VIA!!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e0-2-ciuccio-perso",
+   "type": "events",
+   "name": "Elena perde il ciuccio nell'erba",
+   "chapters": [
+    0
+   ],
+   "data": {
+    "id": "e0-2-ciuccio-perso",
+    "name": "Elena perde il ciuccio nell'erba",
+    "chapter": 0,
+    "order": "0.2",
+    "where": "parco",
+    "on_stage": false,
+    "involved": [
+     "elena",
+     "chucharon"
+    ],
+    "facts": [
+     {
+      "text": "Perso nell'erba alta senza accorgersene",
+      "source": "c0:24",
+      "quote": "lo aveva perso nell'erba alta senza accorgersene"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e0-3-escono-dal-parco",
+   "type": "events",
+   "name": "Escono tutti insieme, ma non proprio tutti",
+   "chapters": [
+    0
+   ],
+   "data": {
+    "id": "e0-3-escono-dal-parco",
+    "name": "Escono tutti insieme, ma non proprio tutti",
+    "chapter": 0,
+    "order": "0.3",
+    "where": "parco",
+    "on_stage": true,
+    "involved": [
+     "elena",
+     "genitori-di-elena"
+    ],
+    "after": [
+     "e0-1-elena-non-vuole-andare",
+     "e0-2-ciuccio-perso"
+    ],
+    "facts": [
+     {
+      "text": "Elena si convince e escono",
+      "source": "c0:28",
+      "quote": "Alla fine Elena si convinse"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e0-4-chucharon-si-sveglia",
+   "type": "events",
+   "name": "Chucharon si sveglia e vola via",
+   "chapters": [
+    0
+   ],
+   "data": {
+    "id": "e0-4-chucharon-si-sveglia",
+    "name": "Chucharon si sveglia e vola via",
+    "chapter": 0,
+    "order": "0.4",
+    "where": "parco",
+    "on_stage": true,
+    "involved": [
+     "chucharon"
+    ],
+    "after": [
+     "e0-3-escono-dal-parco"
+    ],
+    "facts": [
+     {
+      "text": "Apre gli occhi con uno sbadiglio",
+      "source": "c0:40",
+      "quote": "aprì gli occhi con un grande sbadiglio"
+     },
+     {
+      "text": "Sente 'tartaruga messicana' e vola via",
+      "source": "c0:48",
+      "quote": "E volò via in un baleno"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1-1-tummy-time-disperato",
+   "type": "events",
+   "name": "Leo piange durante il tummy time",
+   "chapters": [
+    1
+   ],
+   "data": {
+    "id": "e1-1-tummy-time-disperato",
+    "name": "Leo piange durante il tummy time",
+    "chapter": 1,
+    "order": "1.1",
+    "when": "quella sera",
+    "where": "lettone",
+    "on_stage": true,
+    "involved": [
+     "leo"
+    ],
+    "after": [
+     "e0-4-chucharon-si-sveglia"
+    ],
+    "facts": [
+     {
+      "text": "Urla e piange con tutta la voce",
+      "source": "c1:24",
+      "quote": "iniziava a urlare e piangere"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1-2-chucharito-per-leo",
+   "type": "events",
+   "name": "El Chucharito canta per Leo",
+   "chapters": [
+    1
+   ],
+   "data": {
+    "id": "e1-2-chucharito-per-leo",
+    "name": "El Chucharito canta per Leo",
+    "chapter": 1,
+    "order": "1.2",
+    "where": "lettone",
+    "on_stage": true,
+    "involved": [
+     "chucharon",
+     "leo"
+    ],
+    "after": [
+     "e1-1-tummy-time-disperato"
+    ],
+    "facts": [
+     {
+      "text": "Arriva volando",
+      "source": "c1:30",
+      "quote": "arrivò volando El Chucharon"
+     },
+     {
+      "text": "Arcobaleno dal sombrero",
+      "source": "c1:53",
+      "quote": "dal suo giro nacque un arcobaleno"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1-3-leo-a-pancia-in-giu",
+   "type": "events",
+   "name": "Leo rotola da solo a pancia in giù",
+   "chapters": [
+    1
+   ],
+   "data": {
+    "id": "e1-3-leo-a-pancia-in-giu",
+    "name": "Leo rotola da solo a pancia in giù",
+    "chapter": 1,
+    "order": "1.3",
+    "where": "lettone",
+    "on_stage": true,
+    "involved": [
+     "leo",
+     "chucharon"
+    ],
+    "after": [
+     "e1-2-chucharito-per-leo"
+    ],
+    "facts": [
+     {
+      "text": "Rotola da solo e sorride",
+      "source": "c1:55",
+      "quote": "da solo, senza che nessuno lo aiutasse"
+     },
+     {
+      "text": "Chucharon sparisce",
+      "source": "c1:61",
+      "quote": "strizzò l'occhio, e sparì"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2-1-sofia-morde",
+   "type": "events",
+   "name": "Sofia morde la sedia e le espadrillas",
+   "chapters": [
+    2
+   ],
+   "data": {
+    "id": "e2-1-sofia-morde",
+    "name": "Sofia morde la sedia e le espadrillas",
+    "chapter": 2,
+    "order": "2.1",
+    "on_stage": true,
+    "involved": [
+     "sofia"
+    ],
+    "after": [
+     "e1-3-leo-a-pancia-in-giu"
+    ],
+    "facts": [
+     {
+      "text": "Morde la sedia di noce",
+      "source": "c2:20",
+      "quote": "Mordeva la bella sedia di noce"
+     },
+     {
+      "text": "Assaggia le espadrillas",
+      "source": "c2:26",
+      "quote": "e le assaggiò"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2-2-sorriso-360-denti",
+   "type": "events",
+   "name": "El Chucharito fa ridere Sofia",
+   "chapters": [
+    2
+   ],
+   "data": {
+    "id": "e2-2-sorriso-360-denti",
+    "name": "El Chucharito fa ridere Sofia",
+    "chapter": 2,
+    "order": "2.2",
+    "on_stage": true,
+    "involved": [
+     "chucharon",
+     "sofia"
+    ],
+    "after": [
+     "e2-1-sofia-morde"
+    ],
+    "facts": [
+     {
+      "text": "Sorriso con 360 denti",
+      "source": "c2:55",
+      "quote": "sfoggiò un sorriso con 360 denti"
+     },
+     {
+      "text": "Sofia ride e lascia l'espadrillas",
+      "source": "c2:57",
+      "quote": "lasciò andare l'espadrillas"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3-1-marco-parla",
+   "type": "events",
+   "name": "Marco parla invece di mangiare",
+   "chapters": [
+    3
+   ],
+   "data": {
+    "id": "e3-1-marco-parla",
+    "name": "Marco parla invece di mangiare",
+    "chapter": 3,
+    "order": "3.1",
+    "where": "cucina-di-marco",
+    "on_stage": true,
+    "involved": [
+     "marco"
+    ],
+    "after": [
+     "e2-2-sorriso-360-denti"
+    ],
+    "facts": [
+     {
+      "text": "La pappa si raffredda",
+      "source": "c3:24",
+      "quote": "la pappa si raffreddava piano piano"
+     },
+     {
+      "text": "Il papà si mette il canovaccio in testa",
+      "source": "c3:26",
+      "quote": "se lo mise in testa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3-2-chichen-itza",
+   "type": "events",
+   "name": "El Chucharito disegna Chichén Itzá",
+   "chapters": [
+    3
+   ],
+   "data": {
+    "id": "e3-2-chichen-itza",
+    "name": "El Chucharito disegna Chichén Itzá",
+    "chapter": 3,
+    "order": "3.2",
+    "where": "cucina-di-marco",
+    "on_stage": true,
+    "involved": [
+     "chucharon",
+     "marco"
+    ],
+    "after": [
+     "e3-1-marco-parla"
+    ],
+    "facts": [
+     {
+      "text": "Piramidi nell'aria",
+      "source": "c3:55",
+      "quote": "Una piramide, due piramidi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3-3-marco-mangia",
+   "type": "events",
+   "name": "Marco mangia tutta la pappa",
+   "chapters": [
+    3
+   ],
+   "data": {
+    "id": "e3-3-marco-mangia",
+    "name": "Marco mangia tutta la pappa",
+    "chapter": 3,
+    "order": "3.3",
+    "where": "cucina-di-marco",
+    "on_stage": true,
+    "involved": [
+     "marco"
+    ],
+    "after": [
+     "e3-2-chichen-itza"
+    ],
+    "facts": [
+     {
+      "text": "Piatto vuoto",
+      "source": "c3:59",
+      "quote": "in un attimo il piatto era vuoto"
+     },
+     {
+      "text": "Racconta tutto nella sua lingua",
+      "source": "c3:67",
+      "quote": "el Chucharito! Elambra del ciuciarro!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4-1-elena-sul-vialetto",
+   "type": "events",
+   "name": "Elena si allontana in monopattino",
+   "chapters": [
+    4
+   ],
+   "data": {
+    "id": "e4-1-elena-sul-vialetto",
+    "name": "Elena si allontana in monopattino",
+    "chapter": 4,
+    "order": "4.1",
+    "when": "pomeriggio, al tramonto",
+    "where": "parco",
+    "on_stage": true,
+    "involved": [
+     "elena",
+     "genitori-di-elena"
+    ],
+    "facts": [
+     {
+      "text": "Prende il vialetto, sempre più lontano",
+      "source": "c4:22",
+      "quote": "spinta dopo spinta sempre più lontano"
+     },
+     {
+      "text": "La mamma corre: ci sono le macchine",
+      "source": "c4:38",
+      "quote": "ci sono le macchine!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4-2-chucharon-ritrova-elena",
+   "type": "events",
+   "name": "Chucharon ritrova Elena",
+   "chapters": [
+    4
+   ],
+   "data": {
+    "id": "e4-2-chucharon-ritrova-elena",
+    "name": "Chucharon ritrova Elena",
+    "chapter": 4,
+    "order": "4.2",
+    "where": "parco",
+    "on_stage": true,
+    "involved": [
+     "chucharon",
+     "elena"
+    ],
+    "after": [
+     "e3-3-marco-mangia",
+     "e4-1-elena-sul-vialetto"
+    ],
+    "facts": [
+     {
+      "text": "La riconosce",
+      "source": "c4:34",
+      "quote": "la mia Elenita! Es aquí!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4-3-elena-si-ferma",
+   "type": "events",
+   "name": "Il disegno del confine ferma Elena",
+   "chapters": [
+    4
+   ],
+   "data": {
+    "id": "e4-3-elena-si-ferma",
+    "name": "Il disegno del confine ferma Elena",
+    "chapter": 4,
+    "order": "4.3",
+    "where": "parco",
+    "on_stage": true,
+    "involved": [
+     "chucharon",
+     "elena"
+    ],
+    "after": [
+     "e4-2-chucharon-ritrova-elena"
+    ],
+    "facts": [
+     {
+      "text": "Disegna montagne e un tramonto al confine con il Messico",
+      "source": "c4:61",
+      "quote": "Montagne lontane, un tramonto arancione"
+     },
+     {
+      "text": "Elena si ferma",
+      "source": "c4:63",
+      "quote": "Elena si fermò."
+     }
+    ],
+    "notes": [
+     {
+      "text": "'Quella prima mattina al parco': Elena era arrivata al parco di mattina, Chucharon si sveglia la sera (scelta dell'autore)",
+      "source": "c4:75",
+      "quote": "come quella prima mattina al parco"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4-4-tutti-insieme",
+   "type": "events",
+   "name": "Chucharon resta: tornano a casa tutti insieme",
+   "chapters": [
+    4
+   ],
+   "data": {
+    "id": "e4-4-tutti-insieme",
+    "name": "Chucharon resta: tornano a casa tutti insieme",
+    "chapter": 4,
+    "order": "4.4",
+    "where": "parco",
+    "on_stage": true,
+    "involved": [
+     "chucharon",
+     "elena",
+     "genitori-di-elena"
+    ],
+    "after": [
+     "e4-3-elena-si-ferma"
+    ],
+    "facts": [
+     {
+      "text": "Chucharon resta",
+      "source": "c4:77",
+      "quote": "restò"
+     },
+     {
+      "text": "In tasca del vestitino",
+      "source": "c4:79",
+      "quote": "se lo mise in tasca del vestitino estivo"
+     },
+     {
+      "text": "Tornano davvero tutti insieme",
+      "source": "c4:83",
+      "quote": "davvero tutti insieme, tornarono a casa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "elena",
+   "type": "characters",
+   "name": "Elena",
+   "chapters": [
+    0,
+    4
+   ],
+   "data": {
+    "id": "elena",
+    "name": "Elena",
+    "aliases": [
+     "Elenita"
+    ],
+    "summary": "La bambina di Chucharon: quasi tre anni, seria e decisa, la sua frase è 'tutti insieme'.",
+    "traits": [
+     {
+      "text": "Ha quasi tre anni, guance tonde e capelli scuri sugli occhi",
+      "source": "c0:12",
+      "quote": "Elena aveva quasi tre anni"
+     },
+     {
+      "text": "Cammina con grande serietà",
+      "source": "c0:12",
+      "quote": "lo faceva con grande serietà"
+     },
+     {
+      "text": "La sua frase preferita è 'tutti insieme'",
+      "source": "c0:14",
+      "quote": "La sua frase preferita era: tutti insieme"
+     },
+     {
+      "text": "Va in monopattino con la schiena dritta e il mento alzato",
+      "source": "c4:14",
+      "quote": "La schiena dritta, il mento alzato"
+     },
+     {
+      "text": "Inclina la testa di lato quando cerca di capire qualcosa",
+      "source": "c4:67",
+      "quote": "Inclinò la testa di lato"
+     }
+    ],
+    "state": [
+     {
+      "chapter": 0,
+      "text": "Perde il ciuccio al parco senza accorgersene e torna a casa",
+      "source": "c0:24, c0:28",
+      "quote": [
+       "lo aveva perso nell'erba alta senza accorgersene",
+       "ma non proprio tutti tutti"
+      ]
+     },
+     {
+      "chapter": 4,
+      "text": "Ritrova Chucharon e lo rimette in tasca",
+      "source": "c4:69, c4:79",
+      "quote": [
+       "ciuccio mio!",
+       "Elena lo prese e se lo mise in tasca"
+      ]
+     }
+    ],
+    "relations": [
+     {
+      "to": "genitori-di-elena",
+      "type": "figlia di",
+      "source": "c0:16",
+      "quote": "Elena era al parco con la mamma e il papà"
+     },
+     {
+      "to": "monopattino",
+      "type": "usa",
+      "source": "c4:14",
+      "quote": "Elena correva come sempre sul suo monopattino"
+     },
+     {
+      "to": "tutti-insieme",
+      "type": "dice",
+      "source": "c0:14",
+      "quote": "La sua frase preferita era: tutti insieme"
+     }
+    ],
+    "not_said": [
+     {
+      "text": "In c4 non è detto quanto tempo sia passato dal prologo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "espadrillas",
+   "type": "objects",
+   "name": "Le espadrillas del papà",
+   "chapters": [
+    2
+   ],
+   "data": {
+    "id": "espadrillas",
+    "name": "Le espadrillas del papà",
+    "summary": "Espadrillas di paglia del papà di Sofia, portate dal Messico.",
+    "traits": [
+     {
+      "text": "Di paglia, portate dal Messico",
+      "source": "c2:26",
+      "quote": "le espadrillas di paglia del papà"
+     },
+     {
+      "text": "Sofia le lascia andare ridendo",
+      "source": "c2:57",
+      "quote": "lasciò andare l'espadrillas"
+     }
+    ]
+   }
+  },
+  {
+   "id": "genitori-di-elena",
+   "type": "characters",
+   "name": "Mamma e papà di Elena",
+   "chapters": [
+    0,
+    4
+   ],
+   "data": {
+    "id": "genitori-di-elena",
+    "name": "Mamma e papà di Elena",
+    "summary": "I genitori di Elena: il papà spiega e scherza, la mamma corre quando serve.",
+    "traits": [
+     {
+      "text": "Il papà si inginocchia e spiega che a casa ci sono i nonni",
+      "source": "c0:22",
+      "quote": "Il papà si inginocchiò davanti a lei"
+     },
+     {
+      "text": "Il papà non sa che Elena ha il ciuccio con sé",
+      "source": "c0:24",
+      "quote": "Quello che il papà non sapeva"
+     },
+     {
+      "text": "Il papà scherza: 'sembri un motociclista al confine con il Messico'",
+      "source": "c4:24",
+      "quote": "sembri un motociclista al confine con il Messico!"
+     },
+     {
+      "text": "La mamma corre: 'ci sono le macchine!'",
+      "source": "c4:38",
+      "quote": "Elena, fermati, ci sono le macchine!"
+     }
+    ],
+    "not_said": [
+     {
+      "text": "I genitori non hanno nome."
+     }
+    ]
+   }
+  },
+  {
+   "id": "leo",
+   "type": "characters",
+   "name": "Leo",
+   "chapters": [
+    1
+   ],
+   "data": {
+    "id": "leo",
+    "name": "Leo",
+    "summary": "Neonato cicciotto e pigro che odia il tummy time.",
+    "traits": [
+     {
+      "text": "Ha pochi mesi ed è cicciottissimo",
+      "source": "c1:12",
+      "quote": "Leo aveva pochi mesi"
+     },
+     {
+      "text": "Percentile altissimo per il pediatra",
+      "source": "c1:12",
+      "quote": "percentile altissimo!"
+     },
+     {
+      "text": "Pigro su tutto tranne che per la poppata",
+      "source": "c1:20",
+      "quote": "pigro su tutto tranne che per la poppata"
+     },
+     {
+      "text": "A pancia in giù dondola come una tartaruga e poi urla",
+      "source": "c1:22",
+      "quote": "dondolare come una tartaruga a molla"
+     }
+    ],
+    "state": [
+     {
+      "chapter": 1,
+      "text": "Segue El Chucharito e rotola da solo a pancia in giù",
+      "source": "c1:55",
+      "quote": "rotolò a pancia in giù sul morbido letto"
+     }
+    ],
+    "relations": [
+     {
+      "to": "tummy-time",
+      "type": "deve fare",
+      "source": "c1:16",
+      "quote": "Un problema che si chiamava tummy time"
+     },
+     {
+      "to": "lettone",
+      "type": "fa il tummy time su",
+      "source": "c1:22",
+      "quote": "sul grande lettone morbido in camera da letto"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lettone",
+   "type": "places",
+   "name": "Il lettone",
+   "chapters": [
+    1
+   ],
+   "data": {
+    "id": "lettone",
+    "name": "Il lettone",
+    "summary": "Il grande letto morbido in camera da letto dove Leo fa il tummy time.",
+    "traits": [
+     {
+      "text": "Grande e morbido, in camera da letto",
+      "source": "c1:22",
+      "quote": "sul grande lettone morbido in camera da letto"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lingua-di-marco",
+   "type": "terms",
+   "name": "La lingua di Marco",
+   "chapters": [
+    3
+   ],
+   "data": {
+    "id": "lingua-di-marco",
+    "name": "La lingua di Marco",
+    "summary": "Le parole inventate di Marco.",
+    "traits": [
+     {
+      "text": "Prima della pappa",
+      "source": "c3:22",
+      "quote": "abadà, meruní, costatèl vu"
+     },
+     {
+      "text": "Dopo Chichén Itzá",
+      "source": "c3:67",
+      "quote": "Elambra del ciuciarro! Booom!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "marco",
+   "type": "characters",
+   "name": "Marco",
+   "chapters": [
+    3
+   ],
+   "data": {
+    "id": "marco",
+    "name": "Marco",
+    "summary": "Bambino con montatura di occhiali senza lenti che parla una lingua sua invece di mangiare.",
+    "traits": [
+     {
+      "text": "Porta una montatura di occhiali senza lenti trovata per terra",
+      "source": "c3:12",
+      "quote": "era solo la montatura, senza le lenti"
+     },
+     {
+      "text": "Ha sempre moltissime cose da dire in una lingua che solo lui capisce",
+      "source": "c3:14",
+      "quote": "in una lingua che solo lui capiva pienamente"
+     },
+     {
+      "text": "Guarda Chucharon formandosi un'opinione precisa",
+      "source": "c3:34",
+      "quote": "stava formando un'opinione molto precisa"
+     }
+    ],
+    "state": [
+     {
+      "chapter": 3,
+      "text": "Smette di parlare, mangia tutta la pappa; da quel giorno niente storie",
+      "source": "c3:59, c3:71",
+      "quote": [
+       "in un attimo il piatto era vuoto",
+       "niente più storie per la pappa"
+      ]
+     }
+    ],
+    "relations": [
+     {
+      "to": "occhiali-di-marco",
+      "type": "porta",
+      "source": "c3:12",
+      "quote": "Marco era un bambino con gli occhiali"
+     },
+     {
+      "to": "lingua-di-marco",
+      "type": "parla",
+      "source": "c3:22",
+      "quote": "abadà, meruní, costatèl vu"
+     }
+    ],
+    "not_said": [
+     {
+      "text": "L'età di Marco non è detta."
+     }
+    ]
+   }
+  },
+  {
+   "id": "monopattino",
+   "type": "objects",
+   "name": "Il monopattino di Elena",
+   "chapters": [
+    0,
+    4
+   ],
+   "data": {
+    "id": "monopattino",
+    "name": "Il monopattino di Elena",
+    "summary": "Con il manubrio altissimo: per il papà è un chopper.",
+    "traits": [
+     {
+      "text": "Il papà lo prende per tornare a casa",
+      "source": "c0:16",
+      "quote": "il papà aveva preso il monopattino"
+     },
+     {
+      "text": "Manubrio altissimo, più alto di Elena",
+      "source": "c4:14",
+      "quote": "le mani poggiate sul manubrio altissimo"
+     },
+     {
+      "text": "Il papà lo chiama chopper",
+      "source": "c4:24",
+      "quote": "dove vai con il tuo chopper?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "occhiali-di-marco",
+   "type": "objects",
+   "name": "Gli occhiali di Marco",
+   "chapters": [
+    3
+   ],
+   "data": {
+    "id": "occhiali-di-marco",
+    "name": "Gli occhiali di Marco",
+    "summary": "Montatura senza lenti trovata per terra.",
+    "traits": [
+     {
+      "text": "Solo montatura, senza lenti, trovata per terra",
+      "source": "c3:12",
+      "quote": "Marco li aveva trovati per terra un giorno"
+     }
+    ]
+   }
+  },
+  {
+   "id": "parco",
+   "type": "places",
+   "name": "Il parco",
+   "chapters": [
+    0,
+    4
+   ],
+   "data": {
+    "id": "parco",
+    "name": "Il parco",
+    "summary": "Il parco di Elena: scivolo, altalena, salta salta, erba alta, vialetto.",
+    "traits": [
+     {
+      "text": "Ha scivolo, altalena e salta salta",
+      "source": "c0:16",
+      "quote": "Avevano fatto lo scivolo, l'altalena, il salta salta"
+     },
+     {
+      "text": "Erba alta dove Chucharon cade",
+      "source": "c0:34",
+      "quote": "Lì nell'erba alta"
+     },
+     {
+      "text": "Un vialetto lungo e dritto verso il sole",
+      "source": "c4:20",
+      "quote": "il vialetto, lungo e dritto verso il sole"
+     },
+     {
+      "text": "Il posto che Elena conosce meglio al mondo",
+      "source": "c4:12",
+      "quote": "Il posto che conosceva meglio"
+     }
+    ],
+    "notes": [
+     {
+      "text": "Balla di fieno che rotola: tocco western",
+      "source": "c0:44",
+      "quote": "Passò soltanto una balla di fieno"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sedia-di-noce",
+   "type": "objects",
+   "name": "La sedia di noce",
+   "chapters": [
+    2
+   ],
+   "data": {
+    "id": "sedia-di-noce",
+    "name": "La sedia di noce",
+    "summary": "Sedia della bisnonna, il mobile più prezioso di casa di Sofia.",
+    "traits": [
+     {
+      "text": "Ereditata dalla nonna della mamma, vale più di tutti gli altri mobili",
+      "source": "c2:20",
+      "quote": "ereditata dalla nonna della mamma"
+     },
+     {
+      "text": "La mamma conta le tacche",
+      "source": "c2:24",
+      "quote": "La mamma contò le tacche sulla sedia"
+     },
+     {
+      "text": "I segni restano, ma sembrano quasi un disegno",
+      "source": "c2:65",
+      "quote": "sembravano quasi un disegno"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sofia",
+   "type": "characters",
+   "name": "Sofia",
+   "chapters": [
+    2
+   ],
+   "data": {
+    "id": "sofia",
+    "name": "Sofia",
+    "summary": "Bimba magrissima e seria a cui spuntano i primi dentini: morde tutto.",
+    "traits": [
+     {
+      "text": "Magra, magrissima, braccia come rametti",
+      "source": "c2:12",
+      "quote": "Sofia era una bimba magra, magrissima"
+     },
+     {
+      "text": "Ha sempre una faccia seria",
+      "source": "c2:12",
+      "quote": "Sofia aveva sempre una faccia seria"
+     },
+     {
+      "text": "Le spuntano i primi dentini e morde qualsiasi cosa",
+      "source": "c2:18",
+      "quote": "I primi dentini stavano arrivando"
+     },
+     {
+      "text": "Diffidente: decide se fidarsi di Chucharon",
+      "source": "c2:36",
+      "quote": "stava decidendo se fidarsi oppure no"
+     },
+     {
+      "text": "Bimba arguta: trova da sola la soluzione, mordere",
+      "source": "c2:18",
+      "quote": "Sofia che era una bimba arguta"
+     }
+    ],
+    "state": [
+     {
+      "chapter": 2,
+      "text": "Ride al sorriso di 360 denti e lascia l'espadrillas",
+      "source": "c2:57",
+      "quote": "Sofia iniziò a ridere"
+     }
+    ],
+    "relations": [
+     {
+      "to": "sedia-di-noce",
+      "type": "morde",
+      "source": "c2:20",
+      "quote": "Mordeva la bella sedia di noce del soggiorno"
+     },
+     {
+      "to": "espadrillas",
+      "type": "morde",
+      "source": "c2:26",
+      "quote": "Sofia trovò le espadrillas di paglia del papà"
+     }
+    ],
+    "open": [],
+    "not_said": [
+     {
+      "text": "L'età di Sofia non è detta."
+     }
+    ]
+   }
+  },
+  {
+   "id": "sombrero",
+   "type": "objects",
+   "name": "Il sombrero",
+   "chapters": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "data": {
+    "id": "sombrero",
+    "name": "Il sombrero",
+    "summary": "Il paradenti di Chucharon: spostato sulle spalle lo trasforma in El Chucharito; fatto volteggiare disegna nell'aria.",
+    "traits": [
+     {
+      "text": "Calato sugli occhi = Chucharon in siesta",
+      "source": "c1:38",
+      "quote": "sombrero calato, baffi lunghi e addormentati"
+     },
+     {
+      "text": "Spostato sulle spalle = trasformazione",
+      "source": "c2:38",
+      "quote": "prese il suo sombrero e lo spostò sulle spalle"
+     },
+     {
+      "text": "Fatto volteggiare crea un arcobaleno",
+      "source": "c1:53",
+      "quote": "dal suo giro nacque un arcobaleno"
+     },
+     {
+      "text": "Fatto volteggiare disegna le piramidi",
+      "source": "c3:55",
+      "quote": "lo fece volteggiare e nell'aria cominciò a disegnare"
+     },
+     {
+      "text": "Fatto volteggiare disegna il confine con il Messico",
+      "source": "c4:61",
+      "quote": "lo fece volteggiare lento lento"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tartaruga-messicana",
+   "type": "terms",
+   "name": "Tartaruga messicana",
+   "chapters": [
+    0,
+    1
+   ],
+   "data": {
+    "id": "tartaruga-messicana",
+    "name": "Tartaruga messicana",
+    "summary": "Il gioco del papà di Leo; la voce che Chucharon sente nel prologo.",
+    "traits": [
+     {
+      "text": "Chucharon sente da lontano '...tartaruga messicana...'",
+      "source": "c0:46",
+      "quote": "...tartaruga messicana..."
+     },
+     {
+      "text": "Il papà propone a Leo la tartaruga messicana",
+      "source": "c1:26",
+      "quote": "facciamo ancora una volta insieme la tartaruga messicana"
+     }
+    ],
+    "notes": [
+     {
+      "text": "Ponte tra prologo e c1: la voce sentita da Chucharon è quella del papà di Leo."
+     }
+    ]
+   }
+  },
+  {
+   "id": "tummy-time",
+   "type": "terms",
+   "name": "Tummy time",
+   "chapters": [
+    1
+   ],
+   "data": {
+    "id": "tummy-time",
+    "name": "Tummy time",
+    "summary": "Il tempo a pancia in giù di Leo.",
+    "traits": [
+     {
+      "text": "Almeno tre volte al giorno, a pancia in giù",
+      "source": "c1:18",
+      "quote": "almeno tre volte al giorno"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tutti-insieme",
+   "type": "terms",
+   "name": "Tutti insieme",
+   "chapters": [
+    0,
+    4
+   ],
+   "data": {
+    "id": "tutti-insieme",
+    "name": "Tutti insieme",
+    "summary": "La frase di Elena: apre e chiude il libro.",
+    "traits": [
+     {
+      "text": "Frase preferita di Elena",
+      "source": "c0:14",
+      "quote": "La sua frase preferita era: tutti insieme"
+     },
+     {
+      "text": "Per Elena tutti vuol dire anche il ciuccio",
+      "source": "c0:26",
+      "quote": "Per Elena, tutti insieme voleva dire tutti"
+     },
+     {
+      "text": "Escono 'tutti insieme, ma non proprio tutti tutti'",
+      "source": "c0:28",
+      "quote": "ma non proprio tutti tutti"
+     },
+     {
+      "text": "Chiusura: 'evviva tutti insieme!'",
+      "source": "c4:81",
+      "quote": "evviva tutti insieme!"
+     }
+    ],
+    "notes": [
+     {
+      "text": "Il libro chiude l'eco del prologo: 'davvero tutti insieme'",
+      "source": "c4:83",
+      "quote": "davvero tutti insieme, tornarono a casa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "un-attimo-prima",
+   "type": "terms",
+   "name": "Un attimo prima / un attimo dopo",
+   "chapters": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "data": {
+    "id": "un-attimo-prima",
+    "name": "Un attimo prima / un attimo dopo",
+    "summary": "La formula ripetuta della trasformazione.",
+    "traits": [
+     {
+      "text": "Formula ripetuta in ogni capitolo",
+      "source": "c1:38, c2:40, c3:38, c4:44",
+      "quote": [
+       "Un attimo prima: sombrero calato",
+       "Un attimo prima: sombrero calato",
+       "Un attimo prima: sombrero calato",
+       "Un attimo prima: sombrero calato"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "edges": [
+  {
+   "from": "chucharon",
+   "to": "elena",
+   "type": "ciuccio di",
+   "kind": "relation"
+  },
+  {
+   "from": "chucharon",
+   "to": "sombrero",
+   "type": "porta",
+   "kind": "relation"
+  },
+  {
+   "from": "chucharon",
+   "to": "canzone-chucharito",
+   "type": "canta",
+   "kind": "relation"
+  },
+  {
+   "from": "chucharon",
+   "to": "leo",
+   "type": "aiuta",
+   "kind": "relation"
+  },
+  {
+   "from": "chucharon",
+   "to": "sofia",
+   "type": "aiuta",
+   "kind": "relation"
+  },
+  {
+   "from": "chucharon",
+   "to": "marco",
+   "type": "aiuta",
+   "kind": "relation"
+  },
+  {
+   "from": "elena",
+   "to": "genitori-di-elena",
+   "type": "figlia di",
+   "kind": "relation"
+  },
+  {
+   "from": "elena",
+   "to": "monopattino",
+   "type": "usa",
+   "kind": "relation"
+  },
+  {
+   "from": "elena",
+   "to": "tutti-insieme",
+   "type": "dice",
+   "kind": "relation"
+  },
+  {
+   "from": "leo",
+   "to": "tummy-time",
+   "type": "deve fare",
+   "kind": "relation"
+  },
+  {
+   "from": "leo",
+   "to": "lettone",
+   "type": "fa il tummy time su",
+   "kind": "relation"
+  },
+  {
+   "from": "marco",
+   "to": "occhiali-di-marco",
+   "type": "porta",
+   "kind": "relation"
+  },
+  {
+   "from": "marco",
+   "to": "lingua-di-marco",
+   "type": "parla",
+   "kind": "relation"
+  },
+  {
+   "from": "sofia",
+   "to": "sedia-di-noce",
+   "type": "morde",
+   "kind": "relation"
+  },
+  {
+   "from": "sofia",
+   "to": "espadrillas",
+   "type": "morde",
+   "kind": "relation"
+  },
+  {
+   "from": "e0-1-elena-non-vuole-andare",
+   "to": "parco",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e0-1-elena-non-vuole-andare",
+   "to": "elena",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e0-1-elena-non-vuole-andare",
+   "to": "genitori-di-elena",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e0-2-ciuccio-perso",
+   "to": "parco",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e0-2-ciuccio-perso",
+   "to": "elena",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e0-2-ciuccio-perso",
+   "to": "chucharon",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e0-3-escono-dal-parco",
+   "to": "parco",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e0-3-escono-dal-parco",
+   "to": "elena",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e0-3-escono-dal-parco",
+   "to": "genitori-di-elena",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e0-3-escono-dal-parco",
+   "to": "e0-1-elena-non-vuole-andare",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e0-3-escono-dal-parco",
+   "to": "e0-2-ciuccio-perso",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e0-4-chucharon-si-sveglia",
+   "to": "parco",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e0-4-chucharon-si-sveglia",
+   "to": "chucharon",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e0-4-chucharon-si-sveglia",
+   "to": "e0-3-escono-dal-parco",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e1-1-tummy-time-disperato",
+   "to": "lettone",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e1-1-tummy-time-disperato",
+   "to": "leo",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e1-1-tummy-time-disperato",
+   "to": "e0-4-chucharon-si-sveglia",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e1-2-chucharito-per-leo",
+   "to": "lettone",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e1-2-chucharito-per-leo",
+   "to": "chucharon",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e1-2-chucharito-per-leo",
+   "to": "leo",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e1-2-chucharito-per-leo",
+   "to": "e1-1-tummy-time-disperato",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e1-3-leo-a-pancia-in-giu",
+   "to": "lettone",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e1-3-leo-a-pancia-in-giu",
+   "to": "leo",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e1-3-leo-a-pancia-in-giu",
+   "to": "chucharon",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e1-3-leo-a-pancia-in-giu",
+   "to": "e1-2-chucharito-per-leo",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e2-1-sofia-morde",
+   "to": "sofia",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e2-1-sofia-morde",
+   "to": "e1-3-leo-a-pancia-in-giu",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e2-2-sorriso-360-denti",
+   "to": "chucharon",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e2-2-sorriso-360-denti",
+   "to": "sofia",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e2-2-sorriso-360-denti",
+   "to": "e2-1-sofia-morde",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e3-1-marco-parla",
+   "to": "cucina-di-marco",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e3-1-marco-parla",
+   "to": "marco",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e3-1-marco-parla",
+   "to": "e2-2-sorriso-360-denti",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e3-2-chichen-itza",
+   "to": "cucina-di-marco",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e3-2-chichen-itza",
+   "to": "chucharon",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e3-2-chichen-itza",
+   "to": "marco",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e3-2-chichen-itza",
+   "to": "e3-1-marco-parla",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e3-3-marco-mangia",
+   "to": "cucina-di-marco",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e3-3-marco-mangia",
+   "to": "marco",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e3-3-marco-mangia",
+   "to": "e3-2-chichen-itza",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e4-1-elena-sul-vialetto",
+   "to": "parco",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e4-1-elena-sul-vialetto",
+   "to": "elena",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e4-1-elena-sul-vialetto",
+   "to": "genitori-di-elena",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e4-2-chucharon-ritrova-elena",
+   "to": "parco",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e4-2-chucharon-ritrova-elena",
+   "to": "chucharon",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e4-2-chucharon-ritrova-elena",
+   "to": "elena",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e4-2-chucharon-ritrova-elena",
+   "to": "e3-3-marco-mangia",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e4-2-chucharon-ritrova-elena",
+   "to": "e4-1-elena-sul-vialetto",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e4-3-elena-si-ferma",
+   "to": "parco",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e4-3-elena-si-ferma",
+   "to": "chucharon",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e4-3-elena-si-ferma",
+   "to": "elena",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e4-3-elena-si-ferma",
+   "to": "e4-2-chucharon-ritrova-elena",
+   "type": "after",
+   "kind": "after"
+  },
+  {
+   "from": "e4-4-tutti-insieme",
+   "to": "parco",
+   "type": "where",
+   "kind": "where"
+  },
+  {
+   "from": "e4-4-tutti-insieme",
+   "to": "chucharon",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e4-4-tutti-insieme",
+   "to": "elena",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e4-4-tutti-insieme",
+   "to": "genitori-di-elena",
+   "type": "involved",
+   "kind": "involved"
+  },
+  {
+   "from": "e4-4-tutti-insieme",
+   "to": "e4-3-elena-si-ferma",
+   "type": "after",
+   "kind": "after"
+  }
+ ]
+}

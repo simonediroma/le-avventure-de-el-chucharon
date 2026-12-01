@@ -1,0 +1,5 @@
+id: un-attimo-prima
+name: "Un attimo prima / un attimo dopo"
+summary: "La formula ripetuta della trasformazione."
+traits:
+  - {text: "Formula ripetuta in ogni capitolo", source: "c1:38, c2:40, c3:38, c4:44", quote: ["Un attimo prima: sombrero calato", "Un attimo prima: sombrero calato", "Un attimo prima: sombrero calato", "Un attimo prima: sombrero calato"]}

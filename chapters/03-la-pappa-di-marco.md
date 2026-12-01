@@ -1,8 +1,8 @@
 ---
 title: La pappa di Marco
-version: 5.0
+version: 5.2
 style: narrativo-bambini
-status: draft-v3
+status: complete
 ---
 
 # La pappa di Marco
@@ -58,7 +58,7 @@ Proprio davanti al naso di Marco.
 
 Finalmente Marco aprì la bocca. La spalancò e incredibilmente non stava parlando. Il primo cucchiaio entrò, poi il secondo, poi il terzo ed in un attimo il piatto era vuoto.
 
-La mamma sussurrò: sta mangiando! Il papà disse sottovoce: incredibile, meglio che con le piramidi messicane il canovaccio è magico!
+La mamma sussurrò: sta mangiando! Il papà esclamò: lo sapevo io! Questo canovaccio è magico, meglio delle piramidi!
 
 Chucharon strizzò l'occhio, e sparì. La sua Elenita era ancora da qualche altra parte. Il viaggio continuava.
 

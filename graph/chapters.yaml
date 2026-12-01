@@ -1,0 +1,20 @@
+0:
+  title: Prologo — Chucharon si sveglia
+  file: chapters/00-prologo.md
+  analyzed_version: '4.0'
+1:
+  title: La tummy time di Leo
+  file: chapters/01-la-tummy-time-di-leo.md
+  analyzed_version: '4.0'
+2:
+  title: I dentini di Sofia
+  file: chapters/02-i-dentini-di-sofia.md
+  analyzed_version: '5.1'
+3:
+  title: La pappa di Marco
+  file: chapters/03-la-pappa-di-marco.md
+  analyzed_version: '5.2'
+4:
+  title: Epilogo — Chucharon trova il suo bambino
+  file: chapters/04-epilogo.md
+  analyzed_version: '5.0'
