@@ -3,6 +3,7 @@ name: "Il canovaccio"
 summary: "Il cappello improvvisato del papà di Marco."
 traits:
   - {text: "Il papà se lo mette in testa come un cappello", source: "c3:26", quote: "prese il canovaccio dalla cucina e se lo mise in testa"}
-  - {text: "Il papà conclude che il canovaccio è magico", source: "c3:61", quote: "il canovaccio è magico!"}
-open:
-  - {text: "Battuta del papà poco chiara: 'meglio che con le piramidi messicane il canovaccio è magico!'", source: "c3:61", quote: "meglio che con le piramidi messicane"}
+  - {text: "Il papà, che non ha visto Chucharito, si prende il merito: il canovaccio è magico", source: "c3:61", quote: "lo sapevo io, questo canovaccio è magico!"}
+open: []
+notes:
+  - {text: "Gag: il papà crede che abbiano funzionato il suo cappello-canovaccio e le sue piramidi messicane", source: "c3:61", quote: "Con le piramidi messicane funziona sempre!"}

@@ -55,6 +55,5 @@
 - [Tutti insieme](view/terms/tutti-insieme.md) — La frase di Elena: apre e chiude il libro.
 - [Un attimo prima / un attimo dopo](view/terms/un-attimo-prima.md) — La formula ripetuta della trasformazione.
 
-## Open points (1)
+## Open points (0)
 
-- [Il canovaccio](view/objects/canovaccio.md): Battuta del papà poco chiara: 'meglio che con le piramidi messicane il canovaccio è magico!'
