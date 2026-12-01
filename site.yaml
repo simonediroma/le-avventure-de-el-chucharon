@@ -1,6 +1,6 @@
 title: "Le Avventure de El Chucharon"
 subtitle: "Il ciuccio messicano che aiuta i bambini"
-author: "Simone Di Roma"
+author: "Simone Razzano"
 kicker: "Un libro illustrato da leggere insieme · 0–3 anni"
 tagline: "Un ciuccio con il sombrero e i baffi lunghissimi ha perso la sua bambina. Mentre la cerca, aiuta altri bimbi con le sfide più difficili: il tummy time, i dentini, la pappa."
 book:
@@ -9,7 +9,7 @@ book:
     - "Elena ha quasi tre anni e una frase preferita: tutti insieme. Ma una sera, al parco, perde nell'erba alta il suo ciuccio speciale — quello con il sombrero e i baffi lunghi lunghi."
     - "Quel ciuccio si chiama El Chucharon, e non è un ciuccio normale: vola. E quando sposta il sombrero sulle spalle diventa El Chucharito, canta sulle note de La Cucaracha e trova sempre il modo di far sorridere un bambino."
     - "Storie brevi, una illustrazione a pagina, da leggere insieme: un sorriso per i bambini, un respiro di sollievo per i genitori."
-  download: null
+  download: {file: "illustrator/output_epilogo_buono/book.pdf", label: "Scarica il libro (PDF)", note: "Il libro illustrato completo · PDF, 67 MB"}
 featured_title: "Personaggi"
 featured:
   - {id: chucharon, role: "Il ciuccio volante", text: "Sombrero colorato, baffi lunghissimi e un'aria da siesta perenne. Finché non sposta il sombrero sulle spalle: allora diventa El Chucharito."}
@@ -19,6 +19,7 @@ featured:
   - {id: marco, role: "L'oratore", text: "Occhiali senza lenti e moltissime cose da dire, in una lingua tutta sua. Soprattutto all'ora della pappa."}
 podcast: {title: null, text: ""}
 graph:
+  show: false
   up_to_chapter: null
   start: [chucharon, elena, leo, sofia, marco, parco, sombrero, tutti-insieme]
   search_placeholder: "Cerca: Chucharon, sombrero, tummy time…"

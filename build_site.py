@@ -92,7 +92,7 @@ def cmd_init():
         "book": {"title": None, "paragraphs": [bp.get("premise", "")], "download": None},
         "featured_title": None, "featured": [],
         "podcast": {"title": None, "text": ""},
-        "graph": {"up_to_chapter": None, "start": [], "search_placeholder": None},
+        "graph": {"show": True, "up_to_chapter": None, "start": [], "search_placeholder": None},
         "colors": {}, "labels": {}, "output": "docs",
     }
     SITE.write_text(yaml.safe_dump(data, allow_unicode=True, sort_keys=False), encoding="utf-8")
@@ -362,7 +362,8 @@ def gather(write):
     if size > MAX_BYTES:
         warnings.append(f"site is {size / 1e6:.0f} MB: GitHub Pages limit is 1 GB")
     return {"site": site, "cfg": cfg, "L": L, "cards": cards, "chapters": chapters, "cover": cover,
-            "dl": dl, "eps": eps, "lang": lang}, errors, warnings
+            "dl": dl, "eps": eps, "lang": lang,
+            "show_graph": (site.get("graph") or {}).get("show", True) is not False}, errors, warnings
 
 
 CSS = """
@@ -527,7 +528,7 @@ def build(ctx, write=True):
             if f.get("role"):
                 P.append(f'<p class="role">{E(f["role"])}</p>')
             P.append(f"<p>{E(f.get('text', ''))}</p>")
-            if f.get("id") in cards:
+            if ctx["show_graph"] and f.get("id") in cards:
                 P.append(f'<a href="#card-{E(f["id"])}" data-go="{E(f["id"])}">{E(L["go_graph"])}</a>')
             P.append("</div>")
         P.append("</div></section>")
@@ -548,7 +549,7 @@ def build(ctx, write=True):
         P.append("</section>")
 
     # graph
-    if cards:
+    if cards and ctx["show_graph"]:
         g = site.get("graph") or {}
         types = [t for t in dict.fromkeys(c["type"] for c in cards.values())]
         order = ["characters", "people", "places", "objects", "events", "terms", "concepts", "theses",
