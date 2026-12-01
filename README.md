@@ -15,7 +15,7 @@ Chiunque può proporre una nuova avventura dal sito, **senza account**. Ogni cap
 
 1. un **protagonista con un nome** (da 0 a 18 anni);
 2. un **gancio con il Messico** detto da un genitore, che fa arrivare El Chucharon;
-3. un **problema** (pain point) che El Chucharito risolve;
+3. una **piccola difficoltà** che El Chucharito aiuta a superare;
 4. i **genitori** (o solo mamma, o solo papà) che rendono la scena comica.
 
 La proposta viene validata automaticamente da Claude. Se è approvata, testo e illustrazioni vengono

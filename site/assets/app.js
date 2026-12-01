@@ -210,7 +210,7 @@
   // ---------- Proposta ----------
   const TITLES = {
     nome_bambino: "Nome del bambino o della bambina", eta: "Età", aspetto: "Com'è fatto/a (aspetto e vestiti)",
-    pain_point: "Il problema da risolvere (pain point)", gancio_messico: "Il gancio con il Messico",
+    pain_point: "La piccola difficoltà da superare", gancio_messico: "Il gancio con il Messico",
     genitori: "Chi accompagna il bambino", aspetto_mamma: "Com'è la mamma (facoltativo)",
     aspetto_papa: "Com'è il papà (facoltativo)", altri_personaggi: "Altri personaggi (facoltativo)",
     comicita_genitori: "La scena comica dei genitori",

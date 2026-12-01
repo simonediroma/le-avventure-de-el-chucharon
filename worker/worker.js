@@ -14,7 +14,7 @@ const FIELDS = {
   nome_bambino: ["Nome del bambino o della bambina", 40, true],
   eta: ["Età", 30, true],
   aspetto: ["Com'è fatto/a (aspetto e vestiti)", 500, false],
-  pain_point: ["Il problema da risolvere (pain point)", 800, true],
+  pain_point: ["La piccola difficoltà da superare", 800, true],
   gancio_messico: ["Il gancio con il Messico", 500, true],
   genitori: ["Chi accompagna il bambino", 30, true],
   aspetto_mamma: ["Com'è la mamma (facoltativo)", 500, false],

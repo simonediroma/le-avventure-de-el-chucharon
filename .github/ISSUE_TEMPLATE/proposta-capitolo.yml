@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Ogni capitolo ha 4 ingredienti: **un bambino con un nome**, **un gancio con il Messico**, **un pain point** che El Chucharito risolve, **genitori comici**.
+        Ogni capitolo ha 4 ingredienti: **un bambino con un nome**, **un gancio con il Messico**, **una piccola difficoltà** che El Chucharito aiuta a superare, **genitori comici**.
   - type: input
     id: nome_bambino
     attributes: { label: "Nome del bambino o della bambina" }
@@ -20,7 +20,7 @@ body:
     attributes: { label: "Com'è fatto/a (aspetto e vestiti)" }
   - type: textarea
     id: pain_point
-    attributes: { label: "Il problema da risolvere (pain point)" }
+    attributes: { label: "La piccola difficoltà da superare" }
     validations: { required: true }
   - type: textarea
     id: gancio_messico

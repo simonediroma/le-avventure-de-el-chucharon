@@ -18,7 +18,7 @@
 
 ## Flusso
 1. **Proposta** — dal sito (worker → issue) oppure direttamente dall'Issue Form `.github/ISSUE_TEMPLATE/proposta-capitolo.yml`.
-2. **Validazione automatica** (`pipeline/validate_proposal.py`) — Claude verifica: protagonista con nome, gancio Messico, pain point, genitori comici, sicurezza, originalità. Esito: `approvata` / `da-rivedere` (l'autore modifica l'issue e si rivalida da sola) / `respinta`.
+2. **Validazione automatica** (`pipeline/validate_proposal.py`) — Claude verifica: protagonista con nome, gancio Messico, piccola difficoltà, genitori comici, sicurezza, originalità. Esito: `approvata` / `da-rivedere` (l'autore modifica l'issue e si rivalida da sola) / `respinta`.
 3. **Produzione** (`pipeline/generate_chapter.py` + `illustrator/main.py`) — parte quando un maintainer mette l'etichetta `produci` (consigliato) o in automatico con la variabile di repo `AUTO_PRODUCE=true`. Genera `chapters/`, `scenes/C{n}-00..04.md` nello stesso formato degli altri capitoli, aggiorna `book/registry.json`, illustra con Gemini, apre una PR con anteprima PDF.
 4. **Pubblicazione** — al merge su `master`, `pipeline/publish.py` crea immagini web, PDF per capitolo e `site/data/chapters.json`; deploy su GitHub Pages.
 5. **PDF personalizzato** — il browser unisce `inizio.pdf` + capitoli scelti + `fine.pdf` con pdf-lib (nessun server).

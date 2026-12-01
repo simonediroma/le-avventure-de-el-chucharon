@@ -16,7 +16,7 @@ FIELDS = {
     "nome_bambino": "Nome del bambino o della bambina",
     "eta": "Età",
     "aspetto": "Com'è fatto/a (aspetto e vestiti)",
-    "pain_point": "Il problema da risolvere (pain point)",
+    "pain_point": "La piccola difficoltà da superare",
     "gancio_messico": "Il gancio con il Messico",
     "genitori": "Chi accompagna il bambino",
     "aspetto_mamma": "Com'è la mamma (facoltativo)",
@@ -67,7 +67,7 @@ CHUCHARON = """EL CHUCHARON — chi è e cosa sa fare (canonico, da rispettare i
      sempre da un'altra parte e non lo riconoscono mai come essere magico.
 - Arriva quando un genitore, senza saperlo, dice una parola o una cosa "messicana".
 - Canta sulle note de La Cucaracha: "El Chucharito, El Chucharito / ..." (una strofa diversa per ogni bambino).
-- Parla un QUASI SPAGNOLO: mezzo italiano e mezzo spagnolo, con parole inventate, e si lamenta in modo musicale.
+- Parla un QUASI SPAGNOLO: mezzo italiano e mezzo spagnolo, e si lamenta in modo musicale.
   Frasi tipiche (usane al massimo una o due per capitolo, o inventane di simili):
   "¿Dónde está Elenita?" · "¡Vamos a ver!" · "Yo soy muy stanchito… ai ai ai aiaiai…" ·
   "Me pare que es arivado el momento del Chucharito!" · "¡La mia Elenita! ¡Está aquí!"
