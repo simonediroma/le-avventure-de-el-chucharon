@@ -24,9 +24,8 @@ not_said:
   - {text: "Non è detto in che ordine o come El Chucharon arrivi da un bambino all'altro (c6 non dice se viene prima o dopo il ritrovamento di Elena)."}
 notes:
   - {text: "Il superpotere cambia a ogni racconto: scelta dell'autore."}
-  - {text: "Nella 2ª edizione lo spagnolo è corretto ('¡Vamos a ver!', '¡Está aquí!', '¡Tú eres Elenita mía!')", source: "c1:42, c5:137, c5:144", quote: ["¡Vamos a ver!", "¡Está aquí!", "¡Tú eres Elenita mía!"]}
-open:
-  - {text: "L'autore vuole lo spagnolo maccheronico (1ª ed.: 'vamos a veder', 'Es aquí', 'Tu es Elenita mia'), ma la 2ª edizione lo ha corretto: quale tenere?"}
+  - {text: "Spagnolo corretto (scelta dell'autore): '¡Vamos a ver!', '¡Está aquí!', '¡Tú eres Elenita mía!'", source: "c1:42, c5:137, c5:144", quote: ["¡Vamos a ver!", "¡Está aquí!", "¡Tú eres Elenita mía!"]}
+open: []
 relations:
   - {to: elena, type: "ciuccio di", source: "c1:38", quote: "Era l'adorato ciuccio di Elena"}
   - {to: sombrero, type: porta, source: "c1:38", quote: "il suo paradenti sembrava un sombrero colorato"}

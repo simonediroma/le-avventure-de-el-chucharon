@@ -49,9 +49,6 @@ Il ciuccio magico di Elena, con sombrero e baffi: perso al parco, viaggia per ri
 - Il testo non dice da dove venga la magia di El Chucharon.
 - Non è detto in che ordine o come El Chucharon arrivi da un bambino all'altro (c6 non dice se viene prima o dopo il ritrovamento di Elena).
 
-## open
-- L'autore vuole lo spagnolo maccheronico (1ª ed.: 'vamos a veder', 'Es aquí', 'Tu es Elenita mia'), ma la 2ª edizione lo ha corretto: quale tenere?
-
 ## notes
 - Il superpotere cambia a ogni racconto: scelta dell'autore.
-- Nella 2ª edizione lo spagnolo è corretto ('¡Vamos a ver!', '¡Está aquí!', '¡Tú eres Elenita mía!') — `c1:42, c5:137, c5:144`
+- Spagnolo corretto (scelta dell'autore): '¡Vamos a ver!', '¡Está aquí!', '¡Tú eres Elenita mía!' — `c1:42, c5:137, c5:144`

@@ -232,7 +232,7 @@
       "text": "Il superpotere cambia a ogni racconto: scelta dell'autore."
      },
      {
-      "text": "Nella 2ª edizione lo spagnolo è corretto ('¡Vamos a ver!', '¡Está aquí!', '¡Tú eres Elenita mía!')",
+      "text": "Spagnolo corretto (scelta dell'autore): '¡Vamos a ver!', '¡Está aquí!', '¡Tú eres Elenita mía!'",
       "source": "c1:42, c5:137, c5:144",
       "quote": [
        "¡Vamos a ver!",
@@ -241,11 +241,7 @@
       ]
      }
     ],
-    "open": [
-     {
-      "text": "L'autore vuole lo spagnolo maccheronico (1ª ed.: 'vamos a veder', 'Es aquí', 'Tu es Elenita mia'), ma la 2ª edizione lo ha corretto: quale tenere?"
-     }
-    ],
+    "open": [],
     "relations": [
      {
       "to": "elena",

@@ -63,6 +63,5 @@
 - [Tutti insieme](view/terms/tutti-insieme.md) — La frase di Elena: apre e chiude il libro.
 - [Un attimo prima / un attimo dopo](view/terms/un-attimo-prima.md) — La formula ripetuta della trasformazione.
 
-## Open points (1)
+## Open points (0)
 
-- [El Chucharon](view/characters/chucharon.md): L'autore vuole lo spagnolo maccheronico (1ª ed.: 'vamos a veder', 'Es aquí', 'Tu es Elenita mia'), ma la 2ª edizione lo ha corretto: quale tenere?
