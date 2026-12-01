@@ -13,7 +13,7 @@ book:
 featured_title: "Personaggi"
 featured:
   - {id: chucharon, role: "Il ciuccio volante", text: "Sombrero colorato, baffi lunghissimi e un'aria da siesta perenne. Finché non sposta il sombrero sulle spalle: allora diventa El Chucharito."}
-  - {id: elena, role: "La sua bambina", text: "Quasi tre anni, seria e decisissima. Quando dice una cosa, la dice con tutto il cuore: tutti insieme."}
+  - {id: elena, role: "La sua bambina", text: "Quasi tre anni, seria e decisissima. Quando dice una cosa, la dice con il cuore."}
   - {id: leo, role: "Il re della poppata", text: "Tondo come un panino, pigro su tutto tranne che sul latte. Il tummy time, per lui, è una tortura."}
   - {id: sofia, role: "La mordicchiatrice", text: "Seria, magrissima, con i primi dentini in arrivo. La sua soluzione: mordere tutto."}
   - {id: marco, role: "L'oratore", text: "Occhiali senza lenti e moltissime cose da dire, in una lingua tutta sua. Soprattutto all'ora della pappa."}
