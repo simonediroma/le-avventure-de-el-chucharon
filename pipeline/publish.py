@@ -8,6 +8,7 @@ Prepara il sito statico (site/) dalla 2ª EDIZIONE (edizione-2/):
   site/media/<capN>/pXX.jpg      ogni pagina renderizzata, per galleria e lettore
   site/media/copertina.jpg       copertina del libro
   site/data/chapters.json        catalogo per galleria e "Crea il tuo libro"
+  site/storie/, index.md, llms.txt, sitemap.xml   file per agenti (agent_files.py)
 
 Il browser compone il PDF personalizzato unendo inizio + capitoli scelti + fine (pdf-lib).
 
@@ -24,6 +25,7 @@ import sys
 import pypdfium2 as pdfium
 from pypdf import PdfReader, PdfWriter
 
+from agent_files import main as agent_files
 from common import ED2, ROOT, load_registry
 
 SITE = ROOT / "site"
@@ -100,6 +102,7 @@ def main() -> None:
 
     (SITE / "data").mkdir(parents=True, exist_ok=True)
     (SITE / "data" / "chapters.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding="utf-8")
+    agent_files()
     print(f"✅ Sito pronto: {len(catalog['chapters'])} capitoli → {SITE}")
 
 

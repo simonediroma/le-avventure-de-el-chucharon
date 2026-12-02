@@ -1,0 +1,17 @@
+name = "chucharon-edge"
+main = "worker.js"
+compatibility_date = "2026-06-01"
+workers_dev = false
+
+# Attivo solo con il proxy Cloudflare (nuvola arancione) sui record del dominio.
+routes = [
+  { pattern = "elchucharon.com/*", zone_name = "elchucharon.com" },
+  { pattern = "www.elchucharon.com/*", zone_name = "elchucharon.com" },
+]
+
+[vars]
+LINKS = """
+/llms.txt; rel="describedby"; type="text/plain"
+/sitemap.xml; rel="sitemap"; type="application/xml"
+https://github.com/simonediroma/le-avventure-de-el-chucharon; rel="code-repository"
+"""

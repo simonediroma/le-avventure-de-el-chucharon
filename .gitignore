@@ -6,3 +6,8 @@ site/data/chapters.json
 __pycache__/
 edizione-2/assets-stampa/
 edizione-2/**/*-margini.*.png
+site/storie/
+site/index.md
+site/llms.txt
+site/llms-full.txt
+site/sitemap.xml

@@ -1,0 +1,27 @@
+# elchucharon.com — benvenuti a motori di ricerca e assistenti AI.
+# Content Signals (https://contentsignals.org): search = indicizzazione, ai-input = uso nelle risposte AI,
+# ai-train = addestramento modelli. Testi e illustrazioni sono CC BY-NC 4.0: niente addestramento.
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+# Motori di ricerca AI e assistenti: leggono le storie per rispondere agli utenti
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+# Crawler per l'addestramento dei modelli
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Disallow: /
+
+Sitemap: https://elchucharon.com/sitemap.xml
