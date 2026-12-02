@@ -77,8 +77,8 @@ Flusso: agente → `propose_chapter` → validazione Claude (esistente) → `pro
 **merge** → pubblicazione. Il login GitHub via OAuth lega ogni proposta a una persona (anti-spam, rate limit per
 utente, revoca).
 
-**Decisione aperta:** l'ultimo passo (etichetta `produci` + merge) resta manuale o diventa automatico se la
-validazione passa? Raccomandato: `produci` automatico, merge manuale (contenuti per bambini).
+**Decisione (2026-12-02):** tutto manuale. L'agente crea solo la proposta; etichetta `produci` e merge restano
+al maintainer. Nessun passaggio automatico dopo la validazione.
 
 ## Fasi
 
