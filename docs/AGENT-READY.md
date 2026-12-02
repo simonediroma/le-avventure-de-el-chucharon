@@ -1,0 +1,103 @@
+# Agent Ready: elchucharon.com
+
+Obiettivo: **livello 5/5 (Agent-Native)** su [isitagentready.com](https://isitagentready.com) (Cloudflare) con tutti i
+check non-commerce in `pass`, e **agenti in grado di proporre (e far pubblicare) nuove storie**.
+
+## Stato attuale (scansione 2026-12-02)
+
+Livello **0 – Not Ready**. Tutti i check falliscono (robots.txt e sitemap assenti). Commerce: neutral (corretto, non
+è un e-commerce). Web Bot Auth: neutral (informativo, riguarda i bot che firmano le richieste, non il sito).
+
+Vincolo tecnico: il sito è su **GitHub Pages** e il record DNS è *DNS-only* (nuvola grigia). GitHub Pages non permette
+header personalizzati né content negotiation → serve **Cloudflare davanti al sito**.
+
+## Architettura
+
+```
+agente / browser
+   │
+   ▼
+Cloudflare (proxy attivo, zona elchucharon.com)
+   │
+   ├─ Worker "chucharon-edge" (route elchucharon.com/*)
+   │    ├─ aggiunge Link header (RFC 8288)
+   │    ├─ Accept: text/markdown → serve /…/index.md generato in build
+   │    ├─ /.well-known/search?q=  → ricerca su site/data/search.json
+   │    ├─ /mcp                    → MCP server (streamable HTTP)
+   │    ├─ /a2a                    → A2A JSON-RPC
+   │    ├─ /oauth/*, /.well-known/oauth-* → OAuth 2.1 (login GitHub)
+   │    └─ tutto il resto          → fetch dell'origin GitHub Pages
+   │
+   └─ origin: GitHub Pages (site/, invariato)
+```
+
+Il Worker esistente `chucharon-proposte` (api.elchucharon.com) resta e viene **riusato** dal tool `propose_chapter`
+(stessa validazione campi, stessa issue `proposta`).
+
+## Requisiti per check
+
+| # | Check | Livello | Implementazione |
+|---|---|---|---|
+| 1 | robots.txt | 1 | `site/robots.txt` statico |
+| 2 | Sitemap | 1 | `site/sitemap.xml` generato da `publish.py` (home + una pagina per storia) |
+| 3 | Link headers | 1 | Worker: `Link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/mcp/server-card.json>; rel="mcp-server-card", </llms.txt>; rel="describedby"; type="text/plain", </.well-known/ai-catalog.json>; rel="ai-catalog"` |
+| 4 | AI bot rules | 2 | robots.txt con `User-agent` espliciti: GPTBot, OAI-SearchBot, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended |
+| 5 | Content Signals | 2 | robots.txt: `Content-Signal: search=yes, ai-input=yes, ai-train=no` (testi CC BY-NC → niente training) |
+| 6 | Markdown negotiation | 3 | `publish.py` genera `index.md` per home e per ogni storia (`/storie/<slug>/`); il Worker li serve con `Content-Type: text/markdown` + `x-markdown-tokens` quando `Accept: text/markdown`. Alternativa: toggle "Markdown for Agents" di Cloudflare (ma la home è una SPA → l'HTML ha poco testo, meglio generare noi il markdown) |
+| 7 | API Catalog | 4 | `/.well-known/api-catalog` (`application/linkset+json`): MCP, A2A, OpenAPI della proposta, docs |
+| 8 | MCP Server Card | 4 | `/.well-known/mcp/server-card.json` (serverInfo, transport `streamable-http` → `/mcp`, capabilities tools) |
+| 9 | A2A Agent Card | 4 | `/.well-known/agent-card.json` con skills = stessi tool dell'MCP, endpoint `/a2a` |
+| 10 | Agent Skills | 4 | `/.well-known/agent-skills/index.json` + `propose-chucharon-story/SKILL.md` (le 4 regole del capitolo, come chiamare il tool) con digest sha256 calcolato in build |
+| 11 | OAuth discovery | 5 | `/.well-known/oauth-authorization-server` (RFC 8414) dal Worker (`@cloudflare/workers-oauth-provider`, upstream GitHub) |
+| 12 | OAuth Protected Resource | 5 | `/.well-known/oauth-protected-resource` (RFC 9728): resource `/mcp`, scope `stories:read proposals:write` |
+| 13 | auth.md | 5 | `/auth.md` con blocco `agent_auth` nei metadata AS |
+| 14 | ARD | – | `/.well-known/ai-catalog.json` (entries: MCP card, A2A card, skill) + `Agentmap:` in robots.txt + `<link rel="ai-catalog">` |
+| 15 | WebMCP | – | `app.js`: `document.modelContext.registerTool()` per `search_stories`, `open_story`, `fill_proposal` (compila il form, l'invio resta all'utente) |
+| 16 | Search for Agents | info | `/.well-known/search?q=` → markdown `# Search results for: "…"` + `Accept-Query`; meta `agent:*` in `<head>` |
+| 17 | DNS-AID | – | Record SVCB `_index._agents`, `_mcp._agents`, `_a2a._agents` + **DNSSEC attivo** sulla zona |
+| 18 | Personal Agent Protocol | info | `/.well-known/poppy.json` minimale (solo `web: {}`), estendibile dopo l'OAuth |
+| – | llms.txt | extra | `/llms.txt` + `/llms-full.txt` (tutte le storie in markdown) |
+
+Livello 5 = livello 4 + 2 su 3 tra *Web Bot Auth*, *tutte le integrazioni* (7-10), *auth metadata* (11-13). Noi
+copriamo le ultime due.
+
+## Agenti che pubblicano storie
+
+Tool MCP (e skill A2A equivalenti):
+
+| Tool | Auth | Cosa fa |
+|---|---|---|
+| `list_stories` | pubblico | catalogo da `data/chapters.json` |
+| `get_story(slug)` | pubblico | testo markdown + link a PDF/immagini |
+| `get_guidelines` | pubblico | le 4 regole + esempi + termini di licenza (`LICENSE-CONTENT.md`) |
+| `propose_chapter({protagonista, eta, gancio_messico, difficolta, genitori, autore, note, accetto_termini})` | OAuth `proposals:write` | pre-valida in locale, crea issue `proposta` (stesso formato dell'Issue Form) → parte `valida-proposta.yml` |
+| `get_proposal_status(number)` | pubblico | stato: in validazione / approvata / in produzione / PR aperta / pubblicata / rifiutata (+ motivo) |
+
+Flusso: agente → `propose_chapter` → validazione Claude (esistente) → `produci` → PR con testo + illustrazioni →
+**merge** → pubblicazione. Il login GitHub via OAuth lega ogni proposta a una persona (anti-spam, rate limit per
+utente, revoca).
+
+**Decisione aperta:** l'ultimo passo (etichetta `produci` + merge) resta manuale o diventa automatico se la
+validazione passa? Raccomandato: `produci` automatico, merge manuale (contenuti per bambini).
+
+## Fasi
+
+1. **Livello 3** – proxy Cloudflare + Worker edge (Link, markdown), robots.txt, sitemap, llms.txt, pagine/markdown per storia.
+2. **Livello 4** – file `.well-known`, MCP read-only, A2A, agent skills, ARD, search, WebMCP, poppy.json.
+3. **Livello 5 + pubblicazione** – OAuth (GitHub), `propose_chapter`, auth.md, PRM, DNS-AID + DNSSEC.
+
+## Prerequisiti lato account (manuali)
+
+- Cloudflare: attivare il proxy (nuvola arancione) su `elchucharon.com`/`www`, SSL **Full (strict)**, DNSSEC on
+  (+ record DS al registrar se il dominio non è registrato su Cloudflare).
+- Token Cloudflare per CI con permessi *Workers Scripts:Edit*, *Workers Routes:Edit*, *DNS:Edit* (il token attuale
+  non legge i record DNS).
+- GitHub OAuth App (client id/secret come secret del Worker); KV namespace per l'OAuth provider.
+
+## Verifica
+
+```bash
+curl -s -X POST https://isitagentready.com/api/scan -H 'Content-Type: application/json' \
+  -d '{"url":"https://elchucharon.com","format":"json"}'
+```
+Da aggiungere come job CI settimanale che fallisce se il livello scende sotto 5.
