@@ -1,5 +1,7 @@
 # Le Avventure de El Chucharon
 
+[![Written with Ghost Writer](https://claudeghostwriter.com/badge/written-with-ghost-writer.svg)](https://claudeghostwriter.com/)
+
 Libro illustrato **collaborativo** per bambini piccoli, da leggere insieme a mamma e papà.
 
 El Chucharon è un ciuccio messicano volante che ha perso la sua bambina, Elena. Di tappa in tappa aiuta
