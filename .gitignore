@@ -11,3 +11,4 @@ site/index.md
 site/llms.txt
 site/llms-full.txt
 site/sitemap.xml
+site/.well-known/agent-skills/

@@ -4,7 +4,7 @@
  *  - Link header (RFC 8288) su ogni pagina HTML, per la scoperta da parte degli agenti.
  *  - Accept: text/markdown → serve la versione markdown generata in build (<path>/index.md),
  *    con Content-Type: text/markdown, Vary: Accept e x-markdown-tokens.
- *  - Content-Type corretti per i file degli agenti (llms.txt, .md).
+ *  - Content-Type e CORS corretti per i file degli agenti (llms.txt, .md, /.well-known/*).
  *  - Tutto il resto passa all'origin invariato.
  *
  * Configurazione in wrangler.toml → [vars] LINKS (righe "url; rel=...").
@@ -29,13 +29,22 @@ export default {
       const alt = res.ok ? `<${page}index.md>; rel="alternate"; type="text/markdown"` : "";
       headers.append("Link", [links(env), alt].filter(Boolean).join(", "));
       headers.append("Vary", "Accept");
-    } else if (/\.md$/.test(url.pathname) || /^\/llms(-full)?\.txt$/.test(url.pathname)) {
-      headers.set("Content-Type", (url.pathname.endsWith(".md") ? "text/markdown" : "text/plain") + "; charset=utf-8");
-      headers.set("Access-Control-Allow-Origin", "*");
+    } else if (res.ok) {
+      const t = agentType(url.pathname);
+      if (t) headers.set("Content-Type", t);
+      if (t || url.pathname.startsWith("/.well-known/")) headers.set("Access-Control-Allow-Origin", "*");
     }
     return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
   },
 };
+
+/** Content-Type corretti per i file degli agenti (GitHub Pages li servirebbe come octet-stream o text/plain). */
+export function agentType(path) {
+  if (path === "/.well-known/api-catalog") return "application/linkset+json";
+  if (path.endsWith(".md")) return "text/markdown; charset=utf-8";
+  if (/^\/llms(-full)?\.txt$/.test(path)) return "text/plain; charset=utf-8";
+  return "";
+}
 
 /** true se il client preferisce markdown a HTML (q-value di text/markdown ≥ text/html). */
 export function wantsMarkdown(accept) {

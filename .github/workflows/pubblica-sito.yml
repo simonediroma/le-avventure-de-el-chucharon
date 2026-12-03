@@ -3,7 +3,7 @@ name: Pubblica sito
 on:
   push:
     branches: [master]
-    paths: ["book/**", "edizione-2/**", "site/**", "pipeline/**", ".github/workflows/pubblica-sito.yml"]
+    paths: ["agent/**", "book/**", "edizione-2/**", "site/**", "pipeline/**", ".github/workflows/pubblica-sito.yml"]
   workflow_dispatch:
 
 permissions:

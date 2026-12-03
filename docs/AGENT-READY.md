@@ -80,6 +80,21 @@ utente, revoca).
 **Decisione (2026-12-02):** tutto manuale. L'agente crea solo la proposta; etichetta `produci` e merge restano
 al maintainer. Nessun passaggio automatico dopo la validazione.
 
+## Catalogo per agenti (implementato)
+
+Obiettivo: un agente qualsiasi (es. OpenClaw) che arriva sul sito capisce da solo cos'è il progetto, come nasce
+una storia, come proporla e come ottenerla.
+
+- **Skill** (`agent/skills/*/SKILL.md` → `site/.well-known/agent-skills/`, indice con digest generato da
+  `pipeline/agent_files.py`): `el-chucharon` (progetto, personaggi, 4 ingredienti, flusso), `propose-el-chucharon-story`
+  (raccolta dati, regole di validazione, consenso, chiamata API), `track-el-chucharon-proposal` (stati fino alla
+  pubblicazione), `read-el-chucharon-stories` (catalogo, markdown, PDF, libro personalizzato).
+- **API** (`worker/worker.js`, api.elchucharon.com): `GET /` info, `GET /openapi.json`, `POST /proposte` (alias `POST /`),
+  `GET /proposte/{n}` stato. Le chiamate senza `Origin` (agenti) devono inviare `accetto_termini: true`; il campo
+  `agente` finisce nell'issue; `sostituisce` collega una nuova proposta a una "da rivedere".
+- **API Catalog** (`site/.well-known/api-catalog`, RFC 9727): API proposte + skill + catalogo storie.
+- Produzione e pubblicazione restano manuali: l'agente propone e segue, non pubblica.
+
 ## Fasi
 
 1. **Livello 3** – proxy Cloudflare + Worker edge (Link, markdown), robots.txt, sitemap, llms.txt, pagine/markdown per storia.

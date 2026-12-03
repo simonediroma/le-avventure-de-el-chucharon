@@ -6,12 +6,14 @@ File per agenti e motori di ricerca, generati da site/data/chapters.json + edizi
   site/storie/<slug>/index.md      la stessa storia in markdown
   site/llms.txt, site/llms-full.txt
   site/sitemap.xml
+  site/.well-known/agent-skills/   skill per agenti (da agent/skills/) + index.json con digest
 
 Chiamato in fondo a publish.py; si può lanciare da solo se chapters.json esiste già.
 USO:  python pipeline/agent_files.py
 """
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
@@ -158,7 +160,12 @@ def llms_txt(chapters: list[dict]) -> str:
     lines = [f"# {TITLE}", "", f"> {SUMMARY}", "", PROPOSE, "", "## Storie", ""]
     for ch in chapters:
         lines.append(f"- [{ch['title']}]({BASE}/storie/{ch['slug']}/index.md): {ch.get('pain_point') or ''}")
-    lines += ["", "## Risorse", "",
+    lines += ["", "## Per agenti AI", "",
+              f"- [Skill: cos'è El Chucharon e come nasce una storia]({BASE}/.well-known/agent-skills/el-chucharon/SKILL.md)",
+              f"- [Skill: proporre una storia via API]({BASE}/.well-known/agent-skills/propose-el-chucharon-story/SKILL.md)",
+              f"- [Skill: seguire una proposta fino alla pubblicazione]({BASE}/.well-known/agent-skills/track-el-chucharon-proposal/SKILL.md)",
+              f"- [Indice delle skill]({BASE}/.well-known/agent-skills/index.json) · [API OpenAPI](https://api.elchucharon.com/openapi.json)",
+              "", "## Risorse", "",
               f"- [Home in markdown]({BASE}/index.md): presentazione del libro",
               f"- [Testo completo]({BASE}/llms-full.txt): tutte le storie in un unico file",
               f"- [Libro completo in PDF]({BASE}/pdf/libro-completo.pdf)",
@@ -173,6 +180,25 @@ def sitemap(chapters: list[dict]) -> str:
     body = "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n")
+
+
+def agent_skills() -> int:
+    """Copia agent/skills/*/SKILL.md nel sito e scrive l'indice Agent Skills Discovery (v0.2.0)."""
+    out = SITE / ".well-known" / "agent-skills"
+    skills = []
+    for src in sorted((ROOT / "agent" / "skills").glob("*/SKILL.md")):
+        data = src.read_bytes()
+        m = re.search(r"^description:\s*(.+)$", data.decode("utf-8"), flags=re.M)
+        name = src.parent.name
+        (out / name).mkdir(parents=True, exist_ok=True)
+        (out / name / "SKILL.md").write_bytes(data)
+        skills.append({"name": name, "type": "skill-md", "description": m.group(1).strip() if m else "",
+                       "url": f"/.well-known/agent-skills/{name}/SKILL.md",
+                       "digest": "sha256:" + hashlib.sha256(data).hexdigest()})
+    skills.sort(key=lambda s: (s["name"] != "el-chucharon", s["name"]))
+    (out / "index.json").write_text(json.dumps({"$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+                                                "skills": skills}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return len(skills)
 
 
 def main() -> None:
@@ -193,7 +219,8 @@ def main() -> None:
     (SITE / "llms.txt").write_text(llms_txt(chapters), encoding="utf-8")
     (SITE / "llms-full.txt").write_text("\n".join(full), encoding="utf-8")
     (SITE / "sitemap.xml").write_text(sitemap(chapters), encoding="utf-8")
-    print(f"✓ file per agenti: {len(chapters)} storie, index.md, llms.txt, llms-full.txt, sitemap.xml")
+    n = agent_skills()
+    print(f"✓ file per agenti: {len(chapters)} storie, index.md, llms.txt, llms-full.txt, sitemap.xml, {n} skill")
 
 
 if __name__ == "__main__":

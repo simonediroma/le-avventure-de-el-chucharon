@@ -1,0 +1,33 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://api.elchucharon.com/",
+      "service-desc": [
+        { "href": "https://api.elchucharon.com/openapi.json", "type": "application/vnd.oai.openapi+json", "title": "Proposte di nuovi capitoli de El Chucharon (OpenAPI)" }
+      ],
+      "service-doc": [
+        { "href": "https://elchucharon.com/.well-known/agent-skills/propose-el-chucharon-story/SKILL.md", "type": "text/markdown", "title": "How to propose a story (agent skill)" },
+        { "href": "https://elchucharon.com/.well-known/agent-skills/track-el-chucharon-proposal/SKILL.md", "type": "text/markdown", "title": "How to follow a proposal until publication (agent skill)" }
+      ],
+      "status": [
+        { "href": "https://api.elchucharon.com/", "type": "application/json" }
+      ]
+    },
+    {
+      "anchor": "https://elchucharon.com/.well-known/agent-skills/",
+      "service-desc": [
+        { "href": "https://elchucharon.com/.well-known/agent-skills/index.json", "type": "application/json", "title": "El Chucharon agent skills (Agent Skills Discovery index)" }
+      ],
+      "service-doc": [
+        { "href": "https://elchucharon.com/.well-known/agent-skills/el-chucharon/SKILL.md", "type": "text/markdown", "title": "Start here: what the project is and how a story is made" }
+      ]
+    },
+    {
+      "anchor": "https://elchucharon.com/data/chapters.json",
+      "service-doc": [
+        { "href": "https://elchucharon.com/.well-known/agent-skills/read-el-chucharon-stories/SKILL.md", "type": "text/markdown", "title": "Read and download the published stories" },
+        { "href": "https://elchucharon.com/llms.txt", "type": "text/plain", "title": "Site index for LLMs" }
+      ]
+    }
+  ]
+}
