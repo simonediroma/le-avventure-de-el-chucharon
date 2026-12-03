@@ -5,7 +5,7 @@
     "title": "Le Avventure de El Chucharon",
     "version": "1.0.0"
   },
-  "description": "Collaborative Italian picture book for children 0-3. Read the stories, learn how a story is made (skills as prompts and resources) and propose a new story for a child on behalf of a person.",
+  "description": "Instructions (not tools) for creating a new chapter of the Italian picture book Le Avventure de El Chucharon for a child: welcome, how the book works, how to prepare and submit a proposal through the site's form, how to follow it and get the chapter. Exposed as MCP prompts and resources, plus tools that return the instructions.",
   "websiteUrl": "https://elchucharon.com/",
   "url": "https://elchucharon.com/mcp",
   "transport": {
@@ -20,6 +20,17 @@
   "authentication": {
     "required": false
   },
-  "tools": ["list_skills", "get_skill", "list_stories", "get_story", "propose_story", "get_proposal_status"],
-  "documentation": "https://elchucharon.com/.well-known/agent-skills/el-chucharon/SKILL.md"
+  "tools": [
+    "read_welcome",
+    "list_instructions",
+    "read_instruction"
+  ],
+  "documentation": "https://elchucharon.com/.well-known/agent-skills/welcome/SKILL.md",
+  "prompts": [
+    "welcome",
+    "el-chucharon",
+    "propose-el-chucharon-story",
+    "track-el-chucharon-proposal",
+    "read-el-chucharon-stories"
+  ]
 }

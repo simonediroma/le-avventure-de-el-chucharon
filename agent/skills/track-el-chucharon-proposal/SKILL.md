@@ -1,47 +1,40 @@
 ---
 name: track-el-chucharon-proposal
-description: Follow an El Chucharon story proposal from submission to publication — read its validation result, know which step it is in and get the finished story (web page, Markdown, PDF) once it is published.
+description: Follow an El Chucharon chapter proposal from submission to publication by reading its public GitHub issue — validation result, production, review — and get the finished chapter once it is published.
 license: MIT
-metadata:
-  api: https://api.elchucharon.com/openapi.json
 ---
 
 # Track an El Chucharon proposal
 
+Every proposal is a **public GitHub issue** in https://github.com/simonediroma/le-avventure-de-el-chucharon,
+labelled `proposta`. Read it without any account:
+
 ```http
-GET https://api.elchucharon.com/proposte/{number}
+GET https://api.github.com/repos/simonediroma/le-avventure-de-el-chucharon/issues/{number}
+GET https://api.github.com/repos/simonediroma/le-avventure-de-el-chucharon/issues/{number}/comments
 ```
 
-Response:
+(or simply open `https://github.com/simonediroma/le-avventure-de-el-chucharon/issues/{number}`).
 
-```json
-{
-  "number": 42,
-  "stage": "approvata",
-  "next": "What happens next, in Italian",
-  "url": "https://github.com/simonediroma/le-avventure-de-el-chucharon/issues/42",
-  "validation": "Markdown table with the validation result and suggestions, or null",
-  "published": null
-}
-```
+## Where it is
 
-| `stage` | Meaning | What to do |
+| Labels on the issue | Meaning | What to tell the person |
 |---|---|---|
-| `in_validazione` | Claude is validating (usually minutes) | Check again later |
-| `da_rivedere` | Something is missing or unclear | Show `validation` to the person; resubmit with `propose-el-chucharon-story` and `"sostituisce": <number>` |
-| `approvata` | Validation passed | Wait: production is started **by hand** by the author (can take days) |
-| `in_coda_produzione` / `in_produzione` | Text and illustrations are being produced / reviewed | Wait |
-| `pubblicata` | Online | Give the person `published.url` (page), `published.pdf` (illustrated PDF) |
-| `chiusa` | Closed without publication | Tell the person; read the issue for the reason |
+| only `proposta` | Claude is validating it (usually minutes) | Wait |
+| `da-rivedere` | Something is missing or unclear | Show the validation comment ("Esito validazione") and its suggestions; see `propose-el-chucharon-story` §5 |
+| `approvata` | Validation passed | Production is started **by hand** by the author: it can take days |
+| `produci` / `in-produzione` | Text and illustrations are being produced and reviewed (a pull request is linked in the comments) | Wait |
+| `pubblicata` or the chapter appears in the catalogue | Online | Give the links below |
+| issue closed without `pubblicata` | Not published | Read the last comments for the reason |
+
+The validation comment is a table: each of the 4 ingredients, child safety and originality, with a note.
 
 ## Polling
 
-The steps after validation are manual. Don't poll more than once an hour; once a day is plenty after `approvata`.
-If you can, tell the person you will check back instead of waiting.
+After validation every step is manual: check at most once an hour, once a day after `approvata`.
 
-## Getting the story
+## Get the chapter
 
-When `stage` is `pubblicata`:
-- Page: `published.url` · Markdown text: `published.markdown` · PDF to print: `published.pdf`
-- A custom book with this and other chapters can be composed at https://elchucharon.com/#crea
-  (see `read-el-chucharon-stories`).
+Published chapters are listed in `https://elchucharon.com/data/chapters.json`: the entry whose `issue` equals the
+proposal number is yours. Then follow `read-el-chucharon-stories`:
+page `https://elchucharon.com/storie/<slug>/`, Markdown `…/index.md`, PDF `https://elchucharon.com/<pdf>`.

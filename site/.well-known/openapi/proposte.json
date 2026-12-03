@@ -1,0 +1,142 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "El Chucharon — invio di una proposta di capitolo",
+    "version": "1.0.0",
+    "description": "The endpoint behind the 'Proponi un capitolo' form of elchucharon.com, described as it is. Read https://elchucharon.com/.well-known/agent-skills/welcome/SKILL.md first. Sending a proposal records that the proposer accepted the terms (LICENSE-CONTENT.md): send it only after the person's explicit consent. The proposal becomes a public GitHub issue labelled 'proposta'."
+  },
+  "servers": [
+    {
+      "url": "https://api.elchucharon.com"
+    }
+  ],
+  "paths": {
+    "/": {
+      "post": {
+        "operationId": "proponiCapitolo",
+        "summary": "Submit a chapter proposal (same as the site form)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "nome_bambino",
+                  "eta",
+                  "pain_point",
+                  "gancio_messico",
+                  "genitori",
+                  "comicita_genitori",
+                  "ambientazione"
+                ],
+                "properties": {
+                  "nome_bambino": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "description": "Nome del bambino o della bambina"
+                  },
+                  "eta": {
+                    "type": "string",
+                    "maxLength": 30,
+                    "description": "Età"
+                  },
+                  "aspetto": {
+                    "type": "string",
+                    "maxLength": 500,
+                    "description": "Com'è fatto/a (aspetto e vestiti)"
+                  },
+                  "pain_point": {
+                    "type": "string",
+                    "maxLength": 800,
+                    "description": "La piccola difficoltà da superare"
+                  },
+                  "gancio_messico": {
+                    "type": "string",
+                    "maxLength": 500,
+                    "description": "Il gancio con il Messico"
+                  },
+                  "genitori": {
+                    "type": "string",
+                    "enum": [
+                      "Mamma e papà",
+                      "Solo mamma",
+                      "Solo papà"
+                    ],
+                    "description": "Chi accompagna il bambino"
+                  },
+                  "aspetto_mamma": {
+                    "type": "string",
+                    "maxLength": 500,
+                    "description": "Com'è la mamma (facoltativo)"
+                  },
+                  "aspetto_papa": {
+                    "type": "string",
+                    "maxLength": 500,
+                    "description": "Com'è il papà (facoltativo)"
+                  },
+                  "altri_personaggi": {
+                    "type": "string",
+                    "maxLength": 500,
+                    "description": "Altri personaggi (facoltativo)"
+                  },
+                  "comicita_genitori": {
+                    "type": "string",
+                    "maxLength": 800,
+                    "description": "La scena comica dei genitori"
+                  },
+                  "ambientazione": {
+                    "type": "string",
+                    "maxLength": 120,
+                    "description": "Dove si svolge la scena"
+                  },
+                  "soluzione": {
+                    "type": "string",
+                    "maxLength": 500,
+                    "description": "Come lo aiuta El Chucharito (facoltativo)"
+                  },
+                  "autore": {
+                    "type": "string",
+                    "maxLength": 60,
+                    "description": "Firma dell'autore della proposta (pubblica)"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "number": {
+                      "type": "integer",
+                      "description": "GitHub issue number"
+                    },
+                    "url": {
+                      "type": "string",
+                      "description": "GitHub issue URL"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Missing or invalid field (see error)"
+          },
+          "403": {
+            "description": "Refused (origin or anti-spam check)"
+          }
+        }
+      }
+    }
+  }
+}

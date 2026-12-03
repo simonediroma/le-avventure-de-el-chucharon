@@ -95,6 +95,14 @@ una storia, come proporla e come ottenerla.
 - **API Catalog** (`site/.well-known/api-catalog`, RFC 9727): API proposte + skill + catalogo storie.
 - Produzione e pubblicazione restano manuali: l'agente propone e segue, non pubblica.
 
+## Principio: istruzioni, non funzionalità (decisione 2026-12-03)
+
+Il sito espone **istruzioni**. L'unica funzionalità è quella che il sito già offre a tutti: **la proposta di capitolo**,
+che funziona così com'è (form + `api.elchucharon.com`, Worker invariato). La skill `welcome` dichiara lo scopo del sito
+e il percorso; l'agente arriva al form eseguendo le istruzioni. Il form è esposto agli agenti nel browser come tool
+WebMCP dichiarativo (`toolname="propose_el_chucharon_chapter"` sul form esistente); l'endpoint è descritto, non
+modificato, in `site/.well-known/openapi/proposte.json`. Lo stato si segue sull'issue GitHub pubblica.
+
 ## Esposizione: MCP, WebMCP, ARD (implementato)
 
 Principio: come il manifesto CDP basta da solo a un LLM capace per applicarne le regole, il sito basta da solo a un
@@ -107,7 +115,7 @@ agente (Claude, ChatGPT, OpenClaw…) per usare le skill. Stessi contenuti, quat
 | WebMCP | `site/assets/agent-tools.js` caricato da ogni pagina: `document.modelContext.registerTool()` | webMcp |
 | ARD | `/.well-known/ai-catalog.json` + `Agentmap:` in robots.txt + `<link rel="ai-catalog">` | ard |
 
-I tool sono definiti **una sola volta** in `site/assets/agent-tools.js` e importati dal Worker (`edge/site.js`): browser e MCP
+I tool MCP/WebMCP restituiscono solo istruzioni (`read_welcome`, `list_instructions`, `read_instruction`) e sono definiti **una sola volta** in `site/assets/agent-tools.js` e importati dal Worker (`edge/site.js`): browser e MCP
 non possono divergere. `/mcp` funziona solo con il proxy Cloudflare attivo e la route del Worker edge.
 
 Non ancora fatto: A2A Agent Card (serve un endpoint A2A vero), OAuth/auth.md, DNS-AID.

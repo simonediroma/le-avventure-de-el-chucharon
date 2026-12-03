@@ -48,12 +48,11 @@ proposer only provides the idea.
 | Propose a new story for a child | `propose-el-chucharon-story` |
 | Follow a proposal until it is published | `track-el-chucharon-proposal` |
 
-Skill catalog: https://elchucharon.com/.well-known/agent-skills/index.json
-API: https://api.elchucharon.com/ (OpenAPI: https://api.elchucharon.com/openapi.json)
+Start from `welcome`. Skill catalog: https://elchucharon.com/.well-known/agent-skills/index.json
 
 ## How a story gets published
 
-1. **Proposal** — via the site form or `POST https://api.elchucharon.com/proposte`; it becomes a public GitHub issue.
+1. **Proposal** — via the site form (https://elchucharon.com/#proponi); it becomes a public GitHub issue.
 2. **Validation** — Claude checks the 4 ingredients, safety for small children and originality (minutes).
 3. **Production** — started **by hand** by the book's author: Claude writes the text, Gemini the illustrations.
 4. **Review and publication** — the author reviews and publishes **by hand**. Then the story is on the site.

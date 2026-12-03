@@ -3,30 +3,40 @@
     {
       "anchor": "https://api.elchucharon.com/",
       "service-desc": [
-        { "href": "https://api.elchucharon.com/openapi.json", "type": "application/vnd.oai.openapi+json", "title": "Proposte di nuovi capitoli de El Chucharon (OpenAPI)" }
+        {
+          "href": "https://elchucharon.com/.well-known/openapi/proposte.json",
+          "type": "application/vnd.oai.openapi+json",
+          "title": "Chapter proposal: the endpoint behind the site's form"
+        }
       ],
       "service-doc": [
-        { "href": "https://elchucharon.com/.well-known/agent-skills/propose-el-chucharon-story/SKILL.md", "type": "text/markdown", "title": "How to propose a story (agent skill)" },
-        { "href": "https://elchucharon.com/.well-known/agent-skills/track-el-chucharon-proposal/SKILL.md", "type": "text/markdown", "title": "How to follow a proposal until publication (agent skill)" }
-      ],
-      "status": [
-        { "href": "https://api.elchucharon.com/", "type": "application/json" }
+        {
+          "href": "https://elchucharon.com/.well-known/agent-skills/welcome/SKILL.md",
+          "type": "text/markdown",
+          "title": "Welcome: purpose of the site and path to follow"
+        },
+        {
+          "href": "https://elchucharon.com/.well-known/agent-skills/propose-el-chucharon-story/SKILL.md",
+          "type": "text/markdown",
+          "title": "How to prepare and submit a proposal"
+        }
       ]
     },
     {
       "anchor": "https://elchucharon.com/.well-known/agent-skills/",
       "service-desc": [
-        { "href": "https://elchucharon.com/.well-known/agent-skills/index.json", "type": "application/json", "title": "El Chucharon agent skills (Agent Skills Discovery index)" }
+        {
+          "href": "https://elchucharon.com/.well-known/agent-skills/index.json",
+          "type": "application/json",
+          "title": "Instructions for agents (Agent Skills Discovery index)"
+        }
       ],
       "service-doc": [
-        { "href": "https://elchucharon.com/.well-known/agent-skills/el-chucharon/SKILL.md", "type": "text/markdown", "title": "Start here: what the project is and how a story is made" }
-      ]
-    },
-    {
-      "anchor": "https://elchucharon.com/data/chapters.json",
-      "service-doc": [
-        { "href": "https://elchucharon.com/.well-known/agent-skills/read-el-chucharon-stories/SKILL.md", "type": "text/markdown", "title": "Read and download the published stories" },
-        { "href": "https://elchucharon.com/llms.txt", "type": "text/plain", "title": "Site index for LLMs" }
+        {
+          "href": "https://elchucharon.com/.well-known/agent-skills/welcome/SKILL.md",
+          "type": "text/markdown",
+          "title": "Start here"
+        }
       ]
     }
   ]

@@ -238,8 +238,14 @@
   selGenitori.addEventListener("change", aggiornaGenitori);
   aggiornaGenitori();
 
-  $("#proposal").addEventListener("submit", async (e) => {
+  $("#proposal").addEventListener("submit", (e) => {
     e.preventDefault();
+    const done = submitProposal(e);
+    // WebMCP (form dichiarativo): se l'invio arriva da un agente, gli restituiamo l'esito.
+    if (e.agentInvoked && typeof e.respondWith === "function") e.respondWith(done);
+  });
+
+  async function submitProposal(e) {
     const fd = new FormData(e.target), status = $("#p-status");
     const data = Object.fromEntries(Object.keys(TITLES).map((k) => [k, (fd.get(k) || "").toString().trim()]));
     status.className = "full";
@@ -249,7 +255,7 @@
       const q = new URLSearchParams({ template: "proposta-capitolo.yml", title: `Proposta: ${data.nome_bambino}`, ...data });
       window.open(`https://github.com/${cfg.repo}/issues/new?${q}`, "_blank", "noopener");
       status.textContent = "Ti abbiamo aperto il modulo su GitHub: conferma l'invio da lì.";
-      return;
+      return { ok: false, message: "Opened the GitHub issue form: confirm it there." };
     }
     status.textContent = "Invio in corso…";
     try {
@@ -262,10 +268,12 @@
       status.className = "full ok";
       status.innerHTML = `Grazie! Proposta ricevuta. Segui la validazione qui: <a href="${out.url}" target="_blank" rel="noopener">${out.url}</a>`;
       e.target.reset();
+      return { ok: true, number: out.number, url: out.url };
     } catch (err) {
       status.className = "full err"; status.textContent = `Invio non riuscito: ${err.message}`;
+      return { ok: false, error: err.message };
     }
-  });
+  }
 
   function esc(s) { return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
 

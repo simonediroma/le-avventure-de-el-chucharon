@@ -19,7 +19,7 @@
     },
     {
       "identifier": "urn:air:elchucharon.com:skills:index",
-      "displayName": "El Chucharon agent skills",
+      "displayName": "El Chucharon instructions (Agent Skills), start from 'welcome'",
       "type": "application/agent-skills-index+json",
       "url": "https://elchucharon.com/.well-known/agent-skills/index.json",
       "representativeQueries": [
@@ -29,13 +29,13 @@
       ]
     },
     {
-      "identifier": "urn:air:elchucharon.com:api:proposte",
-      "displayName": "El Chucharon proposals API",
+      "identifier": "urn:air:elchucharon.com:api:proposta",
+      "displayName": "El Chucharon chapter proposal (the site's form endpoint)",
       "type": "application/vnd.oai.openapi+json",
-      "url": "https://api.elchucharon.com/openapi.json",
+      "url": "https://elchucharon.com/.well-known/openapi/proposte.json",
       "representativeQueries": [
         "submit a story proposal for a child",
-        "check the status of a story proposal"
+        "propose a new El Chucharon chapter"
       ]
     }
   ]

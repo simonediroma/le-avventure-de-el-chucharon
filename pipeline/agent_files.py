@@ -163,10 +163,8 @@ def llms_txt(chapters: list[dict]) -> str:
     for ch in chapters:
         lines.append(f"- [{ch['title']}]({BASE}/storie/{ch['slug']}/index.md): {ch.get('pain_point') or ''}")
     lines += ["", "## Per agenti AI", "",
-              f"- [Skill: cos'è El Chucharon e come nasce una storia]({BASE}/.well-known/agent-skills/el-chucharon/SKILL.md)",
-              f"- [Skill: proporre una storia via API]({BASE}/.well-known/agent-skills/propose-el-chucharon-story/SKILL.md)",
-              f"- [Skill: seguire una proposta fino alla pubblicazione]({BASE}/.well-known/agent-skills/track-el-chucharon-proposal/SKILL.md)",
-              f"- [Indice delle skill]({BASE}/.well-known/agent-skills/index.json) · [API OpenAPI](https://api.elchucharon.com/openapi.json)",
+              f"- [Benvenuto: scopo del sito e percorso da seguire]({BASE}/.well-known/agent-skills/welcome/SKILL.md) (leggi per prima)",
+              f"- [Indice delle istruzioni]({BASE}/.well-known/agent-skills/index.json)",
               "", "## Risorse", "",
               f"- [Home in markdown]({BASE}/index.md): presentazione del libro",
               f"- [Testo completo]({BASE}/llms-full.txt): tutte le storie in un unico file",
@@ -197,7 +195,7 @@ def agent_skills() -> int:
         skills.append({"name": name, "type": "skill-md", "description": m.group(1).strip() if m else "",
                        "url": f"/.well-known/agent-skills/{name}/SKILL.md",
                        "digest": "sha256:" + hashlib.sha256(data).hexdigest()})
-    skills.sort(key=lambda s: (s["name"] != "el-chucharon", s["name"]))
+    skills.sort(key=lambda s: ({"welcome": 0, "el-chucharon": 1}.get(s["name"], 2), s["name"]))
     (out / "index.json").write_text(json.dumps({"$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
                                                 "skills": skills}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return len(skills)

@@ -3,7 +3,7 @@ name: propose-el-chucharon-story
 description: Propose a new chapter of the Italian picture book "Le Avventure de El Chucharon" on behalf of a person — gather the child, the Mexican hook, the small difficulty and the funny parents, check it against the book's rules, get the person's consent and submit it to the El Chucharon API. Use when someone wants a personalised El Chucharon story for a child.
 license: CC-BY-NC-4.0 (content), MIT (code)
 metadata:
-  api: https://api.elchucharon.com/openapi.json
+  endpoint: https://elchucharon.com/.well-known/openapi/proposte.json
 ---
 
 # Propose an El Chucharon story
@@ -55,10 +55,19 @@ Show the person the final proposal and these terms, and get an explicit yes:
 
 Never submit without that yes. Never send several proposals to try variations.
 
-## 4. Submit
+## 4. Submit — through the site, as a person would
+
+The site offers one action: the proposal form. Use it as it is; there is no other API.
+
+**A. In a browser** (you can drive a web page): open https://elchucharon.com/#proponi, fill the form "Proponi un
+capitolo" with the values above, tick the consent box only after the person said yes, press **Invia la proposta**.
+The form is also exposed to browser agents through WebMCP as the tool `propose_el_chucharon_chapter`.
+The page shows the link to the created proposal.
+
+**B. Over HTTP** (the same endpoint the form calls):
 
 ```http
-POST https://api.elchucharon.com/proposte
+POST https://api.elchucharon.com/
 Content-Type: application/json
 
 {
@@ -69,19 +78,19 @@ Content-Type: application/json
   "genitori": "Mamma e papà",
   "comicita_genitori": "Il papà prova a convincerla cantando stonatissimo con lo spazzolino come microfono",
   "ambientazione": "Il bagno di casa, la sera",
-  "autore": "Nonna Pina",
-  "accetto_termini": true,
-  "agente": "<your agent name>"
+  "autore": "Nonna Pina"
 }
 ```
 
-- `accetto_termini: true` is mandatory for API calls (it records the person's consent).
-- `agente`: your name, for transparency (it is shown in the issue).
-- Response: `{"ok": true, "number": 42, "url": "<github issue>", "status_url": "https://api.elchucharon.com/proposte/42"}`.
-- `400` = a field is missing or invalid: read `error`, fix, retry once.
+- Sending the request records the consent box as ticked: send it **only** after the person's explicit yes.
+- Response: `{"ok": true, "number": 42, "url": "https://github.com/simonediroma/le-avventure-de-el-chucharon/issues/42"}`.
+- `400` = a field is missing or `genitori` is not one of the three values: read `error`, fix, retry once.
+- `403` = the request was refused (anti-spam): use the form in a browser instead.
+- Description of the endpoint: https://elchucharon.com/.well-known/openapi/proposte.json
 
 Tell the person the proposal number and link, then follow it with `track-el-chucharon-proposal`.
 
 ## 5. If validation says "da rivedere"
 
-Apply the suggestions with the person and submit a **new** proposal with `"sostituisce": <old number>`.
+The proposal is a GitHub issue: whoever has a GitHub account can edit it and validation runs again by itself.
+Otherwise apply the suggestions with the person and submit a new proposal.
