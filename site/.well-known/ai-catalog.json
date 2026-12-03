@@ -1,0 +1,42 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Le Avventure de El Chucharon",
+    "identifier": "did:web:elchucharon.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:elchucharon.com:server:elchucharon",
+      "displayName": "El Chucharon MCP server",
+      "type": "application/mcp-server-card+json",
+      "url": "https://elchucharon.com/.well-known/mcp/server-card.json",
+      "representativeQueries": [
+        "write a personalised bedtime story for my 2 year old",
+        "propose a new El Chucharon chapter for my daughter",
+        "a children's story about teething or not wanting to eat",
+        "is my story proposal published yet"
+      ]
+    },
+    {
+      "identifier": "urn:air:elchucharon.com:skills:index",
+      "displayName": "El Chucharon agent skills",
+      "type": "application/agent-skills-index+json",
+      "url": "https://elchucharon.com/.well-known/agent-skills/index.json",
+      "representativeQueries": [
+        "how is an El Chucharon story made",
+        "rules for proposing a chapter of El Chucharon",
+        "read El Chucharon stories in Italian"
+      ]
+    },
+    {
+      "identifier": "urn:air:elchucharon.com:api:proposte",
+      "displayName": "El Chucharon proposals API",
+      "type": "application/vnd.oai.openapi+json",
+      "url": "https://api.elchucharon.com/openapi.json",
+      "representativeQueries": [
+        "submit a story proposal for a child",
+        "check the status of a story proposal"
+      ]
+    }
+  ]
+}

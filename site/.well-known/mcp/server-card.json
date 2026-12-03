@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "serverInfo": {
+    "name": "elchucharon",
+    "title": "Le Avventure de El Chucharon",
+    "version": "1.0.0"
+  },
+  "description": "Collaborative Italian picture book for children 0-3. Read the stories, learn how a story is made (skills as prompts and resources) and propose a new story for a child on behalf of a person.",
+  "websiteUrl": "https://elchucharon.com/",
+  "url": "https://elchucharon.com/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://elchucharon.com/mcp"
+  },
+  "capabilities": {
+    "tools": true,
+    "prompts": true,
+    "resources": true
+  },
+  "authentication": {
+    "required": false
+  },
+  "tools": ["list_skills", "get_skill", "list_stories", "get_story", "propose_story", "get_proposal_status"],
+  "documentation": "https://elchucharon.com/.well-known/agent-skills/el-chucharon/SKILL.md"
+}

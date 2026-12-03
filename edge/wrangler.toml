@@ -10,7 +10,11 @@ routes = [
 ]
 
 [vars]
+BASE = "https://elchucharon.com"
 LINKS = """
+/.well-known/mcp/server-card.json; rel="mcp-server-card"; type="application/json"
+/.well-known/ai-catalog.json; rel="ai-catalog"; type="application/json"
+/.well-known/agent-skills/index.json; rel="agent-skills"; type="application/json"
 /.well-known/api-catalog; rel="api-catalog"
 /llms.txt; rel="describedby"; type="text/plain"
 /sitemap.xml; rel="sitemap"; type="application/xml"

@@ -116,6 +116,7 @@ def story_html(ch: dict, paras: list[str], prev: dict | None, nxt: dict | None) 
   <meta name="description" content="{e(desc)}">
   <link rel="canonical" href="{url}">
   <link rel="alternate" type="text/markdown" href="{url}index.md">
+  <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <meta property="og:title" content="{e(ch['title'])}">
   <meta property="og:description" content="{e(desc)}">
@@ -136,6 +137,7 @@ def story_html(ch: dict, paras: list[str], prev: dict | None, nxt: dict | None) 
     <nav>{''.join(nav)}</nav>
   </main>
   <footer>{TITLE} · testi e illustrazioni © Simone Razzano · CC BY-NC 4.0 · <a href="{REPO}">sorgenti su GitHub</a></footer>
+  <script type="module" src="/assets/agent-tools.js"></script>
 </body>
 </html>
 """

@@ -25,3 +25,4 @@ User-agent: CCBot
 Disallow: /
 
 Sitemap: https://elchucharon.com/sitemap.xml
+Agentmap: https://elchucharon.com/.well-known/ai-catalog.json

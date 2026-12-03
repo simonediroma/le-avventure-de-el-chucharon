@@ -95,6 +95,23 @@ una storia, come proporla e come ottenerla.
 - **API Catalog** (`site/.well-known/api-catalog`, RFC 9727): API proposte + skill + catalogo storie.
 - Produzione e pubblicazione restano manuali: l'agente propone e segue, non pubblica.
 
+## Esposizione: MCP, WebMCP, ARD (implementato)
+
+Principio: come il manifesto CDP basta da solo a un LLM capace per applicarne le regole, il sito basta da solo a un
+agente (Claude, ChatGPT, OpenClaw…) per usare le skill. Stessi contenuti, quattro porte d'ingresso:
+
+| Porta | Dove | Check agentready |
+|---|---|---|
+| Agent Skills | `/.well-known/agent-skills/index.json` | agentSkills |
+| MCP remoto (Streamable HTTP, stateless) | `/mcp` nel Worker edge (`edge/mcp.js`): tool + skill come **prompt** e **risorse** | mcpServerCard (`/.well-known/mcp/server-card.json`) |
+| WebMCP | `site/assets/agent-tools.js` caricato da ogni pagina: `document.modelContext.registerTool()` | webMcp |
+| ARD | `/.well-known/ai-catalog.json` + `Agentmap:` in robots.txt + `<link rel="ai-catalog">` | ard |
+
+I tool sono definiti **una sola volta** in `site/assets/agent-tools.js` e importati dal Worker (`edge/site.js`): browser e MCP
+non possono divergere. `/mcp` funziona solo con il proxy Cloudflare attivo e la route del Worker edge.
+
+Non ancora fatto: A2A Agent Card (serve un endpoint A2A vero), OAuth/auth.md, DNS-AID.
+
 ## Fasi
 
 1. **Livello 3** – proxy Cloudflare + Worker edge (Link, markdown), robots.txt, sitemap, llms.txt, pagine/markdown per storia.

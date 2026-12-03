@@ -7,11 +7,19 @@
  *  - Content-Type e CORS corretti per i file degli agenti (llms.txt, .md, /.well-known/*).
  *  - Tutto il resto passa all'origin invariato.
  *
- * Configurazione in wrangler.toml → [vars] LINKS (righe "url; rel=...").
+ *  - /mcp → server MCP (Streamable HTTP) con i tool del sito definiti in site.js (gli stessi di WebMCP).
+ *
+ * Configurazione in wrangler.toml → [vars] BASE, LINKS (righe "url; rel=...").
  */
+import { handleMcp } from "./mcp.js";
+import { site } from "./site.js";
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    if (url.pathname === "/mcp" || url.pathname === "/mcp/") {
+      return handleMcp(req, site, { base: env.BASE || url.origin, fetch: (u, o) => fetch(u, o) });
+    }
     const accept = req.headers.get("Accept") || "";
 
     if ((req.method === "GET" || req.method === "HEAD") && wantsMarkdown(accept) && !hasExtension(url.pathname)) {
@@ -41,6 +49,7 @@ export default {
 /** Content-Type corretti per i file degli agenti (GitHub Pages li servirebbe come octet-stream o text/plain). */
 export function agentType(path) {
   if (path === "/.well-known/api-catalog") return "application/linkset+json";
+  if (path.startsWith("/.well-known/") && path.endsWith(".json")) return "application/json";
   if (path.endsWith(".md")) return "text/markdown; charset=utf-8";
   if (/^\/llms(-full)?\.txt$/.test(path)) return "text/plain; charset=utf-8";
   return "";
