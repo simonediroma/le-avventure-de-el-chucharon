@@ -1,6 +1,7 @@
 name = "chucharon-proposte"
 main = "worker.js"
 compatibility_date = "2026-06-01"
+preview_urls = false
 
 # Registro delle azioni (stesso dataset del Worker edge)
 [[analytics_engine_datasets]]
