@@ -18,7 +18,12 @@
     "resources": true
   },
   "authentication": {
-    "required": false
+    "required": false,
+    "schemes": [
+      "oauth2"
+    ],
+    "protectedResourceMetadata": "https://elchucharon.com/.well-known/oauth-protected-resource/mcp",
+    "documentation": "https://elchucharon.com/auth.md"
   },
   "tools": [
     "read_welcome",

@@ -18,6 +18,7 @@ import urllib.request
 DATASET = "agent_activity"
 # Colonne: vedi lo schema in edge/agents.js
 SITE, KIND, AGENT, OPERATOR, RESOURCE, PATH, DETAIL = (f"blob{i}" for i in range(1, 8))
+CLIENT = "blob11"  # agente identificato (OAuth / auth.md)
 
 
 def sql(account: str, token: str, query: str) -> list[dict]:
@@ -72,6 +73,15 @@ def main() -> int:
     print(table(q(f"{SITE} AS site, {KIND} AS kind, {AGENT} AS agent, {DETAIL} AS action, double2 AS status",
                   extra=f"AND {RESOURCE} = 'action'", group="site, kind, agent, action, status"),
                 ["site", "kind", "agent", "action", "status", "hits"]))
+
+    print("## Agenti identificati (OAuth / auth.md, facoltativo)\n")
+    print(table(q(f"{SITE} AS site, {CLIENT} AS client, {AGENT} AS agent, {RESOURCE} AS resource",
+                  extra=f"AND {CLIENT} != ''", group="site, client, agent, resource"),
+                ["site", "client", "agent", "resource", "hits"]))
+
+    print("## Registrazioni e token emessi\n")
+    print(table(q(f"{SITE} AS site, {DETAIL} AS step", extra=f"AND {RESOURCE} = 'auth'", group="site, step"),
+                ["site", "step", "hits"]))
 
     print("## Percorso per agente (welcome → istruzioni → azione)\n")
     rows = q(f"{SITE} AS site, {AGENT} AS agent, "

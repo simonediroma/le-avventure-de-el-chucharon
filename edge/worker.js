@@ -9,24 +9,36 @@
  *
  *  - /mcp → server MCP (Streamable HTTP) con i tool del sito definiti in site.js (gli stessi di WebMCP).
  *  - Registro: ogni richiesta (tranne gli asset statici) viene classificata — agente, crawler o persona — e
- *    scritta in Analytics Engine (agents.js). Solo osservazione: nessun blocco, nessuna autenticazione.
+ *    scritta in Analytics Engine (agents.js). Solo osservazione: nessun blocco.
+ *  - Identificazione opzionale (oauth.js): OAuth 2.1 + auth.md "anonymous". Chi manda un token valido viene
+ *    registrato con il suo nome; chi non lo manda è accettato uguale. Mai 401.
  *
  * Configurazione in wrangler.toml → [vars] BASE, LINKS (righe "url; rel=...").
  */
 import { classify, logEvent, resourceOf } from "./agents.js";
 import { handleMcp } from "./mcp.js";
+import { handleOAuth, identify } from "./oauth.js";
 import { site } from "./site.js";
 
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     const who = classify(req, url);
+    const id = await identify(req, env);
+    if (id.signal) {
+      who.signals = [who.signals, id.signal].filter(Boolean).join(",");
+      who.client = id.client;
+      if (id.client && who.kind === "human") Object.assign(who, { kind: "agent", agent: "oauth-agent", operator: "unknown" });
+    }
     const host = new URL(env.BASE || url.origin).host;
     const log = (res, resource, detail = "") => {
       logEvent(env, host, who, { resource, detail, path: url.pathname, method: req.method, status: res.status,
         bytes: Number(res.headers.get("Content-Length")) || 0, country: (req.cf && req.cf.country) || "" });
       return res;
     };
+
+    const auth = await handleOAuth(req, url, env, site.info.title);
+    if (auth) return log(auth[0], "auth", auth[1]);
 
     if (url.pathname === "/mcp" || url.pathname === "/mcp/") {
       const calls = [];

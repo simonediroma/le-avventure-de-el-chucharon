@@ -9,12 +9,13 @@
  *   blob2   kind       "agent" | "crawler" | "human"
  *   blob3   agent      come index1
  *   blob4   operator   "Anthropic", "OpenAI"…
- *   blob5   resource   "welcome" | "instruction" | "catalog" | "mcp" | "markdown" | "llms" | "page" | "action" | "file"
+ *   blob5   resource   "welcome" | "instruction" | "catalog" | "mcp" | "markdown" | "llms" | "page" | "action" | "file" | "auth"
  *   blob6   path
  *   blob7   detail     nome dell'istruzione, metodo MCP + tool/prompt, nome dell'azione
  *   blob8   method
  *   blob9   country
- *   blob10  signals    perché è stato classificato agente (ua, accept-md, well-known, mcp, signature…)
+ *   blob10  signals    perché è stato classificato agente (ua, accept-md, agent-path, oauth, web-bot-auth…)
+ *   blob11  client     agente identificato con OAuth/auth.md: "nome#agt_…" (vuoto se anonimo)
  *   double1 1 (conteggio)   double2 status HTTP   double3 byte della risposta (se noti)
  */
 
@@ -79,6 +80,7 @@ export function classify(req, url) {
 export function resourceOf(url, req) {
   const p = url.pathname;
   let m;
+  if (p === "/auth.md") return ["auth", "auth.md"];
   if ((m = p.match(/^\/\.well-known\/agent-skills\/([a-z0-9-]+)\/SKILL\.md$/))) return [m[1] === "welcome" ? "welcome" : "instruction", m[1]];
   if (/^\/\.well-known\//.test(p)) return ["catalog", p.slice(13)];
   if (/^\/mcp\/?$/.test(p)) return ["mcp", ""];
@@ -95,7 +97,7 @@ export function logEvent(env, site, who, { resource, path, detail = "", method =
   try {
     env.AGENT_LOG.writeDataPoint({
       indexes: [who.agent.slice(0, 96)],
-      blobs: [site, who.kind, who.agent, who.operator, resource, path.slice(0, 200), String(detail).slice(0, 200), method, country, who.signals],
+      blobs: [site, who.kind, who.agent, who.operator, resource, path.slice(0, 200), String(detail).slice(0, 200), method, country, who.signals, who.client || ""],
       doubles: [1, status, bytes],
     });
   } catch { /* il registro non deve mai rompere una risposta */ }

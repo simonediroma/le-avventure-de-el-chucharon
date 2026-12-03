@@ -125,9 +125,22 @@ Non ancora fatto: A2A Agent Card (serve un endpoint A2A vero), OAuth/auth.md, DN
 
 ## Honeypot: registro delle attività degli agenti (decisione 2026-12-03)
 
-Gli agenti devono poter usare il know-how liberamente: **nessuna autenticazione**, nessun blocco. Una chat
-qualsiasi (es. Claude senza plugin) deve poter arrivare sul sito, leggere il catalogo e raggiungere l'obiettivo.
-Di conseguenza il livello 5 di isitagentready (OAuth / auth metadata) è escluso per scelta.
+Gli agenti devono poter usare il know-how liberamente: **nessuna autenticazione obbligatoria**, nessun blocco. Una
+chat qualsiasi (es. Claude senza plugin) deve poter arrivare sul sito, leggere il catalogo e raggiungere l'obiettivo.
+
+**Identificazione facoltativa** (`edge/oauth.js`, decisione 2026-12-03): chi vuole farsi riconoscere ottiene un
+token in un passo, senza login né consenso umano; chi non lo fa è accettato uguale. Il sito non risponde mai 401.
+- `https://elchucharon.com/auth.md` (auth.md, flusso `anonymous`: `POST /agent/auth` → credenziale subito, nessun claim,
+  nessuna email).
+- OAuth 2.1: `/.well-known/oauth-protected-resource[/mcp]` (RFC 9728), `/.well-known/oauth-authorization-server`
+  (RFC 8414, con blocco `agent_auth`), `/.well-known/jwks.json`, `/oauth/register` (RFC 7591), `/oauth/authorize`
+  (code + PKCE S256, approvato subito), `/oauth/token` (authorization_code, refresh_token, client_credentials).
+- Senza stato: client_id, codici e token sono JWT ES256 firmati con il secret `OAUTH_JWK`
+  (`node edge/genkey.mjs | npx wrangler secret put OAUTH_JWK`). Senza secret i metadati restano pubblicati e gli
+  endpoint che emettono token rispondono 503.
+- Il token non sblocca nulla: serve solo al registro (`blob11` = "nome#agt_…", segnale `oauth`).
+- Copre i check `oauthDiscovery`, `oauthProtectedResource`, `authMd` (livello 5).
+- Il Worker delle proposte riconosce lo stesso token se ha lo stesso secret `OAUTH_JWK`.
 
 - **Puntatore visibile**: footer HTML di ogni pagina e home in Markdown contengono l'URL assoluto di
   `https://elchucharon.com/.well-known/agent-skills/welcome/SKILL.md`, così anche un agente che legge solo l'HTML lo trova.

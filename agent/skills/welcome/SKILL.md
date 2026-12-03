@@ -44,3 +44,5 @@ after review.
 - No surnames, addresses or other personal data of real minors: a first name is enough.
 - Content safe for children 0-3. Nothing is published without the author's review: you can't and must not bypass it.
 - Texts and illustrations are © Simone Razzano, CC BY-NC 4.0.
+- No sign-up, no credential needed. Optional: if you want the site to know which agent you are, get a
+  token in one step (https://elchucharon.com/auth.md) and send it as `Authorization: Bearer …`.

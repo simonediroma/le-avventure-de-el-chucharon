@@ -7,6 +7,7 @@
  *   GITHUB_REPO       es. "simonediroma/le-avventure-de-el-chucharon"
  *   ALLOWED_ORIGIN    origini ammesse separate da virgola, es. "https://elchucharon.com,https://www.elchucharon.com"
  *   TURNSTILE_SECRET  (facoltativo) secret Cloudflare Turnstile anti-spam
+ *   OAUTH_JWK         (facoltativo) stessa chiave del Worker edge: riconosce gli agenti che mandano il loro token
  *
  * Nota: l'evento creato con un PAT attiva regolarmente il workflow di validazione.
  *
@@ -14,6 +15,7 @@
  * (persona, agente nel browser via WebMCP, agente via HTTP). Solo osservazione: il comportamento non cambia.
  */
 import { classify, logEvent } from "../edge/agents.js";
+import { identify } from "../edge/oauth.js";
 const FIELDS = {
   nome_bambino: ["Nome del bambino o della bambina", 40, true],
   eta: ["Età", 30, true],
@@ -41,7 +43,7 @@ export default {
       "Access-Control-Allow-Origin": origin || "*",
       Vary: "Origin",
       "Access-Control-Allow-Methods": "POST, OPTIONS",
-      "Access-Control-Allow-Headers": "Content-Type, X-Agent-Via",
+      "Access-Control-Allow-Headers": "Content-Type, X-Agent-Via, Authorization",
     };
     const json = (body, status = 200) =>
       new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
@@ -56,7 +58,7 @@ export default {
 
     try {
       const res = await handle(req, env, json);
-      logAction(req, env, res);
+      await logAction(req, env, res);
       return res;
     } catch (err) {
       console.log("Errore worker:", err && err.stack || err);
@@ -109,12 +111,15 @@ async function handle(req, env, json) {
 }
 
 /** Registra l'invio di una proposta (azione) senza toccare la risposta. */
-function logAction(req, env, res) {
+async function logAction(req, env, res) {
   try {
     const url = new URL(req.url);
     const who = classify(req, url);
     const via = req.headers.get("X-Agent-Via") || "";
     if (via === "webmcp") { who.kind = "agent"; who.agent = "webmcp-browser-agent"; who.operator = who.operator || "unknown"; who.signals += ",webmcp"; }
+    const id = await identify(req, env);
+    if (id.signal) { who.signals += "," + id.signal; who.client = id.client; }
+    if (id.client && who.kind === "human") Object.assign(who, { kind: "agent", agent: "oauth-agent", operator: "unknown" });
     if (req.headers.get("Origin") && who.kind === "human") who.signals += ",site-form";
     logEvent(env, "elchucharon.com", who, { resource: "action", detail: "proposta", path: url.pathname, method: req.method,
       status: res.status, country: (req.cf && req.cf.country) || "" });

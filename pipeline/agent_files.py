@@ -170,6 +170,7 @@ def llms_txt(chapters: list[dict]) -> str:
     lines += ["", "## Per agenti AI", "",
               f"- [Benvenuto: obiettivo, una storia con un bambino protagonista e El Chucharon]({BASE}/.well-known/agent-skills/welcome/SKILL.md) (leggi per prima)",
               f"- [Indice delle istruzioni]({BASE}/.well-known/agent-skills/index.json)",
+              f"- [Identificazione facoltativa (auth.md)]({BASE}/auth.md): nessuna credenziale necessaria; un token solo per farsi riconoscere",
               "", "## Risorse", "",
               f"- [Home in markdown]({BASE}/index.md): presentazione del libro",
               f"- [Testo completo]({BASE}/llms-full.txt): tutte le storie in un unico file",
