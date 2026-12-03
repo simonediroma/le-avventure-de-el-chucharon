@@ -7,6 +7,7 @@
  *  - Content-Type e CORS corretti per i file degli agenti (llms.txt, .md, /.well-known/*).
  *  - Tutto il resto passa all'origin invariato.
  *
+ *  - /a2a e /.well-known/agent-card.json → A2A (a2a.js): le stesse istruzioni via Agent2Agent.
  *  - /mcp → server MCP (Streamable HTTP) con i tool del sito definiti in site.js (gli stessi di WebMCP).
  *  - Registro: ogni richiesta (tranne gli asset statici) viene classificata — agente, crawler o persona — e
  *    scritta in Analytics Engine (agents.js). Solo osservazione: nessun blocco.
@@ -16,6 +17,7 @@
  * Configurazione in wrangler.toml → [vars] BASE, LINKS (righe "url; rel=...").
  */
 import { classify, logEvent, resourceOf } from "./agents.js";
+import { handleA2A } from "./a2a.js";
 import { handleMcp } from "./mcp.js";
 import { handleOAuth, identify } from "./oauth.js";
 import { site } from "./site.js";
@@ -39,6 +41,11 @@ export default {
 
     const auth = await handleOAuth(req, url, env, site.info.title);
     if (auth) return log(auth[0], "auth", auth[1]);
+
+    if (url.pathname === "/a2a" || url.pathname === "/.well-known/agent-card.json" || url.pathname === "/.well-known/agent.json") {
+      const [res, detail] = await handleA2A(req, site, { base: env.BASE || url.origin, fetch: (u, o) => fetch(u, o) });
+      return log(res, url.pathname === "/a2a" ? "a2a" : "catalog", detail);
+    }
 
     if (url.pathname === "/mcp" || url.pathname === "/mcp/") {
       const calls = [];

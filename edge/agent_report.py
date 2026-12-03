@@ -65,8 +65,8 @@ def main() -> int:
                   extra=f"AND {KIND} != 'human' AND {RESOURCE} IN ('welcome', 'instruction', 'catalog', 'llms', 'markdown', 'file')",
                   group="site, resource, detail"), ["site", "resource", "detail", "hits"]))
 
-    print("## Chiamate MCP\n")
-    print(table(q(f"{SITE} AS site, {AGENT} AS agent, {DETAIL} AS calls", extra=f"AND {RESOURCE} = 'mcp'",
+    print("## Chiamate MCP e A2A\n")
+    print(table(q(f"{SITE} AS site, {AGENT} AS agent, {DETAIL} AS calls", extra=f"AND {RESOURCE} IN ('mcp', 'a2a')",
                   group="site, agent, calls"), ["site", "agent", "calls", "hits"]))
 
     print("## Azioni (proposte di capitolo, richieste KDP)\n")
@@ -87,7 +87,7 @@ def main() -> int:
     rows = q(f"{SITE} AS site, {AGENT} AS agent, "
              f"SUM(IF({RESOURCE} = 'welcome', _sample_interval, 0)) AS welcome, "
              f"SUM(IF({RESOURCE} = 'instruction', _sample_interval, 0)) AS instructions, "
-             f"SUM(IF({RESOURCE} = 'mcp', _sample_interval, 0)) AS mcp, "
+             f"SUM(IF({RESOURCE} IN ('mcp', 'a2a'), _sample_interval, 0)) AS mcp, "
              f"SUM(IF({RESOURCE} = 'action', _sample_interval, 0)) AS actions",
              extra=f"AND {KIND} != 'human'", group="site, agent")
     print(table(rows, ["site", "agent", "welcome", "instructions", "mcp", "actions", "hits"]))

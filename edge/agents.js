@@ -9,7 +9,7 @@
  *   blob2   kind       "agent" | "crawler" | "human"
  *   blob3   agent      come index1
  *   blob4   operator   "Anthropic", "OpenAI"…
- *   blob5   resource   "welcome" | "instruction" | "catalog" | "mcp" | "markdown" | "llms" | "page" | "action" | "file" | "auth"
+ *   blob5   resource   "welcome" | "instruction" | "catalog" | "mcp" | "markdown" | "llms" | "page" | "action" | "file" | "auth" | "a2a"
  *   blob6   path
  *   blob7   detail     nome dell'istruzione, metodo MCP + tool/prompt, nome dell'azione
  *   blob8   method
@@ -51,7 +51,7 @@ const KNOWN = [
   [/HeadlessChrome|Playwright|Puppeteer|PhantomJS|Selenium/i, "headless-browser", "unknown", "agent"],
 ];
 
-const AGENT_PATHS = /^\/(\.well-known\/(agent-skills|mcp|ai-catalog|api-catalog|openapi)|llms(-full)?\.txt$|mcp\/?$)/;
+const AGENT_PATHS = /^\/(\.well-known\/(agent-skills|mcp|ai-catalog|api-catalog|openapi)|llms(-full)?\.txt$|mcp\/?$|a2a$|auth\.md$|agent\/auth|oauth\/)/;
 
 /** Classifica una richiesta. Non blocca mai nulla. */
 export function classify(req, url) {
