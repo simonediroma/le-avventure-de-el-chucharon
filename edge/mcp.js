@@ -34,6 +34,7 @@ export async function handleMcp(req, site, ctx) {
 async function dispatch(msg, site, ctx) {
   if (!msg || msg.jsonrpc !== "2.0" || typeof msg.method !== "string") return rpcError(msg?.id ?? null, -32600, "Invalid Request");
   const { id, method, params = {} } = msg;
+  ctx.onCall?.(method + (params.name ? ":" + params.name : params.uri ? ":" + String(params.uri).split("/").slice(-2, -1)[0] : ""));
   if (id === undefined) return null; // notifica
   try {
     return { jsonrpc: "2.0", id, result: await call(method, params, site, ctx) };

@@ -2,6 +2,11 @@ name = "chucharon-proposte"
 main = "worker.js"
 compatibility_date = "2026-06-01"
 
+# Registro delle azioni (stesso dataset del Worker edge)
+[[analytics_engine_datasets]]
+binding = "AGENT_LOG"
+dataset = "agent_activity"
+
 [vars]
 GITHUB_REPO = "simonediroma/le-avventure-de-el-chucharon"
 ALLOWED_ORIGIN = "https://elchucharon.com,https://www.elchucharon.com,https://simonediroma.github.io"

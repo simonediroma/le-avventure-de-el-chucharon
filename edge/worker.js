@@ -8,23 +8,37 @@
  *  - Tutto il resto passa all'origin invariato.
  *
  *  - /mcp → server MCP (Streamable HTTP) con i tool del sito definiti in site.js (gli stessi di WebMCP).
+ *  - Registro: ogni richiesta (tranne gli asset statici) viene classificata — agente, crawler o persona — e
+ *    scritta in Analytics Engine (agents.js). Solo osservazione: nessun blocco, nessuna autenticazione.
  *
  * Configurazione in wrangler.toml → [vars] BASE, LINKS (righe "url; rel=...").
  */
+import { classify, logEvent, resourceOf } from "./agents.js";
 import { handleMcp } from "./mcp.js";
 import { site } from "./site.js";
 
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    const who = classify(req, url);
+    const host = new URL(env.BASE || url.origin).host;
+    const log = (res, resource, detail = "") => {
+      logEvent(env, host, who, { resource, detail, path: url.pathname, method: req.method, status: res.status,
+        bytes: Number(res.headers.get("Content-Length")) || 0, country: (req.cf && req.cf.country) || "" });
+      return res;
+    };
+
     if (url.pathname === "/mcp" || url.pathname === "/mcp/") {
-      return handleMcp(req, site, { base: env.BASE || url.origin, fetch: (u, o) => fetch(u, o) });
+      const calls = [];
+      const res = await handleMcp(req, site, { base: env.BASE || url.origin, fetch: (u, o) => fetch(u, o), onCall: (c) => calls.push(c) });
+      return log(res, "mcp", calls.join(" ") || req.method);
     }
+    const [resource, detail] = resourceOf(url, req);
     const accept = req.headers.get("Accept") || "";
 
     if ((req.method === "GET" || req.method === "HEAD") && wantsMarkdown(accept) && !hasExtension(url.pathname)) {
       const md = await fetchMarkdown(req, url);
-      if (md) return md;
+      if (md) return log(md, "markdown", url.pathname);
     }
 
     const res = await fetch(req);
@@ -42,7 +56,7 @@ export default {
       if (t) headers.set("Content-Type", t);
       if (t || url.pathname.startsWith("/.well-known/")) headers.set("Access-Control-Allow-Origin", "*");
     }
-    return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
+    return log(new Response(res.body, { status: res.status, statusText: res.statusText, headers }), resource, detail);
   },
 };
 

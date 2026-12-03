@@ -9,6 +9,11 @@ routes = [
   { pattern = "www.elchucharon.com/*", zone_name = "elchucharon.com" },
 ]
 
+# Registro delle attività degli agenti (Workers Analytics Engine): vedi agents.js e scripts/agent_report.py
+[[analytics_engine_datasets]]
+binding = "AGENT_LOG"
+dataset = "agent_activity"
+
 [vars]
 BASE = "https://elchucharon.com"
 LINKS = """

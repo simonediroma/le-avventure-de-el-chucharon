@@ -9,7 +9,11 @@
  *   TURNSTILE_SECRET  (facoltativo) secret Cloudflare Turnstile anti-spam
  *
  * Nota: l'evento creato con un PAT attiva regolarmente il workflow di validazione.
+ *
+ * Registro (facoltativo, binding AGENT_LOG): ogni invio viene registrato come azione, con il tipo di client
+ * (persona, agente nel browser via WebMCP, agente via HTTP). Solo osservazione: il comportamento non cambia.
  */
+import { classify, logEvent } from "../edge/agents.js";
 const FIELDS = {
   nome_bambino: ["Nome del bambino o della bambina", 40, true],
   eta: ["Età", 30, true],
@@ -37,7 +41,7 @@ export default {
       "Access-Control-Allow-Origin": origin || "*",
       Vary: "Origin",
       "Access-Control-Allow-Methods": "POST, OPTIONS",
-      "Access-Control-Allow-Headers": "Content-Type",
+      "Access-Control-Allow-Headers": "Content-Type, X-Agent-Via",
     };
     const json = (body, status = 200) =>
       new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
@@ -51,7 +55,9 @@ export default {
     if (!env.GITHUB_TOKEN || !env.GITHUB_REPO) return json({ error: "Worker non configurato (GITHUB_TOKEN / GITHUB_REPO)" }, 500);
 
     try {
-      return await handle(req, env, json);
+      const res = await handle(req, env, json);
+      logAction(req, env, res);
+      return res;
     } catch (err) {
       console.log("Errore worker:", err && err.stack || err);
       return json({ error: "Errore interno, riprova più tardi" }, 500);
@@ -100,4 +106,17 @@ async function handle(req, env, json) {
     }
     const issue = await gh.json();
     return json({ ok: true, url: issue.html_url, number: issue.number });
+}
+
+/** Registra l'invio di una proposta (azione) senza toccare la risposta. */
+function logAction(req, env, res) {
+  try {
+    const url = new URL(req.url);
+    const who = classify(req, url);
+    const via = req.headers.get("X-Agent-Via") || "";
+    if (via === "webmcp") { who.kind = "agent"; who.agent = "webmcp-browser-agent"; who.operator = who.operator || "unknown"; who.signals += ",webmcp"; }
+    if (req.headers.get("Origin") && who.kind === "human") who.signals += ",site-form";
+    logEvent(env, "elchucharon.com", who, { resource: "action", detail: "proposta", path: url.pathname, method: req.method,
+      status: res.status, country: (req.cf && req.cf.country) || "" });
+  } catch { /* mai bloccare la risposta */ }
 }

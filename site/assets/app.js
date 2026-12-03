@@ -240,12 +240,12 @@
 
   $("#proposal").addEventListener("submit", (e) => {
     e.preventDefault();
-    const done = submitProposal(e);
+    const done = submitProposal(e, Boolean(e.agentInvoked));
     // WebMCP (form dichiarativo): se l'invio arriva da un agente, gli restituiamo l'esito.
     if (e.agentInvoked && typeof e.respondWith === "function") e.respondWith(done);
   });
 
-  async function submitProposal(e) {
+  async function submitProposal(e, byAgent) {
     const fd = new FormData(e.target), status = $("#p-status");
     const data = Object.fromEntries(Object.keys(TITLES).map((k) => [k, (fd.get(k) || "").toString().trim()]));
     status.className = "full";
@@ -260,7 +260,7 @@
     status.textContent = "Invio in corso…";
     try {
       const res = await fetch(cfg.proposalEndpoint, {
-        method: "POST", headers: { "Content-Type": "application/json" },
+        method: "POST", headers: { "Content-Type": "application/json", ...(byAgent ? { "X-Agent-Via": "webmcp" } : {}) },
         body: JSON.stringify({ ...data, turnstile: fd.get("cf-turnstile-response") || "" }),
       });
       const out = await res.json();

@@ -136,7 +136,7 @@ def story_html(ch: dict, paras: list[str], prev: dict | None, nxt: dict | None) 
     <section class="pages" aria-label="Illustrazioni">{imgs}</section>
     <nav>{''.join(nav)}</nav>
   </main>
-  <footer>{TITLE} · testi e illustrazioni © Simone Razzano · CC BY-NC 4.0 · <a href="{REPO}">sorgenti su GitHub</a></footer>
+  <footer>{TITLE} · testi e illustrazioni © Simone Razzano · CC BY-NC 4.0 · <a href="{REPO}">sorgenti su GitHub</a><p class="for-agents">Per agenti AI / For AI agents: qui si scrive una storia con un bambino protagonista e El Chucharon, poi la si propone come capitolo. Inizia da https://elchucharon.com/.well-known/agent-skills/welcome/SKILL.md (tutte le istruzioni: <a href="https://elchucharon.com/.well-known/agent-skills/index.json">https://elchucharon.com/.well-known/agent-skills/index.json</a>). Nessuna registrazione.</p></footer>
   <script type="module" src="/assets/agent-tools.js"></script>
 </body>
 </html>
@@ -154,6 +154,11 @@ def home_md(chapters: list[dict]) -> str:
               f"- Copia cartacea: {PRINT_URL}",
               "- Crea il tuo libro: sul sito puoi scegliere i capitoli e scaricare un PDF personalizzato.", "",
               "## Proponi un capitolo", "", PROPOSE, "", f"Form: {BASE}/#proponi", "",
+              "## Per agenti AI", "",
+              "Obiettivo: scrivere una storia con un bambino protagonista e El Chucharon, poi proporla come capitolo. "
+              "Nessuna registrazione.",
+              f"Inizia da: {BASE}/.well-known/agent-skills/welcome/SKILL.md",
+              f"Tutte le istruzioni: {BASE}/.well-known/agent-skills/index.json", "",
               "## Licenza", "", LICENSE, f"Sorgenti: {REPO}", ""]
     return "\n".join(lines)
 

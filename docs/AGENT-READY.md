@@ -123,6 +123,26 @@ non possono divergere. `/mcp` funziona solo con il proxy Cloudflare attivo e la 
 
 Non ancora fatto: A2A Agent Card (serve un endpoint A2A vero), OAuth/auth.md, DNS-AID.
 
+## Honeypot: registro delle attività degli agenti (decisione 2026-12-03)
+
+Gli agenti devono poter usare il know-how liberamente: **nessuna autenticazione**, nessun blocco. Una chat
+qualsiasi (es. Claude senza plugin) deve poter arrivare sul sito, leggere il catalogo e raggiungere l'obiettivo.
+Di conseguenza il livello 5 di isitagentready (OAuth / auth metadata) è escluso per scelta.
+
+- **Puntatore visibile**: footer HTML di ogni pagina e home in Markdown contengono l'URL assoluto di
+  `https://elchucharon.com/.well-known/agent-skills/welcome/SKILL.md`, così anche un agente che legge solo l'HTML lo trova.
+- **Riconoscimento** (`edge/agents.js`): user agent noti (Claude-User, ChatGPT-User, Perplexity, OpenClaw,
+  client HTTP, browser headless…) + segnali (`Accept: text/markdown`, percorsi `.well-known`/`llms.txt`/`/mcp`,
+  Web Bot Auth, bot verificati Cloudflare, UA assente o non-browser). Esito: `agent` | `crawler` | `human`.
+- **Registro**: Workers Analytics Engine, dataset `agent_activity` (binding `AGENT_LOG`). Una riga per richiesta
+  (esclusi asset statici): sito, tipo, agente, operatore, risorsa (`welcome`, `instruction`, `catalog`, `mcp`,
+  `llms`, `markdown`, `page`, `action`), percorso, dettaglio (istruzione letta, chiamate MCP), status, paese.
+  Niente IP né dati personali.
+- **Azioni**: worker/worker.js registra le proposte come `action` (`X-Agent-Via: webmcp` per gli invii da WebMCP); va ridistribuito a mano: `cd worker && npx wrangler deploy`.
+- **Report**: `CLOUDFLARE_ACCOUNT_ID=… CLOUDFLARE_API_TOKEN=… python edge/agent_report.py --days 7`
+  (token con "Account Analytics: Read") → chi arriva, cosa legge, chiamate MCP, azioni, percorso
+  welcome → istruzioni → azione per agente.
+
 ## Fasi
 
 1. **Livello 3** – proxy Cloudflare + Worker edge (Link, markdown), robots.txt, sitemap, llms.txt, pagine/markdown per storia.
