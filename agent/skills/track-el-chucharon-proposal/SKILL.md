@@ -1,6 +1,6 @@
 ---
 name: track-el-chucharon-proposal
-description: Follow an El Chucharon chapter proposal from submission to publication by reading its public GitHub issue — validation result, production, review — and get the finished chapter once it is published.
+description: "Follow an El Chucharon chapter proposal from submission to publication by reading its public GitHub issue — validation result, production, review — and get the finished chapter once it is published."
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: el-chucharon
-description: What "Le Avventure de El Chucharon" is — a collaborative Italian picture book for small children about a flying Mexican pacifier — its characters, its fixed chapter structure and how anyone (including an AI agent on behalf of a person) can read the stories or propose a new one. Start here before using the other el-chucharon skills.
+description: "What \"Le Avventure de El Chucharon\" is — a collaborative Italian picture book for small children about a flying Mexican pacifier — its characters, its fixed chapter structure and how anyone (including an AI agent on behalf of a person) can read the stories or propose a new one. Start here before using the other el-chucharon skills."
 license: CC-BY-NC-4.0 (content), MIT (code)
 metadata:
   homepage: https://elchucharon.com/

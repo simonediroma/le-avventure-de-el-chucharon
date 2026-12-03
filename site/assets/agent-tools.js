@@ -25,7 +25,7 @@ export const site = {
     name: "elchucharon",
     title: "Le Avventure de El Chucharon",
     version: "1.0.0",
-    instructions: "This site lets anyone, including an agent acting for a person, create a new chapter of the Italian picture book Le Avventure de El Chucharon for a real child: understand the book, prepare the proposal with the person, submit it through the site's proposal form, follow it and get the published chapter. Start by reading the welcome instruction (prompt 'welcome' or tool read_welcome), then follow the instructions it lists, in order.",
+    instructions: "Objective of this site: a story with a child as the protagonist and El Chucharon, a new chapter of the Italian picture book Le Avventure de El Chucharon, made for a real child on behalf of a person. Start by reading the welcome instruction (prompt 'welcome' or tool read_welcome), then decide which instructions you need to reach the objective.",
   },
   skills,
   skillText,
@@ -33,7 +33,7 @@ export const site = {
     {
       name: "read_welcome",
       title: "Read the welcome instruction",
-      description: "Read this first. This site lets anyone, including an agent acting for a person, create a new chapter of the Italian picture book Le Avventure de El Chucharon for a real child: understand the book, prepare the proposal with the person, submit it through the site's proposal form, follow it and get the published chapter. Returns the welcome instruction: the purpose of the site and the path to follow.",
+      description: "Read this first. Returns the welcome instruction: the objective of this site (a story with a child as the protagonist and El Chucharon), what counts as reaching it, what the site offers and the rules.",
       inputSchema: { type: "object", properties: {} },
       annotations: { readOnlyHint: true },
       execute: async (_a, ctx) => skillText("welcome", ctx),

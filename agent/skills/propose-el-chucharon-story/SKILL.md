@@ -1,6 +1,6 @@
 ---
 name: propose-el-chucharon-story
-description: Propose a new chapter of the Italian picture book "Le Avventure de El Chucharon" on behalf of a person — gather the child, the Mexican hook, the small difficulty and the funny parents, check it against the book's rules, get the person's consent and submit it to the El Chucharon API. Use when someone wants a personalised El Chucharon story for a child.
+description: "Propose a new chapter of the Italian picture book \"Le Avventure de El Chucharon\" on behalf of a person — gather the child, the Mexican hook, the small difficulty and the funny parents, check it against the book's rules, get the person's consent and submit it to the El Chucharon API. Use when someone wants a personalised El Chucharon story for a child."
 license: CC-BY-NC-4.0 (content), MIT (code)
 metadata:
   endpoint: https://elchucharon.com/.well-known/openapi/proposte.json

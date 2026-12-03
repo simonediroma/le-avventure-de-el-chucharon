@@ -1,6 +1,6 @@
 ---
 name: read-el-chucharon-stories
-description: Find, read and download the published stories of "Le Avventure de El Chucharon" (Italian picture book for children 0-3) — catalogue, full text in Markdown, illustrated PDFs per chapter and the whole book. Use to read a story aloud, recommend one for a child's difficulty, or prepare a printable book.
+description: "Find, read and download the published stories of \"Le Avventure de El Chucharon\" (Italian picture book for children 0-3) — catalogue, full text in Markdown, illustrated PDFs per chapter and the whole book. Use to read a story aloud, recommend one for a child's difficulty, or prepare a printable book."
 license: CC-BY-NC-4.0 (content)
 ---
 

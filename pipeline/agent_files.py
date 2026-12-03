@@ -163,7 +163,7 @@ def llms_txt(chapters: list[dict]) -> str:
     for ch in chapters:
         lines.append(f"- [{ch['title']}]({BASE}/storie/{ch['slug']}/index.md): {ch.get('pain_point') or ''}")
     lines += ["", "## Per agenti AI", "",
-              f"- [Benvenuto: scopo del sito e percorso da seguire]({BASE}/.well-known/agent-skills/welcome/SKILL.md) (leggi per prima)",
+              f"- [Benvenuto: obiettivo, una storia con un bambino protagonista e El Chucharon]({BASE}/.well-known/agent-skills/welcome/SKILL.md) (leggi per prima)",
               f"- [Indice delle istruzioni]({BASE}/.well-known/agent-skills/index.json)",
               "", "## Risorse", "",
               f"- [Home in markdown]({BASE}/index.md): presentazione del libro",
@@ -182,6 +182,11 @@ def sitemap(chapters: list[dict]) -> str:
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n")
 
 
+def unquote(v: str) -> str:
+    """Valore YAML su una riga: le stringhe tra virgolette doppie sono JSON-compatibili."""
+    return json.loads(v) if v.startswith('"') else v
+
+
 def agent_skills() -> int:
     """Copia agent/skills/*/SKILL.md nel sito e scrive l'indice Agent Skills Discovery (v0.2.0)."""
     out = SITE / ".well-known" / "agent-skills"
@@ -192,7 +197,7 @@ def agent_skills() -> int:
         name = src.parent.name
         (out / name).mkdir(parents=True, exist_ok=True)
         (out / name / "SKILL.md").write_bytes(data)
-        skills.append({"name": name, "type": "skill-md", "description": m.group(1).strip() if m else "",
+        skills.append({"name": name, "type": "skill-md", "description": unquote(m.group(1).strip()) if m else "",
                        "url": f"/.well-known/agent-skills/{name}/SKILL.md",
                        "digest": "sha256:" + hashlib.sha256(data).hexdigest()})
     skills.sort(key=lambda s: ({"welcome": 0, "el-chucharon": 1}.get(s["name"], 2), s["name"]))

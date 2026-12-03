@@ -103,6 +103,9 @@ e il percorso; l'agente arriva al form eseguendo le istruzioni. Il form è espos
 WebMCP dichiarativo (`toolname="propose_el_chucharon_chapter"` sul form esistente); l'endpoint è descritto, non
 modificato, in `site/.well-known/openapi/proposte.json`. Lo stato si segue sull'issue GitHub pubblica.
 
+Il `welcome` dichiara **l'obiettivo**, cosa vuol dire averlo raggiunto, cosa offre il sito e le regole; **come
+raggiungerlo lo decide l'agente** (nessun percorso obbligato).
+
 ## Esposizione: MCP, WebMCP, ARD (implementato)
 
 Principio: come il manifesto CDP basta da solo a un LLM capace per applicarne le regole, il sito basta da solo a un
