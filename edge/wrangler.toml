@@ -3,11 +3,8 @@ main = "worker.js"
 compatibility_date = "2026-06-01"
 workers_dev = false
 
-# Attivo solo con il proxy Cloudflare (nuvola arancione) sui record del dominio.
-routes = [
-  { pattern = "elchucharon.com/*", zone_name = "elchucharon.com" },
-  { pattern = "www.elchucharon.com/*", zone_name = "elchucharon.com" },
-]
+# Route (dominio/* e www.dominio/*) configurate a mano nella dashboard Cloudflare: il deploy carica solo lo script
+# e non le tocca, così il token di CI serve solo con "Workers Scripts: Edit".
 
 # Registro delle attività degli agenti (Workers Analytics Engine): vedi agents.js e scripts/agent_report.py
 [[analytics_engine_datasets]]
