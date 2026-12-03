@@ -7,6 +7,7 @@ File per agenti e motori di ricerca, generati da site/data/chapters.json + edizi
   site/llms.txt, site/llms-full.txt
   site/sitemap.xml
   site/.well-known/agent-skills/   skill per agenti (da agent/skills/) + index.json con digest
+  site/search-index.json           indice per la ricerca degli agenti (/.well-known/search, Worker edge)
 
 Chiamato in fondo a publish.py; si può lanciare da solo se chapters.json esiste già.
 USO:  python pipeline/agent_files.py
@@ -36,6 +37,15 @@ PROPOSE = ("Chiunque può proporre un nuovo capitolo dal sito (sezione \"Proponi
            "arrivare El Chucharon; una piccola difficoltà che El Chucharito aiuta a superare; i genitori (o solo mamma, "
            "o solo papà) che rendono la scena comica. La proposta viene validata da Claude, prodotta nello stile del "
            "libro e pubblicata dopo la revisione dell'autore.")
+SEARCH = f"{BASE}/.well-known/search?q={{query}}"
+SEARCH_HELP = ("Use this search API to find relevant content across this site (stories and instructions for agents) with "
+               "keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.")
+SEARCH_META = (f'<meta name="agent:instructions" content="{SEARCH_HELP}">\n'
+               f'  <meta name="agent:endpoint" content="{SEARCH}">\n'
+               '  <meta name="agent:method" content="GET">\n'
+               f'  <meta name="agent:documentation" content="{BASE}/.well-known/agent-skills/welcome/SKILL.md">')
+SEARCH_FM = ["agent:", f"  instructions: {json.dumps(SEARCH_HELP)}", f'  endpoint: "{SEARCH}"', '  method: "GET"',
+             f'  documentation: "{BASE}/.well-known/agent-skills/welcome/SKILL.md"']
 
 
 def testi() -> dict[str, list[str]]:
@@ -86,7 +96,7 @@ def meta(ch: dict) -> list[tuple[str, str]]:
 def story_md(ch: dict, paras: list[str]) -> str:
     url = f"{BASE}/storie/{ch['slug']}/"
     fm = ["---", f'title: "{ch["title"]}"', f"url: {url}", f"book: \"{TITLE}\"", "language: it",
-          f"pdf: {BASE}/{ch['pdf']}", f"license: CC BY-NC 4.0", "---", ""]
+          f"pdf: {BASE}/{ch['pdf']}", f"license: CC BY-NC 4.0", *SEARCH_FM, "---", ""]
     body = [f"# {ch['title']}", ""]
     body += [f"- **{k}:** {v}" for k, v in meta(ch)] + [""]
     body += [para_md(p) + "\n" for p in paras]
@@ -117,6 +127,7 @@ def story_html(ch: dict, paras: list[str], prev: dict | None, nxt: dict | None) 
   <link rel="canonical" href="{url}">
   <link rel="alternate" type="text/markdown" href="{url}index.md">
   <link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+  {SEARCH_META}
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <meta property="og:title" content="{e(ch['title'])}">
   <meta property="og:description" content="{e(desc)}">
@@ -144,7 +155,7 @@ def story_html(ch: dict, paras: list[str], prev: dict | None, nxt: dict | None) 
 
 
 def home_md(chapters: list[dict]) -> str:
-    lines = ["---", f'title: "{TITLE}"', f"url: {BASE}/", "language: it", "---", "", f"# {TITLE}", "", SUMMARY, "",
+    lines = ["---", f'title: "{TITLE}"', f"url: {BASE}/", "language: it", *SEARCH_FM, "---", "", f"# {TITLE}", "", SUMMARY, "",
              "## Le storie", ""]
     for ch in chapters:
         extra = f": {ch['pain_point']}" if ch.get("pain_point") else ""
@@ -212,6 +223,28 @@ def agent_skills() -> int:
     return len(skills)
 
 
+def strip_fm(text: str) -> str:
+    return re.sub(r"^---\n.*?\n---\n", "", text, count=1, flags=re.S).strip()
+
+
+def search_index(chapters: list[dict]) -> int:
+    """Indice per /.well-known/search: istruzioni per agenti, home e storie (testo markdown senza front-matter)."""
+    docs = []
+    for s in json.loads((SITE / ".well-known" / "agent-skills" / "index.json").read_text(encoding="utf-8"))["skills"]:
+        text = (SITE / s["url"].lstrip("/")).read_text(encoding="utf-8")
+        docs.append({"title": f"Instruction: {s['name']}", "url": BASE + s["url"], "kind": "instruction for agents",
+                     "description": s["description"], "text": strip_fm(text)})
+    docs.append({"title": TITLE, "url": f"{BASE}/", "kind": "page", "description": SUMMARY,
+                 "text": strip_fm((SITE / "index.md").read_text(encoding="utf-8"))})
+    for ch in chapters:
+        docs.append({"title": ch["title"], "url": f"{BASE}/storie/{ch['slug']}/", "kind": "story",
+                     "description": ch.get("pain_point") or "",
+                     "text": strip_fm((SITE / "storie" / ch["slug"] / "index.md").read_text(encoding="utf-8"))})
+    (SITE / "search-index.json").write_text(json.dumps({"generated": date.today().isoformat(), "docs": docs},
+                                                       ensure_ascii=False) + "\n", encoding="utf-8")
+    return len(docs)
+
+
 def main() -> None:
     catalog = json.loads((SITE / "data" / "chapters.json").read_text(encoding="utf-8"))
     chapters = catalog["chapters"]
@@ -231,7 +264,9 @@ def main() -> None:
     (SITE / "llms-full.txt").write_text("\n".join(full), encoding="utf-8")
     (SITE / "sitemap.xml").write_text(sitemap(chapters), encoding="utf-8")
     n = agent_skills()
-    print(f"✓ file per agenti: {len(chapters)} storie, index.md, llms.txt, llms-full.txt, sitemap.xml, {n} skill")
+    d = search_index(chapters)
+    print(f"✓ file per agenti: {len(chapters)} storie, index.md, llms.txt, llms-full.txt, sitemap.xml, {n} skill, "
+          f"search-index.json ({d} documenti)")
 
 
 if __name__ == "__main__":

@@ -12,3 +12,4 @@ site/llms.txt
 site/llms-full.txt
 site/sitemap.xml
 site/.well-known/agent-skills/
+site/search-index.json

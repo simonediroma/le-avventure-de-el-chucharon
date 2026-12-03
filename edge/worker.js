@@ -7,6 +7,7 @@
  *  - Content-Type e CORS corretti per i file degli agenti (llms.txt, .md, /.well-known/*).
  *  - Tutto il resto passa all'origin invariato.
  *
+ *  - /.well-known/search?q= → ricerca per agenti in Markdown (search.js) sull'indice generato in build.
  *  - /a2a e /.well-known/agent-card.json → A2A (a2a.js): le stesse istruzioni via Agent2Agent.
  *  - /mcp → server MCP (Streamable HTTP) con i tool del sito definiti in site.js (gli stessi di WebMCP).
  *  - Registro: ogni richiesta (tranne gli asset statici) viene classificata — agente, crawler o persona — e
@@ -19,6 +20,7 @@
 import { classify, logEvent, resourceOf } from "./agents.js";
 import { handleA2A } from "./a2a.js";
 import { handleMcp } from "./mcp.js";
+import { handleSearch } from "./search.js";
 import { handleOAuth, identify } from "./oauth.js";
 import { site } from "./site.js";
 
@@ -41,6 +43,11 @@ export default {
 
     const auth = await handleOAuth(req, url, env, site.info.title);
     if (auth) return log(auth[0], "auth", auth[1]);
+
+    if (url.pathname === "/.well-known/search") {
+      const [res, q] = await handleSearch(req, url, { base: env.BASE || url.origin, fetch: (u, o) => fetch(u, o) }, site.info.title);
+      return log(res, "search", q);
+    }
 
     if (url.pathname === "/a2a" || url.pathname === "/.well-known/agent-card.json" || url.pathname === "/.well-known/agent.json") {
       const [res, detail] = await handleA2A(req, site, { base: env.BASE || url.origin, fetch: (u, o) => fetch(u, o) });

@@ -65,6 +65,10 @@ def main() -> int:
                   extra=f"AND {KIND} != 'human' AND {RESOURCE} IN ('welcome', 'instruction', 'catalog', 'llms', 'markdown', 'file')",
                   group="site, resource, detail"), ["site", "resource", "detail", "hits"]))
 
+    print("## Ricerche degli agenti (/.well-known/search)\n")
+    print(table(q(f"{SITE} AS site, {AGENT} AS agent, {DETAIL} AS query", extra=f"AND {RESOURCE} = 'search'",
+                  group="site, agent, query"), ["site", "agent", "query", "hits"]))
+
     print("## Chiamate MCP e A2A\n")
     print(table(q(f"{SITE} AS site, {AGENT} AS agent, {DETAIL} AS calls", extra=f"AND {RESOURCE} IN ('mcp', 'a2a')",
                   group="site, agent, calls"), ["site", "agent", "calls", "hits"]))
